@@ -22,7 +22,7 @@ The sensors can be proprioceptive or exteroceptive. Proprioceptive sensors measu
 
 <figure>
 <p align="center">
-  <img width="500" height="500" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/c98ba46c-8c59-4865-9ac1-53036adc4470">
+  <img width="500" height="500" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/b5ca324e-36ed-4723-8671-3a665d461d6b">
 <figcaption> <p align="center">Cheap cameras, new algorithms, and the massive parallel computing power of today’s computers made the vision a practical sensor for robots. Photo: Trossen Robotics Vision Kit.</figcaption> </p>
 </p>
 </figure>
