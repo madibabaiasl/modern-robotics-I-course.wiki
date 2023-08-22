@@ -98,13 +98,10 @@ Unlike the fast-paced problem-solving approach needed in dealing with industrial
 
 <figure>
 <p align="center">
-<img width="800" alt="robotics engineers in industry and research" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/0d3bd0aa-f4ca-4f60-9911-c1cdd9f5c79e">
+<img width="800" alt="robotics engineers in industry and research" src="<img width="800" alt="robotics engineers in industry and research" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/39b47dee-d183-4242-a50c-65c7a48ff418">
 <figcaption> <p align="center">Robotics Engineers and researchers can work in different sectors of the industry. </figcaption> </p>
 </p>
 </figure>
-
-<img width="800" alt="robotics engineers in industry and research" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/39b47dee-d183-4242-a50c-65c7a48ff418">
-
 
 In modern robotics I, we approach robotics from a research perspective. While many concepts we discuss apply to industrial robots, such as coordinate frames, rotation matrices, and forward kinematics, our goal is to leverage tools like Python and ROS to pave the way for future innovations.
 
