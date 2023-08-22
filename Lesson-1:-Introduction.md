@@ -98,7 +98,7 @@ Unlike the fast-paced problem-solving approach needed in dealing with industrial
 
 <figure>
 <p align="center">
-<img width="800" alt="robotics engineers in industry and research" src="<img width="800" alt="robotics engineers in industry and research" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/39b47dee-d183-4242-a50c-65c7a48ff418">
+<img width="800" alt="robotics engineers in industry and research" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/4af5028a-8454-43e9-b346-3e9ad9bc5f3e">
 <figcaption> <p align="center">Robotics Engineers and researchers can work in different sectors of the industry. </figcaption> </p>
 </p>
 </figure>
