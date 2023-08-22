@@ -114,7 +114,7 @@ Let's conclude our introductory lesson by discussing the ethical considerations 
 
 <figure>
 <p align="center">
-<img width="800" alt="robotics engineers in industry and research" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/5cf686c4-3a0d-487f-90f1-c23f55fb9339">
+<img width="800" alt="ethical considerations in robotics" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/8a20e3cf-e0dc-4e3f-ba4a-3c71edcf2796">
 </p>
 </figure>
 
