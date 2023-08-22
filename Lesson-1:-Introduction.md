@@ -11,7 +11,7 @@ But science fiction aside, a robot is a goal-oriented machine that can sense, pl
 
 <figure>
 <p align="center">
- <img width="793" alt="robot-moves-end-effector-mobile robot" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/3d0f46be-eda6-4e6a-a6f3-ed2326ebfb76">
+<img width="793" alt="robot-moves-end-effector-mobile robot" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/100a90f2-1fc1-489c-be47-69aa1599f518">
 <figcaption> <p align="center">A robot interacts with its environment by sensing, planning, and taking action like moving the tool to grab something or navigating to a goal.</figcaption> </p>
 </p>
 </figure>
@@ -31,8 +31,8 @@ An important limitation of a camera is that when taking a photo, the 3D structur
 
 <figure>
 <p align="center">
-<img width="691" alt="sensing depth using two cameras" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/9162d5f1-11c9-4e22-9c9e-c5f2a6a5b768">
-<figcaption> <p align="center">Two cameras are used to estimate the depth from two images. Left: from LearnOpenCV (see references), and Right: Intel D415 Realsense Depth Camera that we will use in this class. </figcaption> </p>
+<img width="691" alt="sensing depth using two cameras" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/9d3f4919-88f7-4768-88c5-96e91eae80de">
+<figcaption> <p align="center">Two cameras are used to estimate the depth from two images. Left: Image from LearnOpenCV, and Right: Intel D415 Realsense Depth Camera that we will use in this class. </figcaption> </p>
 </p>
 </figure>
 
@@ -42,7 +42,7 @@ So, when the sensors help the robot to perceive its environment, the actuators h
 
 <figure>
 <p align="center">
-<img width="781" alt="actuators in robotics" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/e66643a5-6bb2-4213-a519-1e434a8240dd">
+<img width="781" alt="actuators in robotics" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/6aea9c5a-1e15-4d7d-a28c-310ea55fecca">
 <figcaption> <p align="center">Some of the actuators used in robots: electrically driven, pneumatic, and hydraulic cylinders</figcaption> </p>
 </p>
 </figure>
@@ -53,7 +53,7 @@ As mentioned above, actuators can move the links of a robot. A robot arm is usua
 
 <figure>
 <p align="center">
-<img width="658" alt="serial vs parallel robot" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/a962c089-d4cf-4ad3-8fb2-90f89bcfd8e8">
+<img width="658" alt="serial vs parallel robot" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/4ed7c1e5-d38b-4fa2-9158-37fa79695e7b">
 <figcaption> <p align="center">(Left) Pincherx 100 robot arm (a serial manipulator), and (Right) a parallel robot (source: Wikipedia). </figcaption> </p>
 </p>
 </figure>
@@ -64,7 +64,7 @@ The above classification divides robot arms into serial and parallel but robot a
 
 <figure>
 <p align="center">
-<img width="824" alt="stationery robots and mobile robots" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/4274584c-6892-4c8a-a43f-98bcb88d50cd">
+<img width="824" alt="stationery robots and mobile robots" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/b2ec8e72-3cb6-45f3-95da-10afbee416ac">
 <figcaption> <p align="center">One taxonomy classifies the robots into stationery and mobile robots. </figcaption> </p>
 </p>
 </figure>
@@ -77,7 +77,7 @@ In modern robotics I, we will deep dive into the stationery or arm-type robots a
 
 <figure>
 <p align="center">
-<img width="698" alt="modern robotics i_classical screw theory" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/12b3ac95-ca3c-4a45-96c1-44d3416879f8">
+<img width="698" alt="modern robotics i_classical screw theory" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/0e5bd643-1ba6-42dc-88de-00b5e5ddd460">
 <figcaption> <p align="center">Modern Robotics I is about arm-type manipulators and we will use a modern approach to robotics using the methods of classical screw theory. </figcaption> </p>
 </p>
 </figure>
@@ -102,6 +102,9 @@ Unlike the fast-paced problem-solving approach needed in dealing with industrial
 <figcaption> <p align="center">Robotics Engineers and researchers can work in different sectors of the industry. </figcaption> </p>
 </p>
 </figure>
+
+<img width="800" alt="robotics engineers in industry and research" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/39b47dee-d183-4242-a50c-65c7a48ff418">
+
 
 In modern robotics I, we approach robotics from a research perspective. While many concepts we discuss apply to industrial robots, such as coordinate frames, rotation matrices, and forward kinematics, our goal is to leverage tools like Python and ROS to pave the way for future innovations.
 
