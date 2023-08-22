@@ -2,7 +2,7 @@ The Czech playwright Karel Capek is credited with coining the word "robot" in hi
 
 <figure>
 <p align="center">
-  <img width="500" height="187.5*2" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/91cd732b-484a-449c-b809-80ea751b08e7">
+  <img width="500" height="187.5*2" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/c61754a4-6f1a-4637-ab43-dc3c8745fb31">
 <figcaption> <p align="center">In popular culture, robots are machines that are meant to end human civilization.</figcaption> </p>
 </p>
 </figure>
