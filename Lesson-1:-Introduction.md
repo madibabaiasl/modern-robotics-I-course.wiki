@@ -1,3 +1,9 @@
+## Video Version of the Lesson
+
+https://youtu.be/4exT9R0lKLE
+
+## Introduction
+
 The Czech playwright Karel Capek is credited with coining the word "robot" in his 1920 play, R.U.R. (<a href="https://www.gutenberg.org/ebooks/59112">Rossum's Universal Robots</a>), but the concept of robots as goal-oriented machines that can sense, plan, and act has been around for centuries. For example, the ancient Greeks created stories about automatons, which were self-moving machines that could perform tasks. In science fiction, robots were machines that would rebel and end humanity. 
 
 <figure>
