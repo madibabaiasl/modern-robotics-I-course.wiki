@@ -1,0 +1,3 @@
+**IMPORTANT: All the materials including lessons and labs are proprietary to Dr. Madi Babaiasl and Saint Louis University. You can use them for educational purposes with proper attribution to the main source.**
+
+Welcome to the Modern Robotics I: Arm type manipulators Wiki. Click on the lesson from the menu to start learning (the lessons will be added as we go along)! The Table of Contents below presents a chronological arrangement of lessons and labs covered throughout the semester.
