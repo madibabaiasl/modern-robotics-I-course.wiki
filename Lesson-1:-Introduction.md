@@ -132,12 +132,6 @@ Another concern pertains to the utilization of robot armies for engaging in comb
 
 What are some of the other ethical concerns that you can think of?
 
-## Some Suggestions to Have Strong Robotics Foundation
-
-**Math:**
-- Matrix Algebra for Engineers: https://www.coursera.org/learn/matrix-algebra-engineers
-- Statistics: https://www.udacity.com/course/statistics--st095
-
 ## References
 - Modern robotics: Mechanics, planning and control, Kevin Lynch and Frank Park, 2019, Cambridge University Press
 - Robotics, Vision and Control: Fundamental Algorithms in Python, Peter Corke, 2023, Springer Nature
