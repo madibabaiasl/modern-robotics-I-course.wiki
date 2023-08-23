@@ -117,7 +117,7 @@ https://youtu.be/oLksdgBj2fI
 
 ## Guidelines for Lab 1 report:
 
-- Submit one report per group. Note that each member of the group should have an equal contribution to documenting and writing the report.
+- Submit one report per group (disclose all your collaborators including the AI ones). Note that each member of the group should have an equal contribution to documenting and writing the report.
 - The reports should follow the following template:
 
 [template_modern_robotics_I.pdf](https://github.com/madibabaiasl/modern-robotics-I-course/files/12414014/template_modern_robotics_I.pdf)
