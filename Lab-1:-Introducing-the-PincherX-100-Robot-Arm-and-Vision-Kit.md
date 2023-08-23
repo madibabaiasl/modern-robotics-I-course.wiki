@@ -120,11 +120,11 @@ https://youtu.be/oLksdgBj2fI
 - Submit one report per group. Note that each member of the group should have an equal contribution to documenting and writing the report.
 - The reports should follow the following template:
 
-[template_modern_robotics_I.pdf](https://github.com/madibabaiasl/modern-robotics-I-course/files/12152502/template_modern_robotics_I.pdf)
+[template_modern_robotics_I.pdf](https://github.com/madibabaiasl/modern-robotics-I-course/files/12414014/template_modern_robotics_I.pdf)
 
 You can download the source code at the link below:
 
-[template_modern robotics I.zip](https://github.com/madibabaiasl/modern-robotics-I-course/files/12152503/template_modern.robotics.I.zip)
+[template_modern robotics I.zip](https://github.com/madibabaiasl/modern-robotics-I-course/files/12414017/template_modern.robotics.I.zip)
 
 What you need to do is first go to https://www.overleaf.com/ and sign up. Upload this zip file to a new project and start writing! Latex can be daunting at first but you will love it later. I tried to provide as many examples as possible to make this process less daunting for you. 
 - Reports are due one week after the class that they completed. You can submit the report one week later than the due date for half credit.
