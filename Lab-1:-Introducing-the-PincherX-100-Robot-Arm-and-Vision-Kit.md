@@ -7,16 +7,16 @@
 
 For most of the labs and projects in this class, we will use the serial robot arm, <a href="https://www.trossenrobotics.com/pincherx-100-robot-arm.aspx#overview">the PincherX 100</a> from Trossen Robotics with <a href="https://www.trossenrobotics.com/interbotix-arm-vision-kit.aspx">the vision kit</a> for vision-based control. This robot arm is controlled by Robot Operating System (ROS) and we will use <a href="https://docs.ros.org/en/humble/index.html">ROS2 Humble</a> which is the eighth release of ROS and it is a long-term support (LTS) release meaning that it will be updated and the bugs will be fixed until May 2027. We will use <a href="http://wiki.ros.org/rviz">RViz</a> as the visualization tool to visualize the state of a robot, including its position, orientation, and sensor data. Python is the preferred language and we will use the Python-ROS API which sits above the ROS so that even if you are not proficient with ROS, you can still control and program the robot arm. 
 
-In this class, each group is assigned a robot arm, a vision kit, and a laptop computer. The robot should be fastened to an 18"x24" wooden board for stability during operation. Here are the steps to do:
+In this class, each group is assigned a robot arm, a vision kit, and a computer. The robot should be fastened to an 18"x24" wooden board for stability during operation. Here are the steps to do:
 - Unbox the robot arm and the vision kit
 - The robot arm comes pre-installed and all you have to do is to attach the gripper (note that you can always 3D print your own gripper for the specific needs of a task). Follow the instructions in the following video to do so:
 
-https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/2a9063b4-58fc-4f89-be67-d2b8072b6645
+https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/0fd6e599-4834-45d3-a5b6-835b8622dd8f
 <figcaption> <p align="center">How to install the gipper. Video credit: Trossen Robotics</figcaption> </p>
 
 - Make sure to take into account the joint limits when turning the robot arm, because if you turn it beyond the joint limits, you will damage it (take this into account when programming the robot as well). The joint limits for the PincherX 100 robot arm to ensure a safe range of operation are:
 
-<img width="670" alt="pincherx 100 joint limits" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/d68dfb08-3f5c-4fec-ba53-d5f8b9a0040b">
+<img width="645" alt="pincherx 100 joint limits" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/e07001cf-6402-498b-8b78-36964f546b1c">
 
 - Now assemble the vision kit according to the box instructions which is so straightforward. The only place that you may need help, is installing the AprilTag which is a visual fiducial (artificial feature) system. Targets can be created from an ordinary printer, while the AprilTag detection software calculates accurate 3D position, orientation, and identity of the tags in relation to the camera. Learn more about the AprilTag at the link below:
 
@@ -24,7 +24,7 @@ https://april.eecs.umich.edu/software/apriltag
 
 Follow the video below to install the AprilTag (make sure that the orientation of the tag is like the video):
 
-https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/47a52049-6693-4b7f-8c05-ff398d4edf1f
+https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/54ee78ce-64d5-41ec-b33c-3ad464f5ea22
 
 - **TODO:** For the next class, go to the machine shop at Oliver Hall and make an 18"x24" wooden board. Then drill holes in it according to the template below:
  
@@ -32,13 +32,13 @@ https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/47a520
 
 Then use a set of M6 pem nuts and thumb screws or 3/4” #8 Rounded Pan Head Wood Screws to fasten the robot arm to the wooden board. 
 
-<img width="745" alt="Screen Shot 2023-07-24 at 10 33 44 AM" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/2e61e69e-4492-40b8-a2b3-0aceb8558c8c">
+<img width="745" alt="mounting instructions" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/7ffaa9ea-b089-45ee-98a6-d40c09c6e1ed">
 
 - Now it's time to power on the robot and connect it to the computer. 
 
 **Warning:** While the robot is powered on, exercise caution to avoid touching any cables, connectors, boards, or other electrical components onboard, as this could lead to the risk of electrical shock injury.
 
-<img width="826" alt="connect the robot arm" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/145c8f7c-ead7-43a9-aaee-51be903cca4e">
+<img width="826" alt="connect the robot arm" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/646a44a2-bba3-4bc9-96a2-124760041f3d">
 
 Our arm is now ready for ROS installation in the next lab. 
 
@@ -52,11 +52,11 @@ The links of the PincherX 100 robot arm are actuated using the Dynamixel X-Serie
 
 https://youtu.be/U0v_0ZyX-SI
 
-<img width="217" alt="smart servo" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/ba50cbfc-b072-4eab-9a13-3fd0604547aa">
+<img width="217" alt="smart servo" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/d008a8d0-25e1-45aa-89a0-59b289c3124e">
 
 These servos come with a small-size USB communication converter (it converts USB to TTL/RS-485) that enables to control and to operate the DYNAMIXEL with the computer. It has both 3Pin connectors for TTL communication and 4Pin connectors for RS-485 communication (two different methods used for data transmission in electronic systems). What is the communication used in the PincherX 100? 
 
-![u2d2_separate_ttl_485](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/bc7f98f7-c878-4684-91ca-8724f0c55453)
+![u2d2_separate_ttl_485](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/384fba32-35bd-4ead-a94b-f47a76dbaa58)
 <figcaption> <p align="center">Photo credit: ROBOTIS</figcaption> </p>
 
 If you need more information about the U2D2 controller, refer to the website below:
