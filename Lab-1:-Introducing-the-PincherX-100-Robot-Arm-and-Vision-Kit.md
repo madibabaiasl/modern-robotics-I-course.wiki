@@ -27,8 +27,8 @@ Follow the video below to install the AprilTag (make sure that the orientation o
 https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/54ee78ce-64d5-41ec-b33c-3ad464f5ea22
 
 - **TODO:** For the next class, go to the machine shop at Oliver Hall and make an 18"x24" wooden board. Then drill holes in it according to the template below:
- 
-[pincherx100-mounting template.pdf](https://github.com/madibabaiasl/modern-robotics-I-course/files/12146828/pincherx100-mounting.template.pdf)
+
+[pincherx100-mounting template.pdf](https://github.com/madibabaiasl/modern-robotics-I-course/files/12423329/pincherx100-mounting.template.pdf)
 
 Then use a set of M6 pem nuts and thumb screws or 3/4” #8 Rounded Pan Head Wood Screws to fasten the robot arm to the wooden board. 
 
