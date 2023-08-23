@@ -77,6 +77,8 @@ Question 5: According to lesson 1, what is the main limitation of a single camer
 
 ## Installing Ubuntu 22.04 
 
+**Video Tutorial:** https://youtu.be/C51S9C1KO1Q
+
 In order to control our robot arm, we need to install Robot Operating System (ROS) and the distribution that we will use is ROS2 humble. ROS works better with Linux-based operating systems like Ubuntu and the version of the Ubuntu depends on the ROS distribution. ROS2 humble works with Ubuntu 22.04 and we need to install it on our computer. We will install it as a standalone operating system and not use virtual machines because of the speed and quality reduction following from using virtual machines. Ubuntu is an open-source operating system which is very suitable for robotics applications. 
 
 What you need:
