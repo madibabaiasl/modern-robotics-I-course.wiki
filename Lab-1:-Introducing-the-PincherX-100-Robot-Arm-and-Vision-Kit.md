@@ -128,5 +128,6 @@ You can download the source code at the link below:
 
 What you need to do is first go to https://www.overleaf.com/ and sign up. Upload this zip file to a new project and start writing! Latex can be daunting at first but you will love it later. I tried to provide as many examples as possible to make this process less daunting for you. 
 - Reports are due one week after the class that they completed. You can submit the report one week later than the due date for half credit.
+- Talk about the challenges that you have and how you solved them. Also, when appropriate use photos or submit videos. 
 
 Pat yourself on the back for completing Lab 1! You've done a fantastic job. 
