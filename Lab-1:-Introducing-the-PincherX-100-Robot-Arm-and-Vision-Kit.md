@@ -73,7 +73,7 @@ Question 4: According to lesson 1, what kind of sensor this camera is?
 
 Question 5: According to lesson 1, what is the main limitation of a single camera and how do you think this camera solves it? Tip: use the datasheet below to answer this question:
 
-[Intel-RealSense-D400-Series-Datasheet-March-2023.pdf](https://github.com/madibabaiasl/modern-robotics-I-course/files/12148121/Intel-RealSense-D400-Series-Datasheet-March-2023.pdf)
+[Intel-RealSense-D400-Series-Datasheet-March-2023.pdf](https://github.com/madibabaiasl/modern-robotics-I-course/files/12423369/Intel-RealSense-D400-Series-Datasheet-March-2023.pdf)
 
 ## Installing Ubuntu 22.04 
 
