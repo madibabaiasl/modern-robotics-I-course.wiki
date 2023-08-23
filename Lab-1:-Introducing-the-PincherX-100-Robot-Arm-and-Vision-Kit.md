@@ -113,7 +113,7 @@ Key features and aspects of the Ubuntu Terminal include:
 
 If you happen to mess up with Ubuntu and want to uninstall it to re-install it, follow the instructions in the video below:
 
-[{uninstall ubuntu video}](https://youtu.be/oLksdgBj2fI)
+https://youtu.be/oLksdgBj2fI
 
 ## Guidelines for Lab 1 report:
 
