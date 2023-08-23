@@ -111,13 +111,9 @@ Key features and aspects of the Ubuntu Terminal include:
 - File Navigation: Users can navigate the file system and access directories and files using commands like cd (change directory) and ls (list directory contents). For example, if we are in the home directory and we want to go to the music directory we type: `cd Music`, and `cd ..` goes back to the home directory. You can create a new folder in the selected directory by typing: `mkdir [name]`. You can also do this like what we do in other operating systems and using the GUI. You can also create a text file in the Music directory by typing: `touch mah.txt`.
 - Package Management: Ubuntu Terminal utilizes package managers like APT (Advanced Package Tool) to install, update, and remove software packages. Users can use commands like apt-get or apt for package management tasks. We used this before to install and update the Ubuntu.
 
-The video below provides you with step by step guide to installing Ubuntu 22.04 on your computer:
-
-{intsall ubuntu video}
-
 If you happen to mess up with Ubuntu and want to uninstall it to re-install it, follow the instructions in the video below:
 
-{uninstall ubuntu video}
+[{uninstall ubuntu video}](https://youtu.be/oLksdgBj2fI)
 
 ## Guidelines for Lab 1 report:
 
