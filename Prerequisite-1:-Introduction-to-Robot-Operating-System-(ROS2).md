@@ -33,7 +33,7 @@ ROS provides software packages scheduled to support robotics simulation and data
 
 The robots can be modeled by creating a URDF (Unified Robot Description Format) model. URDF is an XML-based file format used to describe the geometry, kinematics, and visual properties of a robot. The URDF file includes information about robot joints, links, visual and collision geometry, joint limits, and more. A URDF has a structure like this:
 
-`<?xml version="1.0"?>
+<?xml version="1.0"?>
 <robot name="two_link_arm">
 
   <!-- Link 1: Base -->
@@ -82,7 +82,6 @@ The robots can be modeled by creating a URDF (Unified Robot Description Format) 
   </joint>
 
 </robot>
-`
 
 In summary, the Robot Operating System (ROS) stands as a versatile software framework for robot control, fostering collaboration and innovation within a global open-source community. Through ROS, we tap into a powerful toolset of libraries and utilities, simplifying code creation and sharing across a spectrum of robotics applications. ROS not only serves as the backbone for diverse systems but also provides a platform for efficient and modular development. As we embark on our journey with ROS 2 Humble and the ROS-Python API, our goal isn't to delve into intricate ROS development but rather to leverage these tools for effective robot arm control. 
 
