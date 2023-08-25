@@ -30,7 +30,7 @@ https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/54ee78
 
 [pincherx100-mounting template.pdf](https://github.com/madibabaiasl/modern-robotics-I-course/files/12423329/pincherx100-mounting.template.pdf)
 
-Then use a set of M6 pem nuts and thumb screws or 3/4” #8 Rounded Pan Head Wood Screws to fasten the robot arm to the wooden board. 
+Then use a set of M4 pem nuts and thumb screws or 3/4” #8 Rounded Pan Head Wood Screws to fasten the robot arm to the wooden board. 
 
 <img width="745" alt="mounting instructions" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/7ffaa9ea-b089-45ee-98a6-d40c09c6e1ed">
 
