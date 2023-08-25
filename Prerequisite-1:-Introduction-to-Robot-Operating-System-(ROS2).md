@@ -36,5 +36,7 @@ In summary, the Robot Operating System (ROS) stands as a versatile software fram
 ## More Resources
 - http://wiki.ros.org/
 - http://wiki.ros.org/ROS/Tutorials
+Here you can learn more about the ROS2 interface, the packages, etc.
+- https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros_interface/ros2/overview.html
 
 **At the beginning of the upcoming session, we will have a multiple-choice quiz covering the concepts taught in this lesson.**
