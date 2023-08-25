@@ -31,57 +31,9 @@ ROS provides software packages scheduled to support robotics simulation and data
 
 <img width="823" alt="gazebo-rviz-rqt" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/f0874d55-9d07-438c-8438-0022dcf8cd93">
 
-The robots can be modeled by creating a URDF (Unified Robot Description Format) model. URDF is an XML-based file format used to describe the geometry, kinematics, and visual properties of a robot. The URDF file includes information about robot joints, links, visual and collision geometry, joint limits, and more. A URDF has a structure like this:
+The robots can be modeled by creating a URDF (Unified Robot Description Format) model. URDF is an XML-based file format used to describe the geometry, kinematics, and visual properties of a robot. The URDF file includes information about robot joints, links, visual and collision geometry, joint limits, and more. Part of a URDF has a structure like this:
 
-```<?xml version="1.0"?>
-<robot name="two_link_arm">
-
-  <!-- Link 1: Base -->
-  <link name="base_link">
-    <visual>
-      <geometry>
-        <cylinder length="0.1" radius="0.05"/>
-      </geometry>
-    </visual>
-  </link>
-
-  <!-- Link 2: First Arm Segment -->
-  <link name="link1">
-    <visual>
-      <geometry>
-        <box size="0.2 0.05 0.05"/>
-      </geometry>
-    </visual>
-  </link>
-
-  <!-- Joint 1: Between Base and First Arm Segment -->
-  <joint name="joint1" type="revolute">
-    <parent link="base_link"/>
-    <child link="link1"/>
-    <origin rpy="0 0 0" xyz="0 0 0.05"/>
-    <axis xyz="0 0 1"/>
-    <limit lower="-1.57" upper="1.57" effort="10" velocity="3.14"/>
-  </joint>
-
-  <!-- Link 3: Second Arm Segment -->
-  <link name="link2">
-    <visual>
-      <geometry>
-        <box size="0.2 0.05 0.05"/>
-      </geometry>
-    </visual>
-  </link>
-
-  <!-- Joint 2: Between First and Second Arm Segments -->
-  <joint name="joint2" type="revolute">
-    <parent link="link1"/>
-    <child link="link2"/>
-    <origin rpy="0 0 0" xyz="0.2 0 0"/>
-    <axis xyz="0 0 1"/>
-    <limit lower="-1.57" upper="1.57" effort="10" velocity="3.14"/>
-  </joint>
-
-</robot>```
+<img width="594" alt="A URDF file" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/f872d09a-4b4e-4aee-be86-f24dd89a8e82">
 
 In summary, the Robot Operating System (ROS) stands as a versatile software framework for robot control, fostering collaboration and innovation within a global open-source community. Through ROS, we tap into a powerful toolset of libraries and utilities, simplifying code creation and sharing across a spectrum of robotics applications. ROS not only serves as the backbone for diverse systems but also provides a platform for efficient and modular development. As we embark on our journey with ROS 2 Humble and the ROS-Python API, our goal isn't to delve into intricate ROS development but rather to leverage these tools for effective robot arm control. 
 
