@@ -10,6 +10,17 @@ The communication architecture of the ROS2 framework differs significantly from 
 
 https://www.youtube.com/watch?v=7TVWlADXwRw
 
+After watching this video, answer the following questions (we can discuss in class):
+
+1. What is Data Distribution Service (DDS) in the context of ROS 2, and how does it facilitate efficient communication and data sharing among different nodes in a robotic system?
+2. How is communication achieved between nodes in ROS 2? Explain the fundamental methods nodes use to exchange information effectively within the ROS 2 framework.
+3. How do publishers and subscribers interact through topics in ROS 2? Describe the role of messages in this communication process and how they enable the exchange of data between nodes.
+4. How do the publisher-subscriber communication model and its use of topics contribute to enhancing the scalability of robotic systems in ROS 2? 
+5. How do ROS 2 services facilitate a request-response communication pattern between nodes? Provide examples of scenarios where using services would be advantageous in a robotics application.
+6. How do ROS 2 actions differ from services in terms of communication and functionality? Provide examples of scenarios where using actions would be more appropriate than using services in robotics applications.
+7. How do ROS 2 bag files contribute to the analysis and development of robotic applications? Provide examples of situations where recording and replaying bag files would be advantageous for debugging, testing, and improving robotic systems.
+8. What are ROS 2 packages, and how do they contribute to the modular organization and reusability of code in robotics development? Provide examples of how package management enhances collaboration and simplifies the creation of complex robotic systems."
+
 ## ROS2 Simulation and Visualization Tools 
 
 ROS provides software packages scheduled to support robotics simulation and data visualization. 
@@ -20,6 +31,4 @@ ROS provides software packages scheduled to support robotics simulation and data
 
 <img width="823" alt="gazebo-rviz-rqt" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/f0874d55-9d07-438c-8438-0022dcf8cd93">
 
-
-
-
+**At the beginning of the upcoming session, we will have a multiple-choice quiz covering the concepts taught in this lesson.**
