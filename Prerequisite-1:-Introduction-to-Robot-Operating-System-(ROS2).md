@@ -36,7 +36,7 @@ The robots can be modeled by creating a URDF (Unified Robot Description Format) 
 
 <figure>
 <p align="center">
-<img width="594" alt="A URDF file" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/f872d09a-4b4e-4aee-be86-f24dd89a8e82">
+<img width="556" alt="A URDF file" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/169235d5-f01b-4988-83f6-a641d8ccccda">
 </p>
 </figure>
 
