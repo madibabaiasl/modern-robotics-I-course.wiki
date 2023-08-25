@@ -19,7 +19,7 @@ After watching this video, answer the following questions (we can discuss in cla
 5. How do ROS 2 services facilitate a request-response communication pattern between nodes? Provide examples of scenarios where using services would be advantageous in a robotics application.
 6. How do ROS 2 actions differ from services in terms of communication and functionality? Provide examples of scenarios where using actions would be more appropriate than using services in robotics applications.
 7. How do ROS 2 bag files contribute to the analysis and development of robotic applications? Provide examples of situations where recording and replaying bag files would be advantageous for debugging, testing, and improving robotic systems.
-8. What are ROS 2 packages, and how do they contribute to the modular organization and reusability of code in robotics development? Provide examples of how package management enhances collaboration and simplifies the creation of complex robotic systems."
+8. What are ROS 2 packages, and how do they contribute to the modular organization and reusability of code in robotics development? Provide examples of how package management enhances collaboration and simplifies the creation of complex robotic systems.
 
 ## ROS2 Simulation and Visualization Tools 
 
