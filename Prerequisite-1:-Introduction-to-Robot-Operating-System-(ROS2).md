@@ -33,4 +33,8 @@ ROS provides software packages scheduled to support robotics simulation and data
 
 In summary, the Robot Operating System (ROS) stands as a versatile software framework for robot control, fostering collaboration and innovation within a global open-source community. Through ROS, we tap into a powerful toolset of libraries and utilities, simplifying code creation and sharing across a spectrum of robotics applications. ROS not only serves as the backbone for diverse systems but also provides a platform for efficient and modular development. As we embark on our journey with ROS 2 Humble and the ROS-Python API, our goal isn't to delve into intricate ROS development but rather to leverage these tools for effective robot arm control. 
 
+## More Resources
+- http://wiki.ros.org/
+- http://wiki.ros.org/ROS/Tutorials
+
 **At the beginning of the upcoming session, we will have a multiple-choice quiz covering the concepts taught in this lesson.**
