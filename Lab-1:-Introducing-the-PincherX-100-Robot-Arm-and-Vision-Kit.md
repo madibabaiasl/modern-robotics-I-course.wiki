@@ -5,7 +5,7 @@
 
 ## PincherX 100 robot arm and the vision kit
 
-For most of the labs and projects in this class, we will use the serial robot arm, <a href="https://www.trossenrobotics.com/pincherx-100-robot-arm.aspx#overview">the PincherX 100</a> from Trossen Robotics with <a href="https://www.trossenrobotics.com/interbotix-arm-vision-kit.aspx">the vision kit</a> for vision-based control. This robot arm is controlled by Robot Operating System (ROS) and we will use <a href="https://docs.ros.org/en/humble/index.html">ROS2 Humble</a> which is the eighth release of ROS and it is a long-term support (LTS) release meaning that it will be updated and the bugs will be fixed until May 2027. We will use <a href="http://wiki.ros.org/rviz">RViz</a> as the visualization tool to visualize the state of a robot, including its position, orientation, and sensor data. Python is the preferred language and we will use the Python-ROS API which sits above the ROS so that even if you are not proficient with ROS, you can still control and program the robot arm. 
+For most of the labs and projects in this class, we will use the serial robot arm, <a href="https://www.trossenrobotics.com/pincherx-100-robot-arm.aspx#overview">the PincherX 100</a> from Trossen Robotics with <a href="https://www.trossenrobotics.com/interbotix-arm-vision-kit.aspx">the vision kit</a> for vision-based control. This robot arm is controlled by Robot Operating System (ROS) and we will use <a href="https://docs.ros.org/en/humble/index.html">ROS2 Humble</a> which is the eighth release of ROS and it is a long-term support (LTS) release meaning that it will be updated and the bugs will be fixed until May 2027. We will use <a href="http://wiki.ros.org/rviz">RViz</a> as the visualization tool to visualize the state of the robot, including its position, orientation, and sensor data. Python is the preferred language and we will use the Python-ROS API which sits above the ROS so that even if you are not proficient with ROS, you can still control and program the robot arm. 
 
 In this class, each group is assigned a robot arm, a vision kit, and a computer. The robot should be fastened to an 18"x24" wooden board for stability during operation. Here are the steps to do:
 - Unbox the robot arm and the vision kit
@@ -128,6 +128,6 @@ You can download the source code at the link below:
 
 What you need to do is first go to https://www.overleaf.com/ and sign up. Upload this zip file to a new project and start writing! Latex can be daunting at first but you will love it later. I tried to provide as many examples as possible to make this process less daunting for you. 
 - Reports are due one week after the class that they completed. You can submit the report one week later than the due date for half credit.
-- Talk about the challenges that you have and how you solved them. Also, when appropriate use photos or submit videos. 
+- Talk about the challenges that you had and how you solved them. Also, when appropriate use photos or submit videos. 
 
 Pat yourself on the back for completing Lab 1! You've done a fantastic job. 
