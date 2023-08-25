@@ -4,3 +4,17 @@ In this course, we will utilize Robot Operating System 2 (ROS2) Humble in conjun
 
 <img width="826" alt="ros_ros-python_gazebo_our robot" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/58b38169-903a-4932-8527-09724208f86e">
 
+In 2007, ROS originated with the intention of establishing a cooperative software framework dedicated to the advancement of robotics development. At that time, roboticists had to write all their operating code from scratch. Performing even a basic task, starting from writing the code, developing a framework controller, handling serial communication between the microcontroller and the main computer, and dealing with debugging, could consume several weeks. When dealing with more extensive projects involving lots of code, numerous sensors, and actuators, the complexity multiplies significantly. ROS was created to alleviate the complexity of this challenging situation by offering a multitude of pre-built tools and packages developed by other roboticists. These resources significantly reduce the amount of time required for software development, allowing you to get your robot operational more quickly and effortlessly. ROS also gives you the ability to scale your robotics systems. ROS2 fills in the gaps of ROS1 and is suitable not only for robotic arms but mobile robots, legged robots, drones, swarm robots, and autonomous cars. C++ & Python are officially supported and in this class, we will use Python3 to program our robot arm. 
+
+The communication architecture of the ROS2 framework differs significantly from ROS1, and you can have a good concise overview of the architecture in the video below (Raymond did a great job of putting all this together):
+
+https://www.youtube.com/watch?v=7TVWlADXwRw
+
+## ROS2 Simulation and Visualization Tools 
+
+ROS provides software packages scheduled to support robotics simulation and data visualization. 
+
+[Gazebo](https://gazebosim.org/home) is a free robot simulator and can communicate data over ROS2. It has the ability to keep track of robot positions and replicate the state of a real robot. Additionally, it incorporates virtual sensors, enabling the simulation of authentic sensor data. This allows you to evaluate and test your code as if you were running it on an actual physical robotic system. 
+
+
+
