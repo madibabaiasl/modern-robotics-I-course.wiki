@@ -50,7 +50,7 @@ Here you can learn more about our robot arm's ROS2 interface, the packages, etc:
 - https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros_interface/ros2/overview.html
 - https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros2_packages.html
 
-If you like to know how you can be a ROS2 developer, this Udemy Course is a great resource (ignore first couple of modules and do not use virtual machines because they can be quite a pain):
+If you like to know how you can be a ROS2 developer, this Udemy Course is a great resource to begin with (ignore the first couple of modules and do not use virtual machines because they can be quite a pain):
 - https://www.udemy.com/course/ros2-robotics-developer-course-using-ros2-in-python
 
 **At the beginning of the upcoming session, we will have an online multiple-choice quiz covering the concepts taught in this lesson. Please bring your own laptop.**
