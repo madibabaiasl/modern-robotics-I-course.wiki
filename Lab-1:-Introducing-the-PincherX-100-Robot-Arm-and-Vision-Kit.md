@@ -131,5 +131,3 @@ What you need to do is first go to https://www.overleaf.com/ and sign up. Upload
 - Talk about the challenges that you had and how you solved them. Also, when appropriate use photos or submit videos. 
 
 Pat yourself on the back for completing Lab 1! You've done a fantastic job. 
-
-https://docs.google.com/forms/d/e/1FAIpQLSc7NaPPTUQhTlY_h_w1hafIpzI5QurvYF8ctvufltt8m02WAg/viewform?usp=sf_link
