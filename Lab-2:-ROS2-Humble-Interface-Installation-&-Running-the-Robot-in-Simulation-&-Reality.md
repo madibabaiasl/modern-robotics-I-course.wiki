@@ -151,7 +151,7 @@ So by the end of this part, you should know:
 
 ## Guidelines for Lab 2 report:
 
-- Submit one report per group. Note that each member of the group should have an equal contribution to documenting and writing the report.
+- Submit one report per group. Note that each member of the group should have an equal contribution to documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
 - The reports should follow the same template as Lab 1.
 - Use a lot of descriptive figures. 
 - Submit one 1-3 minute video that shows that your robot is actually doing what it is supposed to do. The video should start with you introducing yourself and then showcasing how your implementation of the lab on the robot actually works (all parts of this lab should be in one video). 
