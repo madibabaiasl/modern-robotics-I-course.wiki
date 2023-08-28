@@ -7,5 +7,5 @@ Welcome to the Modern Robotics I: Arm type manipulators Wiki. Click on the lesso
 ### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Prerequisite-1:-Introduction-to-Robot-Operating-System-(ROS2)">Prerequisite 1: Introduction to Robot Operating System (ROS2)
 </a>
 
-### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-1:-Introduction">Lesson 1: Introduction</a>
+### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lab-2:-ROS2-Humble-Interface-Installation-&-Running-the-Robot-in-Simulation-&-Reality">Lab 2: ROS2 Humble Interface Installation & Running the Robot in Simulation & Reality</a>
 
