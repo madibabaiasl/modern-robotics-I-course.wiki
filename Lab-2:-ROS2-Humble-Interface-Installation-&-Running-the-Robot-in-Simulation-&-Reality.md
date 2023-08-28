@@ -42,7 +42,7 @@ After running this code it will ask if you want to install the perception packag
 
 <figure>
 <p align="center">
-<img width="539" alt="installation-ros-2-humble-summary" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/149f2da2-d50f-495e-aa6d-3a5c5c4b2035">
+<img width="562" alt="installation overview" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/1cd0b735-3b2b-46ab-946a-369bf6bfeb2a">
 </p>
 </figure>
 
@@ -103,8 +103,6 @@ This code will launch the xsarm_description.launch.py launch file from the [pack
 
 ![robot_home_pose_simulation](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/8d4ca723-fa0c-49d1-aeda-1908186b7d01)
 
-![RViz window](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/d1af84d8-2958-4ce5-b5d9-8aea65dc2014)
-
 Ctrl + C will terminate the session from the terminal. 
 
 Step 3: Connect to the physical robot arm:
@@ -130,7 +128,7 @@ There is also a control panel in the GUI where you can interact with services an
 
 <figure>
 <p align="center">
-<img width="741" alt="home pose and sleep pose" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/76367392-179f-4bf2-a008-e0e18d10a68b">
+<img width="741" alt="home pose and sleep pose" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/50b53566-6cb9-40ac-baa3-1dda17a17482">
 </p>
 </figure>
 
