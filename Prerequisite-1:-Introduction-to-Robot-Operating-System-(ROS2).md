@@ -29,7 +29,7 @@ ROS provides software packages scheduled to support robotics simulation and data
 
 [Rviz](http://wiki.ros.org/rviz) and [RQT](http://wiki.ros.org/rqt) are for visualization purposes. Rviz is a comprehensive software suite for 3D data visualization that allows seamless interaction with data using ROS2. It is equipped with various data visualization capabilities, enabling users to effectively interact with their robot. RQT on the other hand is a plugin-based GUI that can be used with ROS2. It comes with variable graphical plugins such as a topic publisher, image viewer, parameter updater, and node graph visualizer. RQT focuses most on user interaction with ROS2, whereas Rviz focuses on visualizing 3D data. 
 
-\centering
+/centering
 <img width="823" alt="gazebo-rviz-rqt" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/f0874d55-9d07-438c-8438-0022dcf8cd93">
 
 The robots can be modeled by creating a URDF (Unified Robot Description Format) model. URDF is an XML-based file format used to describe the geometry, kinematics, and visual properties of a robot. The URDF file includes information about robot joints, links, visual and collision geometry, joint limits, and more. Part of a URDF has a structure like this:
