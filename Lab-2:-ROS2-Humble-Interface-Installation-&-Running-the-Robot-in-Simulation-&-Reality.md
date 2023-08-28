@@ -132,7 +132,7 @@ There is also a control panel in the GUI where you can interact with services an
 </p>
 </figure>
 
-You can also do other things from the GUI (interacting with other services) like torquing on and off (the torque that works with torque_enable service that you can see in the service list) the robot etc (For torque off make sure that the robot is in sleep pose or you are holding the robot arm preventing it from falling). The others are services that can be found in the ROS2 service list. 
+You can also do other things from the GUI (interacting with other services) like torquing on and off (the torque that works with torque_enable service that you can see in the service list) the robot etc (for torque off make sure that the robot is in sleep pose or you are holding the robot arm preventing it from falling). The others are services that can be found in the ROS2 service list. 
 
 If you want to hold a robot in a certain pose, torque it off again and manually get the robot to that pose, and execute the following command:
 
