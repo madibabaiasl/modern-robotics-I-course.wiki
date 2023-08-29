@@ -494,6 +494,54 @@ robot_brands.clear()
 print(robot_brands)
 ```
 
+#### 2D Lists
+
+In Python, a 2D list, also known as a nested list (or a list inside another list), is a list that contains other lists as its elements. It allows you to create a grid-like structure where each element represents a value in a row and column format.
+
+To create a 2D list in Python, you can use the following syntax:
+
+`matrix = [[element1, element2, ...], [element3, element4, ...], ...]`
+
+Here's a breakdown of the components:
+
+- matrix: This is the name of the 2D list. You can choose any valid variable name you prefer.
+- element1, element2, element3, etc.: These are the individual elements within the 2D list. They can be any valid Python data type, such as numbers, strings, or even other lists.
+
+Here's an example of creating a 2D list representing a 3x3 grid:
+
+`matrix = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]`
+
+This creates a 2D list called "matrix" with three rows and three columns.
+
+You can access individual elements within a 2D list using the row and column indices. The indices start from 0, so the element in the first row and first column can be accessed as `matrix[0][0]`, the element in the second row and third column as `matrix[1][2]`, and so on.
+
+We can also modify an element in a 2D list:
+
+`matrix[1][2] = 10`
+
+2D lists are useful for representing grids, tables, and matrices in Python. They provide a flexible and convenient way to store and manipulate data in a tabular format.
+
+The whole code:
+
+``` Python
+# this is an example of a 2D lists
+# 2D lists --> lists inside lists
+
+# lets create a 3*3 matrix using 2D lists
+
+matrix = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+print(matrix)
+# this matrix has 3 rows and 3 columns
+
+# we can access individual elements within a 2D list using the row and column indices 
+# the indices start from 0 
+
+# we want to access the element in the first row and first column:
+print(matrix[0][0])
+
+# how about in the second row and third column?
+print(matrix[1][2])
+```
 
 
 
