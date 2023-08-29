@@ -69,6 +69,7 @@ Let's first talk about the simplest data types in Python: numbers and strings. S
 ``` Python
 num_int = 10 # this is an integer
 ```
+
 Or we can assign a float number to a variable:
 
 ``` Python
@@ -93,19 +94,46 @@ There are different math functions (Collections of code that we run and can perf
 ``` Python
 print(max(num_int, 9))
 ```
+
 - min is the opposite
 - abs finds the absolute value of a number
+
 ``` Python
 print(abs(-num_int))
 ```
+
 - pow gets the first number to the power of the second number
+
 ``` Python
 print(pow(num_int, 2))
 ```
 
 - round will allow us to round a number either round down or up
+
 ``` Python
 print(round(num_float))
+```
+
+There are some other math functions that should be imported to get access to them. `math` is a module and by the following code we can have access to those functions inside the `math`:
+
+``` Python
+from math import *
+```
+This means that you can now access all of the functions in the `math` library (a library of functions that are coded by other people and we don’t need to recreate them) without having to prefix them with `math.`.
+
+- `floor` will chop off the decimal point
+``` Python
+print(floor(num_float))
+```
+
+- `ceil` will round the number up
+``` Python
+print(ceil(num_float))
+```
+
+- `sqrt` is the square root
+``` Python
+print(sqrt(num_int))
 ```
 
 
