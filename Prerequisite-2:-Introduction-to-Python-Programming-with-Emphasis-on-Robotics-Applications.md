@@ -60,7 +60,7 @@ A variable is like a container that stores data. It can be a number, a text, or 
 - Tuples 
 - Dictionaries 
 
-![different data types in python](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/ce805af4-2244-4377-850f-2463489dff1b)
+![different data types in python](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/95367a60-4740-4601-a9b8-d654a5cac0a3)
 
 ### Numbers and Strings 
 
