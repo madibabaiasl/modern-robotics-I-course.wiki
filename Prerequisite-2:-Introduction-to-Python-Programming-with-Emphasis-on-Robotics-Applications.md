@@ -49,6 +49,18 @@ print(“Hello World”)
 
 And you will see that Hello World will be printed on the console. The first line that starts with # is just for human users to understand the code and it is called a comment. “ “ is used for strings. `print` will print anything that you pass to it on the console. 
 
+## Variables and data types in Python
+
+A variable is like a container that stores data. It can be a number, a text, or more complex data types. In most programming languages like C++, you need to declare a variable before using it but in Python, you just give it a name and assign a value to it. Different data types that can be stored in variables are:
+
+- Numbers: different types like integers and floats
+- Boolean value: True or False
+- Strings: plain texts
+- Lists
+- Tuples 
+- Dictionaries 
+
+![different data types in python](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/ce805af4-2244-4377-850f-2463489dff1b)
 
 
 
