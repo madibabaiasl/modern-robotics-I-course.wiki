@@ -62,6 +62,51 @@ A variable is like a container that stores data. It can be a number, a text, or 
 
 ![different data types in python](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/ce805af4-2244-4377-850f-2463489dff1b)
 
+### Numbers and Strings 
+
+Let's first talk about the simplest data types in Python: numbers and strings. Suppose we want to create a variable named num_int and assign the value of 10 to that variable. Here is how we can do it:
+
+``` Python
+num_int = 10 # this is an integer
+```
+Or we can assign a float number to a variable:
+
+``` Python
+num_float = 0.5 # this number is a float
+```
+
+We can do basic arithmetic + - / * () **(power) with numbers:
+
+``` Python
+print(num_int * (num_int + num_float))
+```
+
+We can find the remainder of the division using the modulus operator n mod m = n % m:
+
+``` Python
+print(num_int % 3)
+```
+
+There are different math functions (Collections of code that we run and can perform a basic operation for us. Functions can either modify our data or give us some information about the data) that we can use on our numbers:
+
+- max will give us the larger of the two numbers that we give to it
+``` Python
+print(max(num_int, 9))
+```
+- min is the opposite
+- abs finds the absolute value of a number
+``` Python
+print(abs(-num_int))
+```
+- pow gets the first number to the power of the second number
+``` Python
+print(pow(num_int, 2))
+```
+
+- round will allow us to round a number either round down or up
+``` Python
+print(round(num_float))
+```
 
 
 
