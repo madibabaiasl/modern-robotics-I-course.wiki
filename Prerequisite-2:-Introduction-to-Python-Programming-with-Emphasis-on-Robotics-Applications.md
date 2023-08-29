@@ -136,6 +136,20 @@ print(ceil(num_float))
 print(sqrt(num_int))
 ```
 
+If you write `import math`, then to access the functions inside the math module, you need to, for example, say `math.exp()` to access the exponential function:
+
+``` Python
+print(math.exp(num_int))
+```
+
+You can also import a library as a preferred name for simplicity and of course if you’re lazy:
+
+``` Python
+import math as m
+print(m.exp(num_int))
+```
+
+
 
 
 
