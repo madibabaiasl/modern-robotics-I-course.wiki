@@ -149,6 +149,76 @@ import math as m
 print(m.exp(num_int))
 ```
 
+Now let’s combine strings and numbers. Type the following command in the VS code:
+
+``` Python
+print(“There are “ + str(num_int) + “ arm robots in the factory, “ + str(num_float) + “ of them are broken.”)
+```
+
+The `str()` function creates a string version of the object (any Python data type) passed as an argument to it. It can be used to convert an integer into a string. The output of the above code is:
+
+There are 10 arm robots in the factory, 0.5 of them are broken. 
+
+Note that here we concatenated different strings meaning that we added different strings together.
+
+You can also write this like the following and it will give the same result:
+
+``` Python
+print(“There are “, num_int, “ arm robots in the factory, “, num_float, “ of them are broken.”)
+```
+
+Note: \n will create a new line inside a string. 
+
+
+You can assign a string to a variable:
+
+``` Python
+factory_name = “ABC”
+print(“The factory’s name is “ + factory_name)
+```
+
+Note that here you do not need to use the `str()` function since the `factory_name` variable is already of the data type string. 
+
+You can access different characters in a string using [] notation:
+
+``` Python
+print(“The first character in the factory name is ” + factory_name[0])
+print(“The third character in the factory name is ” + factory_name[2])
+```
+
+Note that indexes in Python start from 0.
+
+We can use different functions with strings:
+
+- Make the factory name all lower:
+
+``` Python
+print(factory_name.lower())
+```
+
+- Check to see if it is lower:
+
+``` Python
+print(factory_name.islower())
+```
+
+We can do similar with .upper() and isupper() functions. 
+
+You can also combine different functions:
+
+``` Python
+print(factory_name.upper().isupper())
+```
+
+This will first convert the phrase to upper case and then we will get `True` value because it checks to see if it is all upper. 
+
+We can figure out the length of the string using `len()` function:
+
+``` Python
+print(len(factory_name))
+```
+
+
 
 
 
