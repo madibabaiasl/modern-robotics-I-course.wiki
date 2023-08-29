@@ -361,6 +361,138 @@ You can reverse the order of a list using the `reverse()` method. The reverse() 
 robot_brands.reverse()
 ```
 
+You can find the length of a list using the `len()` function:
+
+``` Python
+print(len(robot_brands))
+```
+
+`extend` function will allow us to get a list and append another list to it:
+
+``` Python
+robot_brands1 = [“yaskawa”, “stabuli”]
+robot_brands.extend(robot_brands1)
+print(robot_brands)
+```
+
+`pop` gets rid of the last element in the list:
+
+``` Python
+robot_brands.pop()
+```
+
+Now I want to know if a certain value is in the list and get the index of the value:
+
+``` Python
+print(robot_brands.index("ABB"))
+```
+
+We can also count the number of times a value is repeated:
+
+``` Python
+print(robot_brands.count("ABB"))
+```
+
+`copy` function as the name suggest makes a copy of a list:
+
+``` Python
+robot_brands2 = robot_brands.copy()
+print(robot_brands)
+print(robot_brands2)
+```
+
+You can iterate through a list using a for loop. The for loop will iterate through the list, and it will assign each item in the list to the variable that you specify. For example, the following code iterates through the robot_brands list and prints each item:
+
+``` Python
+for robot_brand in robot_brands:
+    print(robot_brand)
+```
+
+You can remove everything with `clear`:
+
+``` Python
+robot_brands.clear()
+```
+
+Lists are a very powerful data structure, and they can be used to store a wide variety of data.
+
+The whole code:
+
+``` Python
+num_int = 10 # this is an integer
+num_float = 0.5 # this is a float
+
+# combining numbers with strings
+print("There are " + str(num_int) + " arm robots in the factory, "+ str(num_float) + " of them are broken.") 
+
+# using string variables
+factory_name = "ABC"
+print("The factory's name is " + factory_name)
+
+# list of robot brands
+robot_brands = ["ABB", "KUKA", "FANUC", "Omron"]
+
+print(robot_brands)
+
+# access the second robot brand in the above list
+print(robot_brands[1])
+
+# print the first three items in the list
+print(robot_brands[:3])
+
+# add another manufacturer "UR" to the above list
+robot_brands.append("UR")
+print(robot_brands)
+
+# remove the manufacturer that we just added
+robot_brands.remove("UR")
+print(robot_brands)
+
+# insert the manufacturer "UR" to the second index
+robot_brands.insert(1, "UR")
+print(robot_brands)
+
+# sort() function --> sorts the list in assending order
+robot_brands.sort()
+print(robot_brands)
+
+# reverse the order of the list
+robot_brands.reverse()
+print(robot_brands)
+
+# length of the list
+print(len(robot_brands))
+
+# we now want to append another list to the robot_brands list
+robot_brands_1 = ["Yaskawa", "Staubli"]
+robot_brands.extend(robot_brands_1)
+print(robot_brands)
+
+# we want to get rid of the last element of the robot_brands list
+robot_brands.pop()
+print(robot_brands)
+
+# find the index of the value "ABB"
+print(robot_brands.index("ABB"))
+
+# now let's find out how many times "ABB" is repeated 
+print(robot_brands.count("ABB"))
+
+# we want to make a copy of the robot_brands list
+robot_brands2 = robot_brands.copy()
+print(robot_brands)
+print(robot_brands2)
+
+
+# we can iterate through a list with a for loop
+for robot_brand in robot_brands:
+    print(robot_brand)
+
+
+# we can remove everything in a list with clear function
+robot_brands.clear()
+print(robot_brands)
+```
 
 
 
