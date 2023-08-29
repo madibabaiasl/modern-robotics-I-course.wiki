@@ -1,5 +1,6 @@
 ## Video Version of the Lesson
 
+https://youtu.be/hG2uOzL9Vc4
 
 ## Introduction
 
