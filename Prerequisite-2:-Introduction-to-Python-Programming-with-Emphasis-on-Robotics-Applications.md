@@ -543,7 +543,142 @@ print(matrix[0][0])
 print(matrix[1][2])
 ```
 
+### Tuple
 
+Another data type that we can store in a variable is a Tuple.
+
+In Python, a tuple is an ordered collection of values. Tuples are similar to lists, but they are immutable, which means that they cannot be changed once they are created. Tuples are created by enclosing a comma-separated list of values in parentheses. For example, the following code creates a tuple of robotic engineers in the factory:
+
+``` Python
+robotic_engineers = (“Hannah”, “Jim”, “Bella”, “John”)
+```
+
+Tuples can be indexed and sliced just like lists. For example, the following code prints the second value in the tuple:
+
+``` Python
+print(robotic_engineers[1])
+```
+
+Tuples can also be unpacked into multiple variables. For example, the following code unpacks the tuple into the variables e1, e2, e3, and e4:
+
+``` Python
+e1, e2, e3, e4 = robotic_engineers
+print(e1, e2, e3, e4)
+```
+
+Tuples can be used to store any type of data, including strings, numbers, lists, and other tuples. They are often used to store data that does not need to be changed, such as the names of people in a group or the coordinates of a point on a map.
+
+If we try to change anything inside the tuple, we'll get an error:
+
+``` Python
+Robotic_engineers[1] = “Bob”
+```
+
+We can also make a list of tuples:
+
+``` Python
+robotic_partners = [(“Hannah”, “John”), (“Jim”,”Bella”)]
+print(robotic_partners)
+```
+
+The whole code that I wrote in the video:
+
+``` Python
+# this section is about tuples
+
+robotic_engineers = ("Hannah", "Jim", "Bella", "John")
+print(robotic_engineers)
+
+# print the 2nd value in the tuple
+print(robotic_engineers[1])
+
+# unpack the tuple into the variables e1, e2, e3, and e4 that stand for engineers 1 through 4
+
+e1, e2, e3, e4 = robotic_engineers
+print(e1, e2, e3, e4)
+print(e3)
+
+# we cannot change anything inside the tuple
+# robotic_engineers[1] = "Bob"
+
+# we can make a list of tuples
+robotic_partners = [(robotic_engineers[0],robotic_engineers[3]), (robotic_engineers[1], robotic_engineers[2])]
+print(robotic_partners)
+print(robotic_partners[0])
+```
+### Dictionaries 
+
+The other data type is dictionaries.
+
+A dictionary is a data structure that stores data in key-value pairs. We can create these pairs and when we want to access the info, we can refer it by its key. Keys are unique (cannot be repeated), case-sensitive, and they can be any immutable type, such as strings, numbers, or tuples. Values can be of any type.
+
+You can access the values via their keys here. 
+
+<img width="361" alt="image" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/14ce3af6-cb39-4e43-be8e-54f3db40aadb">
+
+To create a dictionary in Python, we must enclose a sequence of elements inside curly brackets and separate them with commas. 
+
+Example 1: A robot arm is trying to sort the objects in its environment based on color. Make a dictionary that maps the name of the object to its color. 
+
+``` Python
+# this dictionary maps the name of the object to its corresponding color
+
+objects_colors = {
+    "ball": "red",
+    "cube": "green",
+    "flower": "pink",
+    "pyramid": "blue"
+
+}
+
+print("the ball is " + objects_colors["ball"])
+print("the cube is " + objects_colors["cube"])
+
+print(objects_colors.get("floer", "no such object"))
+```
+
+Here you see that I used .get() method to retrieve the value associated with a key. If the key is found in the dictionary, it returns the corresponding value. However, if the key is not found in the dictionary, it returns a default value provided as the second argument to the .get() method.
+
+As another example, we want to create a dictionary for a robot arm with three revolute joints and this dictionary has three keys, corresponding to the three joints in a robot arm. Each key has three values: the minimum angle, the maximum angle, and the default angle. The minimum and maximum angles define the range of motion for each joint, while the default angle is the angle that the joint is set to when the robot arm is first turned on.
+
+``` Python
+# a dictionary that maps robot arm joints to their corresponding min, max, and default joint angles
+import math as m
+
+arm_dict = {
+    "joint1": {
+        "min" : -m.pi/2,
+        "max" : m.pi/2,
+        "default" : 0,
+    },
+
+        "joint2": {
+        "min" : -m.pi,
+        "max" : m.pi,
+        "default" : 0,
+    },
+
+        "joint3": {
+        "min" : -m.pi/2,
+        "max" : m.pi/2,
+        "default" : 0,
+    },
+
+}
+
+
+# now we can access the keys and values in this dictionary
+joint_angles_1 = arm_dict["joint1"]
+print(joint_angles_1)
+
+# you can also access to individual angles within each joint in the dictionary
+# this gives the max angle of joint 2
+print(arm_dict["joint2"]["max"])
+
+# print the min angle of joint3
+print(arm_dict["joint3"]["min"])
+```
+So, they were the most common data types in python. Now let's talk about functions and the return statement. 
 
 
 
