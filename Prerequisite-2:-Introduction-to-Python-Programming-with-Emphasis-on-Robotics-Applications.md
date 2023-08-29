@@ -1421,6 +1421,17 @@ In the next part, we showed the creation of a 2 by 6 matrix using NumPy. We crea
 
 This was an introduction to Python programming for robotics applications that covered the basics to help you get started. It can be a stepping stone for you to learn more advanced topics, especially in object-oriented programming. 
 
+## Instructions for This Lesson
+- Watch and study the video version before coming to the class
+- We will practice the codes in class in 2 and probably 3 sessions but not more than 3 sessions.
+- For this lesson, create a GitHub repository for the Modern Robotics course and you should upload your codes to that repository and to a folder named "Prereq 2: Intro to Python programming". If you do not know how GitHub works, watch the video below (you do not need to learn everything just how to open a Github account and create a repository):
+
+https://youtu.be/RGOj5yH7evk 
+
+**Note:** An engineering student without a GitHub page is like a graphic artist without a portfolio (what does an employer think of a graphics artist with no portfolio? You get the idea). You can use it to collaborate on writing codes and also you can version control meaning that you can see your code progress over time. You can also create wiki pages for your projects for others to use and you can use other people's codes and never start from scratch on a project.
+
+**This GitHub page with codes in it is the lab report for this lesson.  **
+
 ## References
 - https://link.springer.com/book/10.1007/978-1-4842-3204-0
 - https://www.udacity.com/course/introduction-to-python--ud1110
