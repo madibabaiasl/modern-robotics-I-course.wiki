@@ -722,7 +722,6 @@ wheel_area = calc_wheel_area(wheel_radius)
 print("The area of the wheel is", wheel_area)
 ```
 
-
 ## Conditional statements: if statements
 
 In Python, the if statement is used for conditional execution. It allows you to execute certain blocks of code based on whether a specified condition is true or false. Here's a brief explanation of the if statement syntax:
@@ -765,7 +764,7 @@ else:
 
 In a real situation, you should read from the joystick input data and input the real data to the program and then command the joint motors to rotate accordingly. 
 
-Another example: 
+**Another example: **
 
 Let's consider a mobile robot is equipped with two proximity sensors that detect obstacles. If any of the sensors detect an obstacle within a certain range, the robot should stop and display a warning message. Otherwise, it should continue moving forward. Here's an example implementation:
 
@@ -793,7 +792,7 @@ Let’s also see a general example: write a Python function that gives us the mi
 
 Boolean table:
 
-<img width="391" alt="image" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/b528a1d4-51dc-447c-8bb2-d300785ca200">
+<img width="373" alt="boolean table min of three numbers" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/13be4879-0c15-4838-b15c-763a1edbc7f5">
 
 ``` Python
 # in this example we want to write a function that gives us the minimum number of three numbers that we pass to it
