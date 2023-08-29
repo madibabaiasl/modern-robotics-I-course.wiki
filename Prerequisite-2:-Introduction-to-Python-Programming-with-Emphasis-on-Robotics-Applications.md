@@ -812,4 +812,259 @@ def min_num(a,b,c):
 print(min_num(2,-1,0))
 ```
 
+## While loops
 
+In Python, a while loop is a control flow statement that allows you to repeatedly execute a block of code as long as a certain condition is true. The general syntax of a while loop in Python is as follows:
+
+``` Python
+while condition:
+    # code to be executed
+```
+
+Here's how a while loop works:
+- The condition is evaluated. If it is true, the code block inside the loop is executed. If it is false, the loop is exited, and the program continues with the next statement after the loop.
+- After executing the code block, the condition is checked again.
+- If the condition is still true, the code block is executed again. This process continues until the condition becomes false.
+
+It's important to be cautious while working with while loops to avoid infinite loops. An infinite loop occurs when the condition always remains true, causing the loop to execute indefinitely. To avoid this, ensure that the condition eventually becomes false. 
+
+While loops are very flexible and can be used in various situations. They are particularly useful when the number of iterations is unknown or dependent on a certain condition.
+
+As an illustrative example suppose that we have a robot that will move forward until it encounters an obstacle. 
+
+``` Python
+# in this example we want to simulate a situation where a robot moves forward until it encounters an obstacle
+import time
+import random 
+
+# the move_robot() function simulates the robot's movement
+
+def move_robot(distance):
+    print("Moving robot forward ...")
+    # now we want to simulate the time it takes for the robot to move forward by giving some delay
+    time.sleep(1)
+    print(f"The robot has moved {distance} units.")
+    # note that f"..." is used to create formatted string literals aka f-strings 
+    # it is introduced in python 3.6 and allows you to embed expressions inside string literals
+
+
+# now we should write a function for obstacle detection
+def detect_obstacle():
+    # simulating obstacle detection
+    obstacle = random.choice([True, False])
+    return obstacle 
+# the random.choice() function is part of the random module in python
+# it allows you to select a random element from a sequence such as a list, tuple or string 
+# because we are simulating a situation here and we do not have real obstacles we randomly choose whenever an obstacle is present
+
+# robot's initial position
+position = 0
+
+# we will keep moving the robot until an obstacle is detected
+while not detect_obstacle():
+    # now we should generate a random distance to move fw (because we are simulating and it's not a real scenario)
+    distance = random.randint(1, 5)
+    # here we call the move_robot() function to move the robot fw by the randomly generated distance 
+    move_robot(distance)
+    # now we will add this distance to the position of the robot
+    # here we update the position of the robot
+    position += distance
+
+# here the while loop continues to execute as long as the detect_obstacle() function returns False meaning that there is no obstacle. 
+# if it becomes True, then it means that there is an obstacle and the loop is exited and a message will print showing that there is an obstacle
+# and the control system should take action accordingly and commands the actuators to stop the robot
+
+
+print("Obstacle is detected! Stopping the robot.")
+# we also print the final position of the robot
+print(f"The final position of the robot is {position}")
+```
+
+Note that in this example, obstacle detection and robot movement are simulated for illustration purposes. In a real robotic application, you would have actual sensors and control mechanisms to detect obstacles and move the robot accordingly.
+
+## For loops
+
+In Python, a for loop is a control flow statement used for iterative execution. It allows you to iterate over a sequence of elements, such as a list, tuple, string, or any other iterable object. The basic syntax of a for loop in Python is as follows:
+
+``` Python
+for element in iterable:
+    # Code block to be executed
+```
+
+Here's a breakdown of the components:
+- element: This is a variable that takes the value of the next item in the iterable for each iteration. You can choose any valid variable name you prefer.
+- iterable: This is a sequence of elements that can be iterated over. It can be a list, tuple, string, range, or any other iterable object.
+
+The code block under the for loop is indented and executed repeatedly for each element in the iterable. The loop continues until all elements in the iterable have been processed.
+
+It's important to note that you can combine for loops with conditional statements (such as if-else) and other control flow statements to create more complex logic within the loop.
+
+Here I will give you a supper simple example to get the idea.
+
+``` Python
+# this is for the for loops section
+# these are very basic and easy examples
+# more to come in the classes and objects section
+
+# we can use for loop with strings
+# a loop that iterates over each character in the string "Robotics" and prints each character on a separate line
+
+for letter in "Robotics":
+    print(letter)
+
+# we can also use for loops with other data types like lists
+# Here we defined a list called robotics_engineers containing the names of several robotics engineers, and then we used a for loop to # iterate through each engineer's name in the list and print each name on a separate line. 
+
+robotics_engineers = ["Tim", "Hannah", "John", "Bella"]
+for robotic_engineer in robotics_engineers:
+    print(robotic_engineer)
+
+# let's do another for loop with the indexes
+# Here, we are using a for loop to iterate through the indices of the robotics_engineers list, and for each index, we are printing both the # index itself and the corresponding element (name of the robotic engineer) from the list.
+
+for index in range(len(robotics_engineers)):
+    print(index)
+    print(robotics_engineers[index])
+
+# you can loop through a series of numbers or range of numbers
+# The range function in Python generates a sequence of numbers starting from the first argument and ending at one less than the second argument. So the numbers generated will be from 3 to 9.
+for number in range(3, 10):
+    print(number)
+```
+
+### Nested Loops
+
+A nested loop means loops inside the loops. You can iterate over the elements of a 2D list using nested loops. The outer loop iterates over the rows, and the inner loop iterates over the columns. This allows you to perform operations on each element of the grid.
+
+Here's an example that demonstrates iterating over a 2D list:
+
+``` Python
+# this is for the nested loop section
+# nested loops --> loops inside the loops
+
+# we can iterate over the elements of a 2D list using nested loops
+# the outer loop iterates over the rows 
+# the inner loop iterates over the columns 
+
+# let's go back to the example of the 2D list
+matrix = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+
+for row in matrix:
+    for element in row:
+        print(element)
+```
+In this example, the outer loop iterates over each row of the matrix, and the inner loop iterates over each element in the current row, printing its value.
+
+## Classes and objects
+
+In previous sections, we saw different data types in Python like numbers, strings, and boolean values, and structures like lists or dictionaries that can store our data. 
+
+But, there are lots of other things that cannot be represented by these data types like a person, a computer, a robot, etc. These cannot be covered by the data types that we have in Python. With classes and objects we can create our own data types for anything we want. For instance, a robot data type represents a robot. We can store all the information that we want to know about the robot inside that data type and Python will create a class for it. 
+
+In Python, classes and objects are the fundamental concepts of object-oriented programming (OOP). Classes define the blueprint or template for creating objects, and objects are instances of those classes.
+
+Let's start by understanding the basics of classes and objects:
+
+Class: A class is a user-defined blueprint or prototype that defines the attributes (data) and methods (functions) that an object of that class can have. It serves as a template for creating objects. In Python, a class is defined using the class keyword. With class, we can define our own data type. 
+
+Object: An object is an instance of a class. It is created using the class as a template and has its own unique set of attributes and can perform actions defined in the class's methods.
+
+Once an object is created, you can access its attributes and call its methods using the dot notation.
+
+Objects created from the same class can have different attribute values while sharing the same methods defined in the class.
+
+Classes and objects allow you to organize and encapsulate data and functionality in a structured manner, making code more modular, reusable, and easier to maintain.
+
+Let’s define a simplified robot arm class that has the attributes of name, length, weight, color, and position. We want to define two methods in this class: move that moves the robot’s position by certain angles and display_info that displays information about the robot including its new position. 
+
+``` Python
+# this is about creating a simple robot arm class
+
+# here the RobotArm class has the attributes of name, length, weight, and color and also position
+# we use the methods move and displaye_info to rotate the robot and display the information
+# the __init__ method serves as the constructor and initializes the robot arm's attributes when an object is created from the class
+# the move method takes an angle parameter and updates the robot arm's position by adding the angle to the current position
+# the display_info method prints the robot arm's name, length, weight, color, and current position
+# here suppost that our robot arm only has one link and one joint --> 1 degree of freedom
+class RobotArm:
+    def __init__(self, name, length, weight, color):
+        self.name = name
+        self.length = length
+        self.weight = weight
+        self.color = color
+        self.position = 0
+
+    def move(self, angle):
+        self.position += angle
+
+    def display_info(self):
+        print(f"Name: {self.name}")
+        print(f"Length: {self.length} cm")
+        print(f"Weight: {self.weight} kg")
+        print(f"Color: {self.color}")
+        print(f"Position: {self.position} degrees")
+
+
+"""
+note that whatever I write between these three times quotation marks will not be executed
+this is another way to write comments like using #
+note that this is for the humans only to understand the code
+
+"""
+
+# now let's create an object of the RobotArm class and utilize its attributes and methods
+
+# here we create an object arm1 of the RobotArm class 
+# we provided it with arguments Armrob, 50, 10, and Black to the constructor 
+arm1 = RobotArm("Armrob", 50, 10, "Black")
+# here we call the move method to update the arm's position by 45 deg and display its information using the display_info method
+arm1.move(45)
+arm1.display_info()
+
+# here we again call move method to further change the arm's position by -15 deg and display the updated information
+arm1.move(-15)
+arm1.display_info()
+```
+
+Accessing the functions in a class by an object:
+
+``` Python
+# we can also access to everything in the class from outside of the class using import function
+# let's take a look at the RobotArm class again
+
+class RobotArm:
+    def __init__(self, name, length, weight, color):
+        self.name = name
+        self.length = length
+        self.weight = weight
+        self.color = color
+        self.position = 0
+
+    def move(self, angle):
+        self.position += angle
+
+    def display_info(self):
+        print(f"Name: {self.name}")
+        print(f"Length: {self.length} cm")
+        print(f"Weight: {self.weight} kg")
+        print(f"Color: {self.color}")
+        print(f"Position: {self.position} degrees")
+```
+
+``` Python
+# here we can import that class and all of the objects can access the methods in it
+
+from RobotArm import RobotArm
+
+# the first RobotArm refers to RobotArm.py and the second refers to the class name
+
+arm1 = RobotArm("Armrob", 50, 10, "Black")
+arm1.move(45)
+arm1.display_info()
+
+arm1.move(-15)
+arm1.display_info()
+
+# as you can see we can acess the methods (functions) inside the class by importing it 
+# here the arm1 object can access all the functions inside the RobotArm class
+```
