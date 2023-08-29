@@ -1418,5 +1418,4 @@ We first began by importing the NumPy library and giving it an alias 'np'. Then 
 
 In the next part, we showed the creation of a 2 by 6 matrix using NumPy. We created a matrix as a NumPy array called x. This array is constructed using nested lists, where each sublist represents a column of the matrix. The matrix is created with 2 columns and 6 rows. Again we used the .shape attribute of the NumPy array x to display the dimensions of the matrix. The result of x.shape is (2, 6), indicating that the matrix has 2 rows and 6 columns.
 
-
-
+This was an introduction to Python programming for robotics applications that covered the basics to help you get started. It can be a stepping stone for you to learn more advanced topics, especially in object-oriented programming. 
