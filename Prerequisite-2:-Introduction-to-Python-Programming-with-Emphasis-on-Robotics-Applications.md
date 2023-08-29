@@ -305,6 +305,63 @@ print(factory_name.replace("ABC", "DEF")) # replaces the name of the factory wit
 
 ```
 
+### Lists
+
+A list is a data structure that allows you to store a collection of values. Lists are one of the most commonly used data structures in Python, and they are very versatile. You can use lists to store numbers, strings, objects, or any other type of data. Lists are created using square brackets []. The items in a list are separated by commas. 
+
+For example, the following creates a list of robot manufacturers in the factory example:
+
+``` Python
+robot_brands= [“ABB”, “KUKA”, “FANUC”, “Omron” ] 
+```
+
+You can access the items in a list using their index. The index of the first item in a list is 0, the index of the second item is 1, and so on. For example, the following code prints the second item in the robot_brands list:
+
+``` Python
+print(robot_brands[1])
+```
+
+You can also use slices to access a range of items in a list. For example, the following code prints the first three items in the list:
+
+``` Python
+print(robot_brands[:3])
+```
+
+You can add items to a list using the append() method. For example, the following code adds another manufacturer with the number of robots to the above list:
+
+``` Python
+robot_brands.append(“UR”)
+print(robot_brands)
+```
+
+You can remove items from a list using the `remove()` method. For example, the following code will remove the manufacturer that we just added:
+
+``` Python
+robot_brands.remove(“UR”)
+print(robot_brands)
+```
+
+`insert` will also get the index where you want to insert another item:
+
+``` Python
+robot_brands.insert(1, “UR”)
+```
+
+This time it will insert it into the second index.
+
+You can sort a list using the `sort()` method. The `sort()` method sorts the list in ascending order:
+
+``` Python
+robot_brands.sort()
+```
+
+You can reverse the order of a list using the `reverse()` method. The reverse() method reverses the order of the list in place:
+
+``` Python
+robot_brands.reverse()
+```
+
+
 
 
 
