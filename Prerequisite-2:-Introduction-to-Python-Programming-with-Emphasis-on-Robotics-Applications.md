@@ -1065,6 +1065,351 @@ arm1.display_info()
 arm1.move(-15)
 arm1.display_info()
 
-# as you can see we can acess the methods (functions) inside the class by importing it 
+# as you can see we can access the methods (functions) inside the class by importing it 
 # here the arm1 object can access all the functions inside the RobotArm class
 ```
+### Inheritance
+
+Inheritance is a fundamental concept in object-oriented programming (OOP) that allows classes to inherit attributes and methods from other classes. It enables code reuse, promotes modularity, and facilitates the creation of hierarchies and relationships between classes.
+
+In Python, you can create a new class by deriving it from an existing class. The existing class is called the "parent" or "base" class, and the new class is called the "child" or "derived" class. The child class inherits all the attributes and methods of the parent class and can also add its own unique attributes and methods.
+
+Inheritance allows the child class to reuse the code and behavior defined in the parent class while extending or modifying it to suit its specific needs. It promotes code reusability, reduces redundancy, and allows for more flexible and modular code organization.
+
+In other words, we can define a bunch of attributes and functions inside a class and then we can create another class and we can inherit all of those attributes. 
+
+We can basically have one class that has all the functionality of another class without having to physically write out any of the same methods and attributes. 
+
+Let's explore the concept of inheritance with an example:
+
+Suppose we want to create a program to simulate different types of robots. We can start by creating a base class called Robot that defines common characteristics and behaviors of robots. Here's an example:
+
+Robot.py:
+
+``` Python
+# this is about inheritance in Python
+
+# suppose we want to create a program to simulate different types of robots
+# first we will create a base class called Robot that defines common characteristics or robots
+
+class Robot:
+    def __init__ (self, name, DOFs):
+        self.name = name 
+        self.DOFs = DOFs
+
+    def introduce(self):
+        print(f"I am {self.name}, a {self.DOFs} DOF robot.")
+
+    
+    def move(self):
+        print("I can move.")
+```
+
+In this Robot class, we have defined an __init__ method to initialize the name and dof of the robot, an introduce method to introduce the robot, and a move method to indicate that the robot can move.
+
+Now, let's say we want to create specific types of robots, such as a WheeledRobot and a FlyingRobot, that inherit from the base Robot class. We can define these classes as follows:
+
+WheeledRobot.py:
+
+``` Python
+# now we want to create specific types of robots such as a wheeled robot that can inherit from the base Robot class
+
+# this means that from the Robot.py we import the Robot class
+
+from Robot import Robot
+
+class WheeledRobot(Robot):
+    def __init__ (self, name, DOFs, num_wheels):
+        super().__init__ (name, DOFs) # here we inheretited the name and DOFs from the Robot class
+        self.num_wheels = num_wheels
+    
+    def move(self):
+        print(f"I am a wheeled robot with {self.num_wheels} wheels.")
+        super().move() # here we called the move method from the base class
+```
+
+FlyingRobot.py:
+
+``` Python
+# now we want to create another specific type of robots like a flying robot that will inherit from the Robot class
+
+# frist we import Robot class from Robot.py
+
+from Robot import Robot
+# here we follow a similar pattern to the WheeledRobot class
+class FlyingRobot(Robot):
+    def __init__ (self, name, DOFs, max_altitude):
+        super().__init__ (name, DOFs) # we inherit these attributes from the Robot class
+        self.max_altitude = max_altitude
+    
+    def move(self):
+        print(f"I am a flying robot with a max altitude of {self.max_altitude}.")
+        super().move() # we also call the move method from the base class
+```
+
+main_inheritance.py:
+
+``` Python
+# let's now create some instances of these classes and see how they behave
+
+from WheeledRobot import WheeledRobot
+from FlyingRobot import FlyingRobot 
+
+robot1 = WheeledRobot("Rover", 3, 4)
+robot1.introduce() # this is the introduce function that we created in the Robot class and WheeledRobot class inherited from it
+robot1.move() # this will provide its own definition of the move function and also the inherited move function from the Robot class
+
+
+robot2 = FlyingRobot("DroneX", 6, 100)
+robot2.introduce()
+robot2.move()
+
+# here you saw that the instance of WheeledRobot and FlyingRobot inherit the introduce and move methods from the Robot base class.
+# they also have their own specialized implementations of the move method specific to them
+
+# here you saw that by using inheritance we can easily extend and customize classes to represent different types of robots 
+# while reusing common code from the base class
+```
+
+## Reading Files
+
+Reading external files like a text file, or a CSV file in Python is a common task when working with data or text files. 
+
+Let's say you have a file called "sensor_data.txt" that contains readings from a temperature sensor in different time stamps. Each line of the file represents a timestamped temperature reading. Here's the example content of the "sensor_data.txt" file:
+
+[sensor_data.txt](https://github.com/madibabaiasl/modern-robotics-I-course/files/12465385/sensor_data.txt)
+
+read_sensor_data.py:
+
+``` Python
+# to read this file, we should first open it
+
+with open("intro to python/sensor_data.txt", "r") as file:
+    # now iterate over each line
+    for line in file:
+        # split the line into timestamp and temprature:
+        timestamp, temprature = line.strip().split(", ")
+
+        # now we can process the data
+        print("Timestamp: ", timestamp)
+        print("Temprature: ", temprature)
+```
+
+
+In this example, we open the file using the open() function with the file name "sensor_data.txt" and mode "r" for reading. The with statement ensures that the file is properly closed after we finish reading.
+
+Inside the loop, each line is split using the split() method with ", " as the separator. This separates the timestamp and temperature values. The strip() method removes any leading or trailing whitespace from the line.
+
+You can then process the data as per your requirements. In this example, we simply print the timestamp and temperature for each line.
+
+Note: Make sure the "sensor_data.txt" file is in the same directory as your Python script or provide the full path to the file if it's located elsewhere on your system.
+
+There are also writing and appending modes onto files in Python that have less application for our cases so if you like to learn them you can learn them on your own. 
+
+## Modules and pip command
+
+In Python, a module is a file containing Python definitions, statements, and functions that can be imported and used in other Python programs. It provides a way to organize and reuse code, making your programs more modular and easier to manage. Modules are an essential concept in Python programming and are used extensively in large projects.
+
+Here's a breakdown of the key aspects of modules in Python:
+
+Creating a Module:
+
+- A module is simply a Python file with a .py extension.
+- To create a module, you can start by writing your Python code in a file and save it with a meaningful name and the .py extension.
+- For example, if you create a module called my_module.py, it can be imported into other Python programs.
+
+Importing Modules:
+
+- To use a module in your program, you need to import it.
+- You can import an entire module or specific objects (functions, classes, variables) from it.
+- The import statement is used for importing modules. For example:
+
+import my_module
+
+Accessing Module Objects:
+
+- Once a module is imported, you can access its objects using dot notation.
+
+For example, if my_module contains a function called my_function, you can call it as follows:
+my_module.my_function()
+
+Module Aliases:
+
+- You can assign an alias to a module to provide a shorter or more convenient name.
+- Aliases are created using the as keyword during the import statement.
+
+Here's an example:
+
+``` Python
+import my_module as mm
+mm.my_function()
+```
+Importing Specific Objects:
+
+- If you only need certain objects from a module, you can import them directly, rather than importing the entire module.
+- This approach can save memory and improve code readability.
+
+Here's an example:
+
+``` Python
+from my_module import my_function, my_variable
+my_function()
+print(my_variable)
+```
+
+Creating Your Own Modules:
+
+- To create your own module, you can define functions, classes, and variables within a Python file.
+- You can use these modules in other Python programs by importing them.
+- It is good practice to include a brief description of the module's purpose using docstrings (a string at the beginning of a module or function) to provide documentation for users.
+
+Standard Library Modules:
+
+- Python comes with a vast standard library that provides many modules for common tasks.
+- These modules offer functionalities such as file I/O, mathematical operations, networking, regular expressions, and more.
+- You can import and use these modules in your programs without any additional installation.
+
+Third-Party Modules:
+
+- In addition to the standard library, Python has a rich ecosystem of third-party modules available for various purposes.
+- These modules are created by the Python community and can be installed using package managers like pip.
+- Popular third-party modules include NumPy for numerical computations, Pandas for data analysis, and Django for web development.
+
+## Python Interpreter and getting input from users
+
+Python interpreter is a little environment that we can use to execute Python commands. To use the Python interpreter you should first open the command prompt that for Ubuntu it is Ctrl+Alt+T.  
+
+So first open the terminal
+Then type python3 to see the latest version of python3 and get into the python interpreter
+Now you can write quick Python code and quick test it. 
+
+Example:
+
+We want to get the user’s name and age, and then greet them using this information.
+
+First, we take information from the user in Python using the input(“prompt”) command, then we store it in the variable and then we can do some operations with that variable. 
+
+For this section, watch the video version of the lesson. 
+
+## Try Except 
+
+The try and except statements in Python are used to handle exceptions. An exception is an error that occurs during the execution of a program. If an exception is not handled, the program will crash.
+
+The try block contains the code that you want to run and that might throw an exception. The except block contains the code that you want to run if an exception occurs.
+
+Example: divide by zero
+
+``` Python
+def divide_numbers(x, y):
+    try:
+        return x / y
+    except ZeroDivisionError:
+        print("Division by zero error")
+
+print(divide_numbers(10, 2))
+print(divide_numbers(10, 0))
+```
+
+The divide_numbers() function takes two numbers as input and returns the result of dividing them. The try block tries to divide the two numbers. If the denominator is 0, a ZeroDivisionError exception will be thrown. The except block catches the ZeroDivisionError exception and prints a message.
+
+The first line of output is the result of calling divide_numbers() with 10 and 2 as input. The second line of output is the result of calling divide_numbers() with 10 and 0 as input. The ZeroDivisionError exception is caught by the except block and the message "Division by zero error" is printed.
+
+The None at the end is the result of the second print statement. This is because the divide_numbers function doesn't have a return statement for the case where a ZeroDivisionError occurs. In Python, a function that doesn't explicitly return a value implicitly returns None.
+
+In order to handle other exceptions we can use more except blocks. For instance here, we also handled the invalid input error as well:
+
+try-exept.py:
+
+``` Python
+def divide_numbers(x,y):
+    try:
+        return x/y
+    except ZeroDivisionError:
+        return "Division by zero error"
+    except:
+        return "Invalid"
+
+# here we also handled the invalid input error as well. so depending on the situation we can handle the error
+
+print(divide_numbers(5,2))
+print(divide_numbers(5,0))
+```
+
+## Numpy
+
+NumPy is a powerful Python library used for numerical computing. It provides efficient array operations and mathematical functions, making it widely used in robotics for tasks such as data processing, simulation, and control.
+
+In order to install Numpy, first open up a terminal in Ubuntu: Ctrl + Alt + T. 
+
+- first update the system
+- then install pip if it is not already installed. Remember that pip is for installing packages in Python.
+`sudo apt install python3-pip`
+
+enter the password and wait for the pip to be installed. 
+- check to see if pip is installed: `pip --version`
+- then install numpy by typing `pip3 install numpy`
+- now check numpy in the Python interpreter environment (type python3 to enter that environment) and create an array using the numpy library 
+
+See the install and test numpy video for instructions
+
+Now that it is installed, let's see how we can use it in our VS code IDE. 
+
+See the codes and videos for numpy example
+
+numpy-code.py
+
+``` Python
+# now let's test working with numpy
+
+import numpy as np
+
+v1 = np.array([1, 2, 3, 4, 5, 6])
+print(v1)
+
+# this way you can see that the v is saved as an array istead of a list 
+
+# let's define another vector
+v2 = np.array([7, 8, 9, 10, 11, 12])
+
+# we can do several vector operations
+print(v2)
+print(v1 + v2)
+
+# here the vectors should be of the same length
+
+# element-wise, matrix multiplications
+print (v1 * v2)
+
+print(v1.shape) # it shows that v1 is 6 times nothing matrix 
+# if we want to make it a 6 by 1 vector:
+v1 = np.array([[1], [2], [3], [4], [5], [6]])
+print(v1.shape)
+
+# we do the same with v2
+v2 = np.array([[7], [8], [9], [10], [11], [12]])
+print(v2.shape)
+
+# in order to do matrix multiplication, we should multiply one by the transpose of the other 
+
+print(np.matmul(v1,v2.T))
+print("or")
+print(np.matmul(v1,np.transpose(v2))) # this matrix is 6 by 6
+print(v2.T.shape) # see that it is a 1 by 6 matrix 
+
+# @ also means matrix multiplication 
+print(v1.T @ v2) # which is a 1 by 1 vector or just a number
+
+# if we want to write a for example 2 by 6 matrix:
+
+x = np.array([[[1], [2], [3], [4], [5], [6]],[[7], [8], [9], [10], [11], [12]]])
+print(x.shape)
+```
+
+Explanation of the above code:
+
+We first began by importing the NumPy library and giving it an alias 'np'. Then we created two NumPy arrays, v1 and v2. After that, we did basic element-wise vector operations. It prints the values of v2 and the result of adding v1 and v2 element-wise. Then we demonstrated the element-wise multiplication of v1 and v2. The shape attribute of the NumPy arrays is used to display their dimensions. Initially, the shape of v1 is (6,), indicating a 1-dimensional array with 6 elements. To make it a column vector, it's reshaped to have dimensions (6, 1) using double square brackets. After that, we showed how to perform matrix multiplication using the np.matmul function. Matrix multiplication between v1 and the transpose of v2 is demonstrated which results in a 6x6 matrix. Next, the transpose of a matrix is obtained using the .T attribute. The shape of v2 transposed is (1, 6), indicating a row vector. We also showed matrix multiplication using the @ operator (Python 3.5 and later). The result of v1.T @ v2 is a 1x1 matrix, essentially a scalar (a single number).
+
+In the next part, we showed the creation of a 2 by 6 matrix using NumPy. We created a matrix as a NumPy array called x. This array is constructed using nested lists, where each sublist represents a column of the matrix. The matrix is created with 2 columns and 6 rows. Again we used the .shape attribute of the NumPy array x to display the dimensions of the matrix. The result of x.shape is (2, 6), indicating that the matrix has 2 rows and 6 columns.
+
+
+
