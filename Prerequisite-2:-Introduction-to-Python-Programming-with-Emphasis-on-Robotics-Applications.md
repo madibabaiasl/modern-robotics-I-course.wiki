@@ -680,7 +680,137 @@ print(arm_dict["joint3"]["min"])
 ```
 So, they were the most common data types in python. Now let's talk about functions and the return statement. 
 
+## Functions and return statement
+
+A function is a block of code that performs a specific task. It can be used to group related code together, make code more reusable, and make code easier to read and understand.
+
+The `return` statement is used to exit a function and return a value to the caller. The value that is returned can be any Python object, such as a number, string, list, or dictionary. After the `return`, no code will be executed because when Python sees the return keyword it will break out of the code. 
+
+Functions can be passed data in two ways:
+- Arguments. Arguments are passed to a function when it is called. They can be any type of value, such as numbers, strings, lists, or dictionaries.
+- Parameters. Parameters are variables that are declared in the function definition. They are used to store the values of the arguments that are passed to the function.
+
+As a very basic example, we want to write a function that gets two numbers and returns their sum.
+
+``` Python
+def add(a,b):
+return a+b
+```
+
+This function takes two numbers as input and returns their sum. It can be called like this:
+
+``` Python
+sum = add(3,-1)
+print(sum)
+```
+
+a,b are parameters and they are used to store the values of the arguments that are passed to the function when it is called. 
+
+As another simple example, suppose that we want to write a function that gets the radius of the wheel of the robot and returns the wheel area:
+
+``` Python
+import math as m
+
+# this function will get the radius of the wheel and returns the area of the wheel
+def calc_wheel_area(radius):
+    area = m.pi * radius**2
+    return area
+
+# now we want to call this function
+wheel_radius = 0.2 # 0.2 meters
+wheel_area = calc_wheel_area(wheel_radius)
+print("The area of the wheel is", wheel_area)
+```
 
 
+## Conditional statements: if statements
+
+In Python, the if statement is used for conditional execution. It allows you to execute certain blocks of code based on whether a specified condition is true or false. Here's a brief explanation of the if statement syntax:
+
+``` Python
+if condition:
+# code to be executed if the condition is True.
+else:
+# code to be executed if the condition is False
+```
+
+The condition is an expression that evaluates to be either True or False. If the condition is true, the code block under the if statement is executed. If the condition is false, the code block under the else statement (optional) is executed.
+
+You can compare boolean values or numeric or string values. Let's see an example. 
+
+Let's say you have a robot arm with two joints, and you want to control the movement of the arm based on the input from a joystick. If the joystick is tilted to the right, the first joint should rotate in a positive direction based on the RHR, and if the joystick is tilted to the left, the first joint should move in a negative direction based on the RHR. Similarly, tilting the joystick up means moving the second joint in the positive direction, and tilting the joystick down means moving the second joint in the negative direction. 
+
+``` Python
+# we want to control a two-joint robot arm with a joystick
+# if the joystick is tilted to the right --> 1st joint rotates in + direction based on RHR
+# if the joystick is tilted to the left --> 1st joint rotates in - direction based on RHR
+# if the joystick is tilted up --> 2nd joint rotates in + direction based on RHR
+# if the joystick is tilted down --> 2nd joint rotates in - direction based on RHR
+# in neutral position --> the arm does not move
+
+# we first get the joystick input
+joystick_in = "up"
+
+if joystick_in == "right":
+    print("moving 1st joint in positive direction")
+elif joystick_in == "left":
+    print("moving 1st joint in negative direction")
+elif joystick_in == "up":
+    print("moving the 2nd joint in positive direction")
+elif joystick_in == "down":
+    print("moving the 2nd joint in the negative direction")
+else:
+    print("the joystick is in the neutral position, no movement")
+```
+
+In a real situation, you should read from the joystick input data and input the real data to the program and then command the joint motors to rotate accordingly. 
+
+Another example: 
+
+Let's consider a mobile robot is equipped with two proximity sensors that detect obstacles. If any of the sensors detect an obstacle within a certain range, the robot should stop and display a warning message. Otherwise, it should continue moving forward. Here's an example implementation:
+
+``` Python
+# in this example code we have a mobile robot that is equipped with proximity sensors and can detect obstacles 
+# if any of the sensors detect an obstacle within a certain range, the robot should stop and display a warning message
+# otherwise it should move forward
+
+sensor1_dist = 1.5 # distance read by sensor 1 in meters
+sensor2_dist = 1.2 # distance read by sensor 2 in meters
+threshold_dist = 1 # threshold distance for considering an obstacle in meters
+
+
+if sensor1_dist < threshold_dist or sensor1_dist < threshold_dist:
+    print("Warning: obstacle detected! Stopping!")
+else:
+    print("No obstacle, moving forward!")
+```
+
+If at least one sensor detects an obstacle (i.e., its reading is less than the safe distance), the code block under the if statement is executed, printing the warning message and performing additional actions to stop the robot. If none of the sensors detect an obstacle, the code block under the else statement is executed, printing "Moving forward" and performing additional actions for the robot to move forward.
+
+For an actual scenario, you should read from your sensor data and command the motors to do the action that you want the robot to do. 
+
+Let’s also see a general example: write a Python function that gives us the min number that we pass to it. 
+
+Boolean table:
+
+<img width="391" alt="image" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/b528a1d4-51dc-447c-8bb2-d300785ca200">
+
+``` Python
+# in this example we want to write a function that gives us the minimum number of three numbers that we pass to it
+
+def min_num(a,b,c):
+    if a < b and a < c:
+        return "The smallest number is " + str(a)
+    elif b < a and b < c:
+        return "The smallest number is " + str(b)
+    elif c < a and c < b:
+        return "The smallest number is " + str(c)
+    else:
+        return "They are equal"
+    
+
+
+print(min_num(2,-1,0))
+```
 
 
