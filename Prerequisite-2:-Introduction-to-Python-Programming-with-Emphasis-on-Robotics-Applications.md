@@ -2,6 +2,8 @@ This lesson will refresh your knowledge of Python programming, particularly as i
 
 Python is one of the most popular programming languages because it is easy to use and beginner-friendly. Python's core functionality can be extended with packages that can be downloaded, installed, and imported. Therefore, it is highly extensible through packages, giving the user instant gratification. 
 
+[PyPI](https://pypi.org/) is a Python package index which is the main repository for 3rd party Python software. It has over 300k packages that can be simply installed using the pip command. 
+
 <figure>
 <p align="center">
 <img width="678" alt="python for robotics_python packages" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/d49b2faa-cd62-445a-9434-2c586c9391e4">
