@@ -52,7 +52,7 @@ Check that the ROS distro is right and that it will install perception and MATLA
 
 To verify that everything is installed successfully follow the steps below:
 
-- First, check that the udev rules are configured correctly and that they are triggered by the U2D2 controller. For this check that when U2D2 is plugged into a USB port, the port name is `ttyDXL`:
+- First, check that the udev rules are configured correctly and that they are triggered by the U2D2 controller. For this **check that when U2D2 is plugged into a USB port**, the port name is `ttyDXL`:
 
 ``` ubuntu
 ls /dev | grep ttyDXL
