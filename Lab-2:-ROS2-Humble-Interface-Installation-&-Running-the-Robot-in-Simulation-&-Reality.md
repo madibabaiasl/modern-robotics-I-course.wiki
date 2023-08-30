@@ -157,7 +157,7 @@ So by the end of this part, you should know:
 - how to interact with the **real robot** through interbotix_xsarm_control package 
 - become familiar with some of concepts of the the arm's ROS2 packages like different **topics and services** that you have available. 
 
-## Guidelines for Lab 2 report:
+## Guidelines for Lab 2 report
 
 - Submit one report per group. Note that each member of the group should have an **equal contribution** to documenting and writing the report (as always be an ethical engineer and **disclose all your collaborators** including the **AI** ones).
 - The reports should follow the **same template** as Lab 1.
@@ -166,3 +166,13 @@ So by the end of this part, you should know:
 - Reports are due **one week after the class** that they completed. You can submit the report one week later than the due date for half credit.
 
 Pat yourself on the back for completing Lab 2! You've done a fantastic job.  
+
+## Possible Challenges 
+
+**Challenges:** Secure Boot issue in some laptops/desktops. For Dell laptops/desktops and some other brands we encountered an issue of difficulty installing Ubuntu and in some cases difficulty in restarting and shutting down the system.
+
+**Solutions:** For the problem of difficulty in restarting and shutting down, we noticed that these laptops have Secure Boot setup enabled in their BIOS, and that prevents the Ubuntu from booting properly. We disabled this option and some other boot options in the system BIOS. For example, for some Dell computers, the following article can be helpful:
+
+https://www.dell.com/support/kbdoc/en-us/000131655/how-to-install-ubuntu-linux-on-your-dell-pc#Do_you_need_to_Install_Ubuntu_on_your_Dell_PC
+
+For the problem of difficulty in installing Ubuntu, we reinstalled it using the "Safe Graphics" option, and that solved the issue. 
