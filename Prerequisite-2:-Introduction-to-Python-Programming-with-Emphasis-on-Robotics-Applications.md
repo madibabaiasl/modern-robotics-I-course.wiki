@@ -1424,7 +1424,7 @@ This was an introduction to Python programming for robotics applications that co
 ## Instructions for This Lesson
 - Watch and study the video version before coming to the class
 - We will practice the codes in class in 2 and probably 3 sessions but not more than 3 sessions.
-- For this lesson, create a GitHub repository for the Modern Robotics course and you should upload your codes (do not copy the codes here and try to write your own version) to that repository and to a folder named "Prereq 2: Intro to Python programming". If you do not know how GitHub works, watch the video below (you do not need to learn everything just how to open a Github account and create a repository):
+- For this lesson, create a GitHub repository for the Modern Robotics course and you should upload your codes (do not copy the codes here and try to write your own version) to that repository and to a folder named "Prereq 2: Intro to Python programming". If you do not know how GitHub works, watch the video below (you do not need to learn everything just how to open a Github account and create a repository and maybe connecting VS code to your GitHub):
 
 https://youtu.be/RGOj5yH7evk 
 
