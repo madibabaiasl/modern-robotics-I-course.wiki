@@ -176,3 +176,7 @@ Pat yourself on the back for completing Lab 2! You've done a fantastic job.
 https://www.dell.com/support/kbdoc/en-us/000131655/how-to-install-ubuntu-linux-on-your-dell-pc#Do_you_need_to_Install_Ubuntu_on_your_Dell_PC
 
 For the problem of difficulty in installing Ubuntu, we reinstalled it using the "Safe Graphics" option, and that solved the issue. 
+
+**Challenges:** The wrong time and date on the computer prevented the Ubuntu from updating and upgrading!
+
+**Solutions:** This was a weird problem and the solution as you may guess is to correct the system's time and date. 
