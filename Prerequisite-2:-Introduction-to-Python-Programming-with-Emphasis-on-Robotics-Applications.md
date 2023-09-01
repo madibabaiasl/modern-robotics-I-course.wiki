@@ -772,7 +772,7 @@ else:
 
 In a real situation, you should read from the joystick input data and input the real data to the program and then command the joint motors to rotate accordingly. 
 
-**Another example: **
+**Another example:**
 
 Let's consider a mobile robot is equipped with two proximity sensors that detect obstacles. If any of the sensors detect an obstacle within a certain range, the robot should stop and display a warning message. Otherwise, it should continue moving forward. Here's an example implementation:
 
