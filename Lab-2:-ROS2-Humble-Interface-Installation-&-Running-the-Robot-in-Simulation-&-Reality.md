@@ -165,18 +165,4 @@ So by the end of this part, you should know:
 - Submit one **1-3 minute video** that shows that your robot is actually doing what it is supposed to do (steps above). The video should start with you introducing yourself and then showcasing how your implementation of the lab on the robot actually works (all parts of this lab should be in **one video**). 
 - Reports are due **one week after the class** that they completed. You can submit the report one week later than the due date for half credit.
 
-Pat yourself on the back for completing Lab 2! You've done a fantastic job.  
-
-## Possible Challenges 
-
-**Challenges:** Secure Boot issue in some laptops/desktops. For Dell laptops/desktops and some other brands we encountered an issue of difficulty installing Ubuntu and in some cases difficulty in restarting and shutting down the system.
-
-**Solutions:** For the problem of difficulty in restarting and shutting down, we noticed that these laptops have Secure Boot setup enabled in their BIOS, and that prevents the Ubuntu from booting properly. We disabled this option and some other boot options in the system BIOS. For example, for some Dell computers, the following article can be helpful:
-
-https://www.dell.com/support/kbdoc/en-us/000131655/how-to-install-ubuntu-linux-on-your-dell-pc#Do_you_need_to_Install_Ubuntu_on_your_Dell_PC
-
-For the problem of difficulty in installing Ubuntu, we reinstalled it using the "Safe Graphics" option, and that solved the issue. 
-
-**Challenges:** The wrong time and date on the computer prevented the Ubuntu from updating and upgrading!
-
-**Solutions:** This was a weird problem and the solution as you may guess is to correct the system's time and date. 
+Pat yourself on the back for completing Lab 2! You've done a fantastic job.   
