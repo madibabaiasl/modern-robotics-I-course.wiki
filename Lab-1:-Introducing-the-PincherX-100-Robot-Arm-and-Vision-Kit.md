@@ -132,16 +132,16 @@ What you need to do is first go to https://www.overleaf.com/ and sign up. Upload
 
 ## Possible Challenges 
 
-**Challenges:** Secure Boot issue in some laptops/desktops. For Dell laptops/desktops and some other brands we encountered an issue of difficulty installing Ubuntu and in some cases difficulty in restarting and shutting down the system.
+**Challenge:** Secure Boot issue in some laptops/desktops. For Dell laptops/desktops and some other brands we encountered an issue of difficulty installing Ubuntu and in some cases difficulty in restarting and shutting down the system.
 
-**Solutions:** For the problem of difficulty in restarting and shutting down, we noticed that these laptops have Secure Boot setup enabled in their BIOS, and that prevents the Ubuntu from booting properly. We disabled this option and some other boot options in the system BIOS. For example, for some Dell computers, the following article can be helpful:
+**Solution:** For the problem of difficulty in restarting and shutting down, we noticed that these laptops have Secure Boot setup enabled in their BIOS, and that prevents the Ubuntu from booting properly. We disabled this option and some other boot options in the system BIOS. For example, for some Dell computers, the following article can be helpful:
 
 https://www.dell.com/support/kbdoc/en-us/000131655/how-to-install-ubuntu-linux-on-your-dell-pc#Do_you_need_to_Install_Ubuntu_on_your_Dell_PC
 
 For the problem of difficulty in installing Ubuntu, we reinstalled it using the "Safe Graphics" option, and that solved the issue. 
 
-**Challenges:** The wrong time and date on the computer prevented the Ubuntu from updating and upgrading!
+**Challenge:** The wrong time and date on the computer prevented the Ubuntu from updating and upgrading!
 
-**Solutions:** This was a weird problem and the solution as you may guess is to correct the system's time and date.
+**Solution:** This was a weird problem and the solution as you may guess is to correct the system's time and date.
 
 Pat yourself on the back for completing Lab 1! You've done a fantastic job. 
