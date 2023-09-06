@@ -786,7 +786,7 @@ sensor2_dist = 1.2 # distance read by sensor 2 in meters
 threshold_dist = 1 # threshold distance for considering an obstacle in meters
 
 
-if sensor1_dist < threshold_dist or sensor1_dist < threshold_dist:
+if sensor1_dist < threshold_dist or sensor2_dist < threshold_dist:
     print("Warning: obstacle detected! Stopping!")
 else:
     print("No obstacle, moving forward!")
