@@ -9,3 +9,4 @@ Welcome to the Modern Robotics I: Arm type manipulators Wiki. Click on the lesso
 ### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/HW-1:-Introduction-to-Robot-Operating-System-ROS2">HW 1: Introduction to Robot Operating System (ROS2)</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Prerequisite-2:-Introduction-to-Python-Programming-with-Emphasis-on-Robotics-Applications">Prerequisite 2: Introduction to Python Programming with Emphasis on Robotics Applications</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lab-4:-Working-with-Python%E2%80%90ROS-API-and-a-Simple-Pick%E2%80%90and%E2%80%90Place-Task">Lab 4: Working with Python‐ROS API and a Simple Pick‐and‐Place Task</a>
+### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-2:-Degrees-of-Freedom-(DOF)-in-Robotics">Lesson 2: Degrees of Freedom (DOF) in Robotics</a>
