@@ -16,8 +16,6 @@
 
 **Step 3.** Using the joint control code in Lab 4, experimentally show that the robot actually has that number of DOFs. Write the code and first show it in simulation and then try it on the robot arm. 
 
-Answer for me: m = 6, N = 5, J = 4, sigma_f_i = 4 --> dof = 4 dofs
-
 ## Practice Exercises
 
 1. Three identical SRS open-chain arms are grasping a common object, as shown in the figure below:
