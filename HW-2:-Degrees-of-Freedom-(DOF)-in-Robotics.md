@@ -11,7 +11,7 @@ In this assignment, you will apply the concept of degrees of freedom (DOFs) to a
 4. Verify your result by comparing the calculated DOFs with your understanding of the robot's actual mobility. Does this robot have internal DOFs as well?
 
 **Submission:**
-- Submit your answers via Email/Canvas in a PDF format downloaded from the Latex file (you can use the lab report source with relevant titles to the homework).
+- Submit your answers via Canvas in a PDF format downloaded from the Latex file (you can use the lab report source with relevant titles to the homework).
 - Include diagrams or drawings of the robot to illustrate its joints and links.
 
 Good luck!
