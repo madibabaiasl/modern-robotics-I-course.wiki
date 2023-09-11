@@ -41,4 +41,4 @@ Find the number of degrees of freedom of this system using Grubler's formula. Ve
 - Submit one 1-3 minute video that shows that your robot is actually doing what it is supposed to do (steps above). The video should start with you introducing yourself and then showcasing how your implementation of the lab on the robot actually works. 
 - Reports are due one week after the class that they completed. You can submit the report one week later than the due date for half credit.
 
-Pat yourself on the back for completing Lab 2! You've done a fantastic job.
+Pat yourself on the back for completing Lab 5! You've done a fantastic job.
