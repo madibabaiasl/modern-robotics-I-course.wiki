@@ -24,7 +24,7 @@ A vector is **dependent** on the **choice of the coordinate frame** and **length
 </p>
 </figure>
 
-A vector can also represent a point P in the physical space. If we choose to give this physical space a reference frame and a length scale, the point is a vector from the origin of this reference frame to the point. It is then represented as an italic $`p \in R^n`$. The same point has a different representation by changing the length scale and the reference frame:
+A vector can also represent a point p in the physical space. If we choose to give this physical space a reference frame and a length scale, the point is a vector from the origin of this reference frame to the point. It is then represented as an italic $`p \in R^n`$. The same point has a different representation by changing the length scale and the reference frame:
 
 <figure>
 <p align="center">
