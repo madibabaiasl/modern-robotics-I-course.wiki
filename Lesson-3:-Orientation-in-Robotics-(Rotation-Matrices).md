@@ -508,7 +508,7 @@ Visualize this rotation as the following figure:
 <figure>
 <p align="center">
 <img width="388" alt="rotation-about-arbitrary-axis" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/a36fe323-b5b9-4bb5-b795-4816d0f49b40">
-<figcaption> <p align="center">The rotation about the arbitrary axis $`\hat{\omega}`$ by $`\theta`$.</figcaption> </p>
+<figcaption> <p align="center">The rotation about the arbitrary axis $$\hat{\omega}$$ by $$\theta$$.</figcaption> </p>
 </p>
 </figure>
 
