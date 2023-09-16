@@ -628,3 +628,12 @@ The rotated point can be visualized as:
 - Modern Robotics: Mechanics, Planning, and Control by Frank Park and Kevin Lynch
 - A Mathematical Introduction to Robotic Manipulation by Murray, Lee, and Sastry 
 - Cao, C.T., Do, V.P. and Lee, B.R., 2019. A novel indirect calibration approach for robot positioning error compensation based on neural network and hand-eye vision. Applied Sciences, 9(9), p.1940.
+
+## Resources
+
+If you want to strengthen your math foundation, the following course is recommended (especially the Matrix Algebra for Engineers course):
+- https://www.coursera.org/specializations/mathematics-engineers
+
+Learn physics from the **legendary** professor, Walter Lewin:
+- https://www.youtube.com/@lecturesbywalterlewin.they9259
+Especially go to playlists and start from Classical Mechanics. The textbook that he uses is Physics for Engineers by Ohanian. 
