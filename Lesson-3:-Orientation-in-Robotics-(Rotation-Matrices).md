@@ -632,8 +632,11 @@ The rotated point can be visualized as:
 ## Resources
 
 If you want to strengthen your math foundation, the following course is recommended (especially the Matrix Algebra for Engineers course):
+
 - https://www.coursera.org/specializations/mathematics-engineers
 
 Learn physics from the **legendary** professor, Walter Lewin:
+
 - https://www.youtube.com/@lecturesbywalterlewin.they9259
+
 Especially go to playlists and start from Classical Mechanics. The textbook that he uses is Physics for Engineers by Ohanian. 
