@@ -635,7 +635,7 @@ If you want to strengthen your math foundation, the following course is recommen
 
 - https://www.coursera.org/specializations/mathematics-engineers
 
-Learn physics from the **legendary** professor, Walter Lewin:
+Learn physics from the **legendary** professor, Walter Lewin (every engineer should understand physics in this level):
 
 - https://www.youtube.com/@lecturesbywalterlewin.they9259
 
