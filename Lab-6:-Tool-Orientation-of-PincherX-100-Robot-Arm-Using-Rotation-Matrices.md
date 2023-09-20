@@ -106,4 +106,4 @@ plt.show()
 - Reports are due one week after the class that they completed. You can submit the report one week later than the due date for half credit.
 - If you are short of time, it is OK to write math, etc. by hand. If you do so, make sure to take a photo and submit all of them in just one PDF.  
 
-Pat yourself on the back for completing Lab 5! You've done a fantastic job.
+Pat yourself on the back for completing Lab 6! You've done a fantastic job.
