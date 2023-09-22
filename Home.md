@@ -16,5 +16,4 @@ Welcome to the Modern Robotics I: Arm type manipulators Wiki. Click on the lesso
 ### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lab-6:-Tool-Orientation-of-PincherX-100-Robot-Arm-Using-Rotation-Matrices">Lab 6: Tool Orientation of PincherX 100 Robot Arm Using Rotation Matrices</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/HW-3:-Orientation-in-Robotics-(Rotation-Matrices)">HW 3: Orientation in Robotics (Rotation Matrices)</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-4:-Orientation-in-Robotics-(Exponential-Coordinates,-and-Euler-Angles)">Lesson 4: Orientation in Robotics (Exponential Coordinates, and Euler Angles)</a>
-
-
+### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lab-7:-Tool-Orientation-of-PincherX-100-Robot-Arm-Using-Exponential-Coordinates-and-Euler-Angles-Exercise-Question">Lab 7: Tool Orientation of PincherX 100 Robot Arm Using Exponential Coordinates and Euler Angles Exercise Question</a>
