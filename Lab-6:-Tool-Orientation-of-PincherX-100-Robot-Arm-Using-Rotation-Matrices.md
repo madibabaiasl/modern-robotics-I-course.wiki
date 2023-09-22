@@ -19,7 +19,7 @@ Note: The home pose is where all servos are centered, and the joint angles are s
 **Step 2.** Draw a Diagram of Coordinate Frames 
 
 - Based on the above figure, draw a diagram illustrating the coordinate frames, including the base frame and end-effector frame, along with all the frames in between.
-- Note that the first coordinate frame coincides with the {s} frame (the world frame of the pix100 is under the robot).
+- Note that the first coordinate frame coincides with the {s} frame (the world frame of the pix100 is on the robot's base).
 
 **Step 3.** Identify Rotation Axes and Joint Angles:
 
@@ -97,7 +97,7 @@ plt.show()
 
 - Use the joint position control that we learned from previous labs
 - Input the above given joint angles
-- Record the orientation of the pix100's tool frame w.r.t the world frame (this frame is stationary and under the robot's base in the simulation). 
+- Record the orientation of the pix100's tool frame w.r.t the world frame (this frame is stationary and on the robot's base in the simulation). 
 - Verify that the orientation achieved by physically rotating the joints to those angles is the same as the orientation you draw by hand, and visualized using the matplotlib. Show a side-by-side comparison. Note: If necessary, you can selectively hide frames in RViz from the left-hand side panel to focus on specific frames or components during visualization. 
 
 ## Guidelines for Lab 6 report
