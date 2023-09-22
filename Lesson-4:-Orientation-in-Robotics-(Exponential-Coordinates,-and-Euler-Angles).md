@@ -179,7 +179,7 @@ Consider the body frame {b} is instantaneously attached to a rigid body and was 
 
 <figure>
 <p align="center">
-<img width="388" alt="rigid-body-zyx-Euler-engles-1" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/91380b4c-9293-4b79-a2a5-07e424959712">
+<img width="388" alt="rigid-body-zyx-Euler-engles-1" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/f257ef18-17d5-4357-9fee-07a6ee051193">
 </p>
 </figure>
 
@@ -196,7 +196,7 @@ s_{\alpha}c_{\beta} & s_{\alpha}s_{\beta}s_{\gamma} + c_{\alpha} c_{\gamma} & s_
 
 These rotation operators are found in the Rotation Matrices lesson, and the above equation for the final orientation of the body can be interpreted as starting from the initial orientation when the body frame is coincident with the space frame and thus R = I, then rotate it by $`\alpha`$ about the body frame z-axis, then by $`\beta`$ about the body frame y-axis and finally by $`\gamma`$ about the body frame x-axis to reach the final orientation (note the order in which the rotation operators are written). Visualize this as the following consecutive rotations:
 
-![ZYX-euler-angles-demonstration](https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/d9ddc985-759d-4d88-8846-f44b6cc1b3fd)
+![ZYX-euler-angles-demonstration](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/c35c0175-bdb0-418a-8d23-25c0e8234211)
 
 Video below shows a demonstration of the ZYX Euler angles to represent the orientation:
 
