@@ -77,7 +77,7 @@ Suppose that we have a remote controller with a known orientation given by the r
 
 - Note: think about the orientation of the remote control as the desired (known) orientation that the robot hand wants to achieve. What sets of ZYZ Euler angles does it need? You will get two sets of such angles. 
 
-- You can always use MATLAB/Python's symbolic computing features for ease of calculations. For example, in MATLAB you can define theta as a symbol like: syms theta and from that time you can use theta and it will do all calculations symbolically. For Python, we learned how to do that in this lesson's lab. 
+- You can always use MATLAB/Python's symbolic computing features for ease of calculations. For example, in MATLAB you can define theta as a symbol like: `syms theta` and from that time you can use theta and it will do all calculations symbolically. For Python, we learned how to do that in this lesson's lab. 
 
 (b) As a numerical example, if the sensor attached to the remote control measures the orientation of the remote control approximately as the Roll-Pitch-Yaw angles of $`(30^{o},60^{o},45^{o})`$, then in order for the robotic hand to follow this orientation, find the ZYZ Euler angles using the equations that you symbolically calculated above. 
 
