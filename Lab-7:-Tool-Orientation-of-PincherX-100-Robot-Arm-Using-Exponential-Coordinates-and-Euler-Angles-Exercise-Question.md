@@ -110,7 +110,7 @@ Suppose we have a robotic wrist mechanism that has 3 DOF, and the axes of three 
 
 <img width="441" alt="three-dof-orienting-mechnism-robotic-wrist-3" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/d741952e-1b8d-465f-963f-2788c15a85cd">
 
-Given the rotation matrix representing the wrist's orientation as:
+Given the rotation matrix representing the wrist's orientation (w.r.t the world frame) as:
 
 $`\begin{pmatrix}
 0.866 & -0.5 & 0 \\
@@ -118,7 +118,9 @@ $`\begin{pmatrix}
 0 & 0 & 1 \\
 \end{pmatrix}`$
 
-Determine the ZYX Euler angles $`(\alpha,\beta,\gamma)`$ that represent this orientation of the robotic wrist.
+- Draw the coordinate frame representing this orientation using the code that you wrote in the previous lab. 
+- Determine the ZYX Euler angles $`(\alpha,\beta,\gamma)`$ that represent this orientation of the robotic wrist. 
+- Download and install [RoboDK](https://robodk.com/), add a coordinate frame, then choose ABB/KUKA/Nachi from the drop-down menu and apply this set of angles. Do you get the same orientation as your drawn coordinate frame? 
 
 ## Guidelines for Lab 7 report
 
