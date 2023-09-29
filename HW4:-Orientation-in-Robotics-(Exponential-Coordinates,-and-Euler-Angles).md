@@ -67,7 +67,7 @@ Suppose that we have a remote controller with a known orientation given by the r
 </p>
 </figure>
 
-(a) We want to find a transformation that transforms the orientation of the remote control given by roll-pitch-yaw angles $`(\gamma_{rpy},\beta_{rpy},\alpha_{rpy})`$ to the ZYZ Euler angles $`(\alpha_{zyz},\beta_{zyz},\gamma_{zyz})`$ representation of the orientation of the robotic hand.
+(a) We want to find a transformation that transforms the orientation of the remote control given by roll-pitch-yaw angles $`(\gamma_{rpy},\beta_{rpy},\alpha_{rpy})`$ to the ZYZ Euler angles (successive rotations in the body frame) $`(\alpha_{zyz},\beta_{zyz},\gamma_{zyz})`$ representation of the orientation of the robotic hand.
 
 <figure>
 <p align="center">
