@@ -71,8 +71,7 @@ Suppose that we have a remote controller with a known orientation given by the r
 
 <figure>
 <p align="center">
-<img width="860" alt="ZYZ euler angles" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/5a9c485f-0989-4439-b74f-50ab7b532973">
-<img width="860" alt="ZYZ euler angles" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/5a9c485f-0989-4439-b74f-50ab7b532973">
+<img width="430" alt="ZYZ euler angles" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/5a9c485f-0989-4439-b74f-50ab7b532973">
 </p>
 </figure>
 
