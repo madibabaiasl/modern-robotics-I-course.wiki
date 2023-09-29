@@ -69,6 +69,13 @@ Suppose that we have a remote controller with a known orientation given by the r
 
 (a) We want to find a transformation that transforms the orientation of the remote control given by roll-pitch-yaw angles $`(\gamma_{rpy},\beta_{rpy},\alpha_{rpy})`$ to the ZYZ Euler angles $`(\alpha_{zyz},\beta_{zyz},\gamma_{zyz})`$ representation of the orientation of the robotic hand.
 
+<figure>
+<p align="center">
+<img width="860" alt="ZYZ euler angles" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/5a9c485f-0989-4439-b74f-50ab7b532973">
+<img width="860" alt="ZYZ euler angles" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/5a9c485f-0989-4439-b74f-50ab7b532973">
+</p>
+</figure>
+
 - Note: think about the orientation of the remote control as the desired (known) orientation that the robot hand wants to achieve. What sets of ZYZ Euler angles does it need? You will get two sets of such angles. 
 
 - You can always use MATLAB/Python's symbolic computing features for ease of calculations. For example, in MATLAB you can define theta as a symbol like: syms theta and from that time you can use theta and it will do all calculations symbolically. For Python, we learned how to do that in this lesson's lab. 
@@ -76,7 +83,6 @@ Suppose that we have a remote controller with a known orientation given by the r
 (b) As a numerical example, if the sensor attached to the remote control measures the orientation of the remote control approximately as the Roll-Pitch-Yaw angles of $`(30^{o},60^{o},45^{o})`$, then in order for the robotic hand to follow this orientation, find the ZYZ Euler angles using the equations that you symbolically calculated above. 
 
 (c) Use RoboDK and show that these sets of Euler angles will give the same orientation as the set of the roll-pitch-yaw angles representing the orientation of the remote. Record a video of your demonstration. 
-
 
 **Submission:**
 
