@@ -120,7 +120,7 @@ $`\begin{pmatrix}
 
 - Draw the coordinate frame representing this orientation using the code that you wrote in the previous lab. 
 - Determine the ZYX Euler angles $`(\alpha,\beta,\gamma)`$ that represent this orientation of the robotic wrist. 
-- Download and install [RoboDK](https://robodk.com/), add a coordinate frame, then choose ABB/KUKA/Nachi from the drop-down menu and apply this set of angles. Do you get the same orientation as your drawn coordinate frame? 
+- Download and install [RoboDK](https://robodk.com/), add a coordinate frame, then choose ABB/KUKA/Nachi from the drop-down menu and apply these set of angles. Do you get the same orientation as your drawn coordinate frame? 
 
 ## Guidelines for Lab 7 report
 
