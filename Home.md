@@ -2,6 +2,7 @@
 
 Welcome to the Modern Robotics I: Arm type manipulators Wiki. Click on the lesson from the menu to start learning (the lessons will be added as we go along)! The Table of Contents below presents a chronological arrangement of lessons and labs covered throughout the semester.
 
+### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Modern-Robotics-I-Quizes">Modern Robotics I Quizes</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-1:-Introduction">Lesson 1: Introduction</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lab-1:-Introducing-the-PincherX-100-Robot-Arm-and-Vision-Kit">Lab 1: Introducing the PincherX 100 Robot Arm and Vision-Kit</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Prerequisite-1:-Introduction-to-Robot-Operating-System-ROS2">Prerequisite 1: Introduction to Robot Operating System (ROS2)</a>
