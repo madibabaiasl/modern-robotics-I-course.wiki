@@ -49,7 +49,7 @@ R_{2 \times 2} & p_{2 \times 1} \\
 o_{1 \times 2} & 1 
 \end{pmatrix}`$
 
-Where $`R \in SO(2)`$, and $`p \in \mathbb{R}^2`$. A matrix A matrix $`T ∈ SE(2`$) always has the following form:
+Where $`R \in SO(2)`$, and $`p \in \mathbb{R}^2`$. A matrix $`T ∈ SE(2`$) always has the following form:
 
 $`T = \begin{pmatrix}
 r_{11} & r_{12} & p_1 \\
