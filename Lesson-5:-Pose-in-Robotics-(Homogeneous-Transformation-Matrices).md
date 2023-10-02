@@ -61,7 +61,7 @@ sin\theta & cos\theta & p_2\\
 0 & 0 & 1
 \end{pmatrix}`$
 
-where $`\theta \in [0,2\pi)`$. We saw how to drive the orientation part in the rotation matrices lesson and the position part is just mapping the origin of the body frame to the base frame which is $`p_1`$ units in the base frame's x-axis direction and $`p_2`$ units in the base frame's y-axis direction. Let’s see an example for the 2D case.
+where $`\theta \in [0,2\pi)`$. We saw how to derive the orientation part in the rotation matrices lesson and the position part is just mapping the origin of the body frame to the base frame which is $`p_1`$ units in the base frame's x-axis direction and $`p_2`$ units in the base frame's y-axis direction. Let’s see an example for the 2D case.
 
 
 ### Example: Pose in 2D Plane
