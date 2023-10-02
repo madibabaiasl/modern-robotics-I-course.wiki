@@ -396,7 +396,7 @@ Now suppose that displacement (rotation and translation) operator $`T = (\text{R
 
 The frame {b} first goes through a rotation by 90 deg about the z-axis of the {s} frame, and because the origins of the frames {b} and {s} are not initially coincident, this rotation displaces the origin of the {b} frame. Then it goes through a translation by two units along the y-axis of the space frame {s} to reach the frame {b’}. The simulation below shows a demonstration of this transformation:
 
-![simulation-1-fixed-frame-transformation](https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/747495f9-24d5-44eb-ba55-bf1f146f815d)
+![simulation-1-fixed-frame-transformation](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/fe9f9165-70b9-4db5-9e4a-36fc96e2dbc9)
 
 Mathematically, we can say that the transformation matrix representing the pose of the frame {b’} relative to the space frame {s} can be calculated as:
 
@@ -434,14 +434,14 @@ where $`Rot(\hat{\omega},\theta)`$ can be calculated using [the Rodrigues’ for
 
 <figure>
 <p align="center">
-<img width="514" alt="homogenous-transformation-matrices-body-frame-transformation" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/14f7809e-160b-4689-8077-b68bc91fb341">
+<img width="514" alt="homogenous-transformation-matrices-body-frame-transformation" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/12e81b0a-8731-401e-a37e-03be3fbe5299">
 <figcaption> <p align="center">The final pose of the body frame after going through a translation about the {b} frame's y-axis followed by a rotation about the new body frame’s z-axis by 90 deg.</figcaption> </p>
 </p>
 </figure>
 
 The simulation below shows a demonstration of this transformation:
 
-![body-frame-transformation-simulation](https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/de7ccf3a-ae0c-43c8-8e4e-fbef08f8f5de)
+![body-frame-transformation-simulation](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/f5057f17-71d2-4d62-9185-41cbb577eba8)
 
 Mathematically, we can also prove this. The transformation matrix representing the pose of the frame {b”} relative to the space frame {s} can be calculated as:
 
