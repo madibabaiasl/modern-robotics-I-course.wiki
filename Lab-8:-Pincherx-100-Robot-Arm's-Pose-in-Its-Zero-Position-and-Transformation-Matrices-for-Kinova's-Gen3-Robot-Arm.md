@@ -60,7 +60,7 @@ Now for more practice, we want to find transformations between successive refere
 </p>
 </figure>
 
-Find the successive Transformation matrices ($`T_{s1}, T_{12}, ..., T_{6e}`$), where {s} is the base frame and {e} is the interface module frame. 
+Find the successive Transformation matrices ($`T_{s1}, T_{12}, ..., T_{7int}`$), where {s} is the base frame and {e} is the interface module frame. 
 
 - What is the transformation matrix describing the pose of the end-effector frame in the base frame? What is the easiest way to calculate this? Is this matrix what you expected? 
 
