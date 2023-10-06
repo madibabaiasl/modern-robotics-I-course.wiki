@@ -38,7 +38,7 @@ One of the first steps to calculate the **forward kinematics** of an open-chain 
 
 - Complete the **transformation matrix** and call this matrix M which will give you the pose of the end-effector frame w.r.t the base frame in the robot's zero position. 
 
-**Step 2.** Now put the physical robot in the home position and show that the matrix M makes sense. Show the measurements on the board that the robot is attached to. 
+**Step 2.** Now put the physical robot in the home position and show that the matrix M makes sense. Show the measurements on the board that the robot is attached to (show that the pose is actually what you calculated). 
 
 ## Part 2: Transformation Matrices for Kinova's Gen3 Robot Arm
 
