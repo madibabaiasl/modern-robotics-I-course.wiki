@@ -43,7 +43,7 @@ $`\mathcal{S}_1 ... \mathcal{S}_n`$ are **screw axes** expressed in the fixed ba
 
 https://youtu.be/vJPlSfPkScU?list=PLlqdnFs9xNwpD9zJr8BgAbfHH3AyixTqt
 
-As an example in my previous research, I used screw theory to describe the motion of continuum soft robots like steerable needles. Steerable needles are compliant needles that can be steered to a target location by rotation of the needle about its axis and translation of the needle:
+As an example in my previous research, I used screw theory to describe the motion of continuum compliant robots like steerable needles. Steerable needles are compliant needles that can be steered to a target location by rotation of the needle about its axis and translation of the needle:
 
 https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/04961735-a1b3-48a2-bdd7-318ddc97cdc7
 <figcaption> <p align="center">Steerable needles are compliant needles that can be steered to a target location by rotating the needle about its axis and translating the needle. Screw theory can be used to describe the motion of continuum soft robots like steerable needles.</figcaption> </p>
