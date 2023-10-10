@@ -107,9 +107,16 @@ Now letâ€™s see how we can change the frame of reference in which a screw axis ð
 
 We can use the **adjoint transformation** to change the frame of reference of the screw axis: $`\mathcal{S}_a = [Ad_{T_{ab}}] \mathcal{S}_b, \, \mathcal{S}_b = [Ad_{T_{ba}}] \mathcal{S}_a`$. 
 
-$`\mathcal{S}_a`$ is the screw axis representation in the frame {a}, and $`\mathcal{S}_b`$ is the screw axis representation in the frame {b}. The Adjoint representation of a transformation matrix $`T_{ab}`$ is defined as:
+$`\mathcal{S}_a`$ is the screw axis representation in the frame {a}, and $`\mathcal{S}_b`$ is the screw axis representation in the frame {b}. The Adjoint representation of a transformation matrix $`T_{ab}`$, and $`T_{ba}`$ are defined as:
 
 $`[Ad_{T_{ab}}] = \begin{pmatrix}
+R & o\\
+[p]R & R
+\end{pmatrix}`$
+
+and 
+
+$`[Ad_{T_{ba}}] = \begin{pmatrix}
 R^T & o\\
 -R^T[p] & R^T
 \end{pmatrix}`$
