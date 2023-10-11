@@ -471,7 +471,7 @@ This matrix gives the same configuration as the previous base frame (you can als
 
 <figure>
 <p align="center">
-<img width="411" alt="ur5e robot arm in two poses diff base frame" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/6e3879df-c102-4c0a-b156-d6e83afd132c">
+<img width="616.5" alt="ur5e robot arm in two poses diff base frame" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/6e3879df-c102-4c0a-b156-d6e83afd132c">
 <figcaption> <p align="center"The choice of the base frame is arbitrary when calculating the forward kinematics.</figcaption> </p>
 </p>
 </figure>
