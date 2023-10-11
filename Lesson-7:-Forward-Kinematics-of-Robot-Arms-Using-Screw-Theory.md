@@ -11,7 +11,7 @@ If your answer to these questions is yes, and you’re tired of cumbersome metho
 
 <figure>
 <p align="center">
-<img width="514" alt="forward kinematics - denavit hartenberg" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/cce1cf6e-2da3-4c29-83d2-44a1717281d9">
+<img width="343" alt="forward kinematics - denavit hartenberg" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/cce1cf6e-2da3-4c29-83d2-44a1717281d9">
 <figcaption> <p align="center">The Denavit-Hartenberg is one of the methods to derive the forward kinematics in Robotics, but it grows complicated as robotic systems become more complex. The photo is from Wikipedia.</figcaption> </p>
 </p>
 </figure>
