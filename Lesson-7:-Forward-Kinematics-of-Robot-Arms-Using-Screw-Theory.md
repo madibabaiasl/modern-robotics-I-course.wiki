@@ -572,7 +572,7 @@ https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/cb8eef
 The following code helps you to calculate the forward kinematics using the PoE formula:
 
 ``` MATLAB
-function [R,p]=FK_PoE(theta,a,rot,jt,M)
+function [R,p]=FK_PoE(q,a,rot,jt,M)
 
 % this code caclulate the forward kinematics using the product of
 % exponentials PoE formula
@@ -580,15 +580,23 @@ function [R,p]=FK_PoE(theta,a,rot,jt,M)
 
 % function inputs:
 
-% theta: vector of joint angles
-% a: matrix of 3D arbitrary points on the joint axes at zero configuration 
+% q: vector of joint positions --> theta for revolute joints and d for 
+% prismatic joints
+
+% a: 
+% for revolute joints: matrix of 3D arbitrary points on the joint axes at zero configuration 
    % written in coordinates of the fixed base frame where each row belongs 
    % to one point
+% for prismatic joint: the row is the unit vector in the direction of the
+% joint movement
+
 % rot: matrix of 3D rotational part of the screw axes at zero configuration, where each
 % row belongs to one joint and each row is a unit vector. For rotational
 % joints this is rotation axis and for prismatic joints, this is
 % zero
+
 % jt: a string of letters showing joint types, e.g. 'RRP'
+
 % M: Homogenous transformation matrix of end-effector w.r.t. base at zero configuration
 
 % outputs:
@@ -597,7 +605,7 @@ function [R,p]=FK_PoE(theta,a,rot,jt,M)
 % p is the position of the end-effector w.r.t. base
 %-------------------------------------------------------------------------
 
-    T=POE(theta,a,rot,jt);
+    T=POE(q,a,rot,jt);
     Tf=T*M;    
 
     R=Tf(1:3,1:3);
@@ -606,12 +614,12 @@ function [R,p]=FK_PoE(theta,a,rot,jt,M)
 end
 
 % utility function ----------------------------------------------------
-function T=POE(theta,a,rot,jt)
+function T=POE(q,a,rot,jt)
 
     T=eye(4,4);
     
     % number of joints
-    n=length(theta);
+    n=length(q);
 
     for ii=n:-1:1
 
@@ -619,7 +627,7 @@ function T=POE(theta,a,rot,jt)
             rot_hat=[0       -rot(ii,3)     rot(ii,2);...
                    rot(ii,3)      0      -rot(ii,1);...
                    -rot(ii,2)    rot(ii,1)      0];        
-            e_rot_hat=eye(3,3)+rot_hat*sin(theta(ii))+rot_hat*rot_hat*(1-cos(theta(ii)));
+            e_rot_hat=eye(3,3)+rot_hat*sin(q(ii))+rot_hat*rot_hat*(1-cos(q(ii)));
         elseif jt(ii)=='P'
             rot_hat=zeros(3,3);
             e_rot_hat=eye(3,3);
@@ -630,12 +638,12 @@ function T=POE(theta,a,rot,jt)
         elseif (jt(ii)=='R') & (ii==1)
             Sv=[0;0;0];
         elseif jt(ii)=='P'
-            Sv=rot(ii,:)';
+            Sv=a(ii,:)';
         end
 
-        t=(eye(3,3)*theta(ii)+(1-cos(theta(ii)))*rot_hat+(theta(ii)-sin(theta(ii)))*rot_hat*rot_hat)*Sv;
+        p=(eye(3,3)*q(ii)+(1-cos(q(ii)))*rot_hat+(q(ii)-sin(q(ii)))*rot_hat*rot_hat)*Sv;
 
-        e_zai=[e_rot_hat t;0 0 0 1];
+        e_zai=[e_rot_hat p;0 0 0 1];
     
         T=e_zai*T;
     
@@ -644,7 +652,6 @@ function T=POE(theta,a,rot,jt)
 end
 ```
 
-For instance, for the UR5e forward kinematics at the given joint angles above, you can use the code as follows:
 
 ``` MATLAB
 t1 = 0;
