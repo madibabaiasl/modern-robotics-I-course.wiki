@@ -652,6 +652,7 @@ function T=POE(q,a,rot,jt)
 end
 ```
 
+Example of using this function for the UR5e robot arm: 
 
 ``` MATLAB
 t1 = 0;
