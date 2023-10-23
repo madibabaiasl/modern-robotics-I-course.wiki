@@ -26,7 +26,7 @@ Note that the **rate of rotation** is analogous to the concept of **speed** in p
 
 <figure>
 <p align="center">
-<img width="665" alt="rotating-body-around-arbitrary-axis-space" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/90490319-9bab-400c-96ee-30095dc70366">
+<img width="443" alt="rotating-body-around-arbitrary-axis-space" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/90490319-9bab-400c-96ee-30095dc70366">
 <figcaption> <p align="center">The coordinate axes are attached to a rotating body that is rotating about an arbitrary axis with a known speed of rotation (rate of rotation).</figcaption> </p>
 </p>
 </figure>
@@ -39,7 +39,7 @@ As the coordinate axes rotate about the arbitrary axis, the coordinate axes trac
 
 <figure>
 <p align="center">
-<img width="442" alt="frame-rotation-around-arbitrary-axis-circular-path" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/99e39eee-5731-47ff-ab65-f23ac0e66189">
+<img width="295" alt="frame-rotation-around-arbitrary-axis-circular-path" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/99e39eee-5731-47ff-ab65-f23ac0e66189">
 <figcaption> <p align="center">Any axis of a coordinate frame rotating about an arbitrary axis traces a circle.</figcaption> </p>
 </p>
 </figure>
@@ -52,7 +52,7 @@ Similarly, here, the linear velocity of each axis is in the direction tangent to
 
 <figure>
 <p align="center">
-<img width="436" alt="frame-rotating-arbitrary-axis-linear-velocity" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/1e9b00f5-416a-407f-9df3-7849de581fca">
+<img width="291" alt="frame-rotating-arbitrary-axis-linear-velocity" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/1e9b00f5-416a-407f-9df3-7849de581fca">
 <figcaption> <p align="center">The linear velocity of an axis of a frame attached to a body rotating about an arbitrary axis with a known angular velocity is in the direction tangent to the circular path and can be calculated by the cross product of the angular velocity and radius vector, which is the axis itself in this case.</figcaption> </p>
 </p>
 </figure>
@@ -192,7 +192,7 @@ Suppose that {s} is the fixed (space) frame and {b} is the moving (body) frame:
 
 <figure>
 <p align="center">
-<img width="663" alt="represenation-robot-motion-space" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/9251508d-2386-4531-89c6-083caa09ade7">
+<img width="442" alt="represenation-robot-motion-space" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/9251508d-2386-4531-89c6-083caa09ade7">
 </p>
 </figure>
 
