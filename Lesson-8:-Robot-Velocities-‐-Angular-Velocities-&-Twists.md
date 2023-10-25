@@ -178,7 +178,7 @@ Now, let’s see what the concept of twists means in Robotics.
 
 ## Twists in Robotics 
 
-In robotics, a twist is a continuous change in pose over time. A twist can be defined as an angular velocity and the linear velocity of a
+In robotics, a twist is **a continuous change in pose over time**. A twist can be defined as an angular velocity and the linear velocity of a
 moving body combined together into a compact 6-vector:
 
 $`\mathcal{V} = \begin{pmatrix}
