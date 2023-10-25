@@ -446,7 +446,7 @@ As for the calculation for the screw axis that we saw in Lesson 6, we can do a s
 </p>
 </figure>
 
-- Case 2: There is only translation, so $`\omega = 0`$ and $`v = \dot{d}`$ in the direction of the translation`$. 
+- Case 2: There is only translation, so $`\omega = 0`$ and $`v = \dot{d} \hat{d}`$ in which $`\hat{d}`$ is the unit vector in the direction of the translation. 
 
 ## References
 
