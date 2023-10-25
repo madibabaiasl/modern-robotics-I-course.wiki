@@ -430,7 +430,7 @@ In the previous lessons, we saw that every rigid body displacement could be obta
 
 <figure>
 <p align="center">
-<img width="277" alt="screw interpretation of a twist" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/560f9d73-a5ed-4c0e-95a1-653f79717af1">
+<img width="277" alt="screw interpretation of a twist" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/8e878cf8-d44f-490c-a8f1-be1cf2d84495">
 </p>
 </figure>
 
