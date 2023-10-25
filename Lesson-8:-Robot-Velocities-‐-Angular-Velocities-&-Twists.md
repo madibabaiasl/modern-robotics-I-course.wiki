@@ -426,15 +426,17 @@ R_{sb}^T & o\\
 
 ## Screws: a Geometric Description of Twists in Robotics 
 
-In the previous lessons, we saw that every rigid body displacement could be obtained by a finite rotation about and translation along a fixed screw axis 𝘚 and we became familiar with the exponential coordinates of robot motions. In this lesson, we learned that the angular velocity ω could be represented by a unit axis $`\hat{\omega}`$ and the rate of rotation $`\dot{\theta}`$ about this axis. Similarly, we can express a twist (that has an angular component and a linear component) as a screw axis 𝘚 and the rate $`\dot{q}`$ about this axis:
-
-$`\mathcal{V} = \mathcal{S}\dot{q}`$
+In the previous lessons, we saw that every rigid body displacement could be obtained by a finite rotation about and translation along a fixed screw axis 𝘚 and we became familiar with the exponential coordinates of robot motions.
 
 <figure>
 <p align="center">
 <img width="277" alt="screw interpretation of a twist" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/560f9d73-a5ed-4c0e-95a1-653f79717af1">
 </p>
 </figure>
+
+In this lesson, we learned that the angular velocity ω could be represented by a unit axis $`\hat{\omega}`$ and the rate of rotation $`\dot{\theta}`$ about this axis. Similarly, we can express a twist (that has an angular component and a linear component) as a screw axis 𝘚 and the rate $`\dot{q}`$ about this axis:
+
+$`\mathcal{V} = \mathcal{S}\dot{q}`$
 
 As for the calculation for the screw axis that we saw in Lesson 6, we can do a similar approach for the calculation of the twist $`\mathcal{V} = (\omega,v)`$:
 
@@ -446,7 +448,11 @@ As for the calculation for the screw axis that we saw in Lesson 6, we can do a s
 </p>
 </figure>
 
+In this case, then $`\mathcal{V} = \mathcal{S}\dot{\theta}`$. 
+
 - Case 2: There is only translation, so $`\omega = 0`$ and $`v = \dot{d} \hat{d}`$ in which $`\hat{d}`$ is the unit vector in the direction of the translation. 
+
+In this case, $`\mathcal{V} = \mathcal{S}\dot{d}`$. 
 
 ## References
 
