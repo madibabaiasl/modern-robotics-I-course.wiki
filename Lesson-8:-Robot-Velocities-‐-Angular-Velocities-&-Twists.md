@@ -436,8 +436,6 @@ $`\mathcal{V} = \mathcal{S}\dot{q}`$
 </p>
 </figure>
 
-Therefore, according to the above figure, a twist can be represented as a screw axis 𝘚 and the rate θ̇ about this axis. Every robot configuration can be achieved by starting from the home reference frame at time t = 0 (T(0) = I) and then integrating this twist over a specified time to reach the final configuration. 
-
 As for the calculation for the screw axis that we saw in Lesson 6, we can do a similar approach for the calculation of the twist $`\mathcal{V} = (\omega,v)`$:
 
 - Case 1: There is a rotation, so $`\omega = \hat{\omega}\dot{\theta}`$ and $`v = a \times \omega + h\omega`$. In this case, a is a point (any point) on the screw axis, and h is called the pitch of the screw axis that we saw how to calculate it before. 
