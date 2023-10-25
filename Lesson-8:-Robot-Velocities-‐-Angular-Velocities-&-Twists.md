@@ -442,6 +442,12 @@ As for the calculation for the screw axis that we saw in Lesson 6, we can do a s
 
 - Case 1: There is a rotation, so $`\omega = \hat{\omega}\dot{\theta}`$ and $`v = a \times \omega + h\omega`$. In this case, a is a point (any point) on the screw axis, and h is called the pitch of the screw axis that we saw how to calculate it before. 
 
+<figure>
+<p align="center">
+<img width="416" alt="screw motion and twist" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/acf7df2f-cdc5-43b9-bbdb-b1eab3b8af43">
+</p>
+</figure>
+
 - Case 2: There is only translation, so $`\omega = 0`$ and $`v = \dot{d} in the direction of the translation`$. 
 
 ## References
