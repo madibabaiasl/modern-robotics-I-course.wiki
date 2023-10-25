@@ -424,6 +424,26 @@ R_{sb}^T & o\\
 \end{pmatrix}
 \end{aligned}`$
 
+## Screws: a Geometric Description of Twists in Robotics 
+
+In the previous lessons, we saw that every rigid body displacement could be obtained by a finite rotation about and translation along a fixed screw axis 𝘚 and we became familiar with the exponential coordinates of robot motions. In this lesson, we learned that the angular velocity ω could be represented by a unit axis ω̂ and the rate of rotation θ̇ about this axis. Similarly, we can express a twist (that has an angular component and a linear component) as a screw axis 𝘚 and the rate θ̇ about this axis:
+
+$`\mathcal{V} = \mathcal{S}\dot{\theta}`$
+
+<figure>
+<p align="center">
+<img width="416" alt="screw interpretation of a twist" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/560f9d73-a5ed-4c0e-95a1-653f79717af1">
+</p>
+</figure>
+
+Therefore, according to the above figure, a twist can be represented as a screw axis 𝘚 and the rate θ̇ about this axis. Every robot configuration can be achieved by starting from the home reference frame at time t = 0 (T(0) = I) and then integrating this twist over a specified time to reach the final configuration. 
+
+As for the calculation for the screw axis that we saw in Lesson 6, we can do a similar approach for the calculation of the twist $`\mathcal{V} = (\omega,v)`$:
+
+- Case 1: There is a rotation, so $`\omega = \hat{\omega}\dot{\theta}`$ and $`v = a \times \omega + h\omega`$. In this case, a is a point (any point) on the screw axis, and h is called the pitch of the screw axis that we saw how to calculate it before. 
+
+- Case 2: There is only translation, so $`\omega = 0`$ and $`v = \dot{d} in the direction of the translation`$. 
+
 ## References
 
 - Kevin, M.L. and Frank, C.P., 2017. Modern robotics: mechanics, planning, and control
