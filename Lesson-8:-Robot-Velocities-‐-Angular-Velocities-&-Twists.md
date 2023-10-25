@@ -426,7 +426,7 @@ R_{sb}^T & o\\
 
 ## Screws: a Geometric Description of Twists in Robotics 
 
-In the previous lessons, we saw that every rigid body displacement could be obtained by a finite rotation about and translation along a fixed screw axis 𝘚 and we became familiar with the exponential coordinates of robot motions. In this lesson, we learned that the angular velocity ω could be represented by a unit axis $`\hat{\omega}`$ and the rate of rotation θ̇ about this axis. Similarly, we can express a twist (that has an angular component and a linear component) as a screw axis 𝘚 and the rate θ̇ about this axis:
+In the previous lessons, we saw that every rigid body displacement could be obtained by a finite rotation about and translation along a fixed screw axis 𝘚 and we became familiar with the exponential coordinates of robot motions. In this lesson, we learned that the angular velocity ω could be represented by a unit axis $`\hat{\omega}`$ and the rate of rotation $`\dot{\theta}`$ about this axis. Similarly, we can express a twist (that has an angular component and a linear component) as a screw axis 𝘚 and the rate $`\dot{\theta}`$ about this axis:
 
 $`\mathcal{V} = \mathcal{S}\dot{q}`$
 
