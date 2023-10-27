@@ -216,7 +216,7 @@ R^T\dot{R} & R^T\dot{p}\\
 o & 0
 \end{pmatrix}`$
 
-Refer to the lesson on homogenous transformation matrices to understand how to calculate the inverse of the transformation matrix T. As we saw in the angular velocities section, $`R^T \dot{R}`$ is the skew-symmetric matrix representation of the angular velocity in {b} coordinates,$`[\omega_b]`$. ṗ is the linear velocity of the origin of the {b} frame expressed in the fixed frame {s}, and thus $`R^T \dot{p}`$ is the linear velocity of the origin of the {b} frame defined in the {b} frame: $`R^T \dot{p} = v_b`$. This makes sense since $`R_{sb}^T = R_{sb}^{-1} = R_{bs}`$ and the multiplication of $`R_{bs}`$ and $`\dot{p}_s`$ changes the reference frame from {s} to {b} (subscript cancellation rule). Therefore, $`T^{-1}\dot{T}`$ can be re-written in terms of the angular velocity and the linear velocity as:
+Refer to the lesson on homogenous transformation matrices to understand how to calculate the inverse of the transformation matrix T. As we saw in the angular velocities section, $`R^T \dot{R}`$ is the skew-symmetric matrix representation of the angular velocity in {b} coordinates,$`[\omega_b]`$. ṗ is the **linear velocity of the origin of the {b} frame expressed in the fixed frame {s}**, and thus $`R^T \dot{p}`$ is the linear **velocity of the origin of the {b} frame defined in the {b} frame**: $`R^T \dot{p} = v_b`$. This makes sense since $`R_{sb}^T = R_{sb}^{-1} = R_{bs}`$ and the multiplication of $`R_{bs}`$ and $`\dot{p}_s`$ changes the reference frame from {s} to {b} (subscript cancellation rule). Therefore, $`T^{-1}\dot{T}`$ can be re-written in terms of the angular velocity and the linear velocity as:
 
 $`T^{-1}\dot{T} = [\mathcal{V}_b] = \begin{pmatrix}
 [\omega_b] & v_b\\
