@@ -223,7 +223,7 @@ $`T^{-1}\dot{T} = [\mathcal{V}_b] = \begin{pmatrix}
 o & 0
 \end{pmatrix} \in se(3)`$
 
-Where $`[\omega_b] \in so(3)`$ is the skew-symmetric matrix representation of the angular velocity and $`v_b \in \mathbb{R}^3`$ is the linear velocity of a point at the origin of the body frame expressed in that frame. Thus we can conclude that $`T^{-1}\dot{T}`$ represents the matrix representation of the body twist which is the spatial velocity in the body frame and be defined as:
+Where $`[\omega_b] \in so(3)`$ is the skew-symmetric matrix representation of the angular velocity and $`v_b \in \mathbb{R}^3`$ is the **linear velocity of a point at the origin of the body frame expressed in that frame**. Thus we can conclude that $`T^{-1}\dot{T}`$ represents the matrix representation of the body twist which is the spatial velocity in the body frame and be defined as:
 
 $`\mathcal{V}_b = \begin{pmatrix}
 \omega_b\\
