@@ -79,6 +79,12 @@ More information on ROS package creation can be found here: https://docs.ros.org
 
 # Part 2: Creating a transform listener to listen to the transformation of the end-effector frame
 
+Additional resources to learn on how to create a transform listener from the ROS 2 humble wiki:
+
+- https://docs.ros.org/en/humble/Tutorials/Intermediate/Tf2/Introduction-To-Tf2.html
+- https://docs.ros.org/en/humble/Tutorials/Intermediate/Tf2/Writing-A-Tf2-Broadcaster-Py.html
+- https://docs.ros.org/en/humble/Tutorials/Intermediate/Tf2/Writing-A-Tf2-Listener-Py.html
+
 **Step 1.** We need to create a **publisher** for **ground truth velocity**. In order to get this velocity, we need the derivative of the homogeneous transformation of the gripper frame with respect to the world frame, as well as its inverse. Remember that:
 
 [![\\ \left[ V_s \right] = \dot{T}_{sb} T_{sb}^{-1} \\  \\ ](https://latex.codecogs.com/svg.latex?%5C%5C%20%5Cleft%5B%20V_s%20%5Cright%5D%20%3D%20%5Cdot%7BT%7D_%7Bsb%7D%20T_%7Bsb%7D%5E%7B-1%7D%20%5C%5C%20%20%5C%5C%20)](#_)
