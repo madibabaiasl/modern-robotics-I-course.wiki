@@ -345,13 +345,13 @@ def on_timer(self):
 
 **Step 5.** You can now rebuild the package and launch the Rviz simulation. Run the node and open a new terminal tab to view the \end_eff_vel topic using the echo command. The published velocity should be zero as the robot is still static.
 
-# Part 4: Computing the velocity using the jacobian and publishing the error between the jacobian velocity and ground truth velocity
+# Part 4: Computing the velocity using the Jacobian and publishing the error between the Jacobian velocity and ground truth velocity
 
 **Step 1.** We now need to create a subscriber that listens to the robot joint states, since the jacobian matrix is dependent on the robot joint angles. Remember that the end-effector velocity is the sum of _n_ spatial twists, which can be represented as follows:
 
 [![\\ V_s = S_1 \dot{\theta}_1 + A \, d_{e^{S_1 \theta_1}}(S_2) \dot{\theta}_2 + A \, d_{e^{S_1 \theta_1} \, e^{S_2 \theta_2}}(S_3) \dot{\theta}_3 + \ldots \\ ](https://latex.codecogs.com/svg.latex?%5C%5C%20V_s%20%3D%20S_1%20%5Cdot%7B%5Ctheta%7D_1%20%2B%20A%20%5C%2C%20d_%7Be%5E%7BS_1%20%5Ctheta_1%7D%7D(S_2)%20%5Cdot%7B%5Ctheta%7D_2%20%2B%20A%20%5C%2C%20d_%7Be%5E%7BS_1%20%5Ctheta_1%7D%20%5C%2C%20e%5E%7BS_2%20%5Ctheta_2%7D%7D(S_3)%20%5Cdot%7B%5Ctheta%7D_3%20%2B%20%5Cldots%20%5C%5C%20)](#_)
 
-Therefore, the jacobian matrix can be written down as follows:
+Therefore, the Jacobian matrix can be written down as follows:
 
 [![\\ V_s = J_{s1} \dot{\theta} + J_{s2}(\theta) \dot{\theta}_2 + \ldots + J_{sn}(\theta) \dot{\theta}_n = \begin{bmatrix} J_{s1} & J_{s2} & \ldots & J_{sn} \end{bmatrix} \begin{bmatrix} \dot{\theta}_1 \\ \dot{\theta}_2 \\ \vdots \\ \dot{\theta}_n \end{bmatrix} = J_s(\theta) \dot{\theta} \\ ](https://latex.codecogs.com/svg.latex?%5C%5C%20V_s%20%3D%20J_%7Bs1%7D%20%5Cdot%7B%5Ctheta%7D%20%2B%20J_%7Bs2%7D(%5Ctheta)%20%5Cdot%7B%5Ctheta%7D_2%20%2B%20%5Cldots%20%2B%20J_%7Bsn%7D(%5Ctheta)%20%5Cdot%7B%5Ctheta%7D_n%20%3D%20%5Cbegin%7Bbmatrix%7D%20J_%7Bs1%7D%20%26%20J_%7Bs2%7D%20%26%20%5Cldots%20%26%20J_%7Bsn%7D%20%5Cend%7Bbmatrix%7D%20%5Cbegin%7Bbmatrix%7D%20%5Cdot%7B%5Ctheta%7D_1%20%5C%5C%20%5Cdot%7B%5Ctheta%7D_2%20%5C%5C%20%5Cvdots%20%5C%5C%20%5Cdot%7B%5Ctheta%7D_n%20%5Cend%7Bbmatrix%7D%20%3D%20J_s(%5Ctheta)%20%5Cdot%7B%5Ctheta%7D%20%5C%5C%20)](#_)
 
@@ -374,8 +374,8 @@ def __init__(self):
     self.tf_buffer = Buffer()
     self.tf_listener = TransformListener(self.tf_buffer, self)
       
-    # Create publisher(s)  
-    # Velocity publisher
+    # Create velocity publishers
+
     self.publisher_vel = self.create_publisher(
                , 
       '       ', 
