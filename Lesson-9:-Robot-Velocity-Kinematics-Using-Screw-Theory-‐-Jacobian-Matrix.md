@@ -18,7 +18,7 @@ Consider a two-do planar open-chain robot arm modeled using STEM building blocks
 
 <figure>
 <p align="center">
-<img width="680" alt="2dof-planar-no-background with coordinates" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/c13d37da-40db-43c3-9eeb-a2744a540892">
+<img width="453" alt="2dof-planar-no-background with coordinates" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/c13d37da-40db-43c3-9eeb-a2744a540892">
 </p>
 </figure>
 
