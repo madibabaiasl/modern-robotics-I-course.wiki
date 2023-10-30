@@ -274,6 +274,10 @@ $`J_s(q) = [Ad_{T_{sb}}]J_b(q)`$
 
 Therefore, $`J_b`$ is obtained from $`J_s`$ by the matrix adjoint of $`T_{bs}`$, and $`J_s`$ is obtained from $`J_b`$ by the matrix adjoint of $`T_{sb}`$.
 
+## Class Activity 
+
+Write a MATLAB/Python function that gets the screw axes expressed in the fixed frame and a list of joint angles and computes the Space Jacobian. It will also outputs body Jacobian using the adjoint transformation.  
+
 ## References 
 
 - Kevin, M.L. and Frank, C.P., 2017. Modern robotics: mechanics, planning, and control
