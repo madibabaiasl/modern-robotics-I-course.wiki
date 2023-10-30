@@ -414,7 +414,7 @@ def __init__(self):
     self.angles = [0.0, 0.0, 0.0, 0.0]
 ```
 
-**Step 2.** Update the _ontimer_ function to compute the jacobian, the jacobian derived velocity and publish the velocity error between the ground truth velocity and the jacobian derived velocity. Copy the following code and fill in the missing spaces:
+**Step 2.** Update the _on_timer_ function to compute the Jacobian, the jacobian derived velocity and publish the velocity error between the ground truth velocity and the jacobian derived velocity. Copy the following code and fill in the missing spaces:
 
 ```python
 def on_timer(self):
