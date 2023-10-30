@@ -328,9 +328,9 @@ def on_timer(self):
     self.homogeneous_matrix_old = homogeneous_matrix # Update your old records
     homogeneous_matrix_inv = np.linalg.inv(homogeneous_matrix)
     # Compute the matrix form of the twist
-    vel_skew = 
-    rpy_vel = [vel_skew[2, 1], vel_skew[0, 2], vel_skew[1, 0]] # Angular velocity vector of gripper w.r.t world frame
-    trans_vel = vel_skew[0:3,3] # Translational velocity vector of gripper w.r.t world frame
+    vel_brack = 
+    ang_vel = [vel_brack[2, 1], vel_brack[0, 2], vel_brack[1, 0]] # Angular velocity vector of gripper w.r.t world frame
+    trans_vel = vel_brack[0:3,3] # Translational velocity vector of gripper w.r.t world frame
 
     # Publish the velocity message
     vel_msg = 
@@ -449,9 +449,9 @@ def on_timer(self):
     homogeneous_matrix_deriv = (                         ) / 0.1 # Transformation derivative
     self.homogeneous_matrix_old = homogeneous_matrix # Update your old records
     homogeneous_matrix_inv = np.linalg.inv(homogeneous_matrix)
-    vel_skew = 
-    rpy_vel = [vel_skew[2, 1], vel_skew[0, 2], vel_skew[1, 0]] # Angular velocity vector of gripper w.r.t world frame
-    trans_vel = vel_skew[0:3,3] # Translational velocity vector of gripper w.r.t world frame
+    vel_brack = 
+    ang_vel = [vel_brack[2, 1], vel_brack[0, 2], vel_brack[1, 0]] # Angular velocity vector of gripper w.r.t world frame
+    trans_vel = vel_brack[0:3,3] # Translational velocity vector of gripper w.r.t world frame
 
     # Publish the velocity message
     vel_msg = 
@@ -475,9 +475,9 @@ def on_timer(self):
     vel_err_msg.linear.x = trans_vel[0] - float(vel_from_jac[0])
     vel_err_msg.linear.y = trans_vel[1] - float(vel_from_jac[1])
     vel_err_msg.linear.z = trans_vel[2] - float(vel_from_jac[2])
-    vel_err_msg.angular.x = rpy_vel[0] - float(vel_from_jac[3])
-    vel_err_msg.angular.y = rpy_vel[1] - float(vel_from_jac[4])
-    vel_err_msg.angular.z = rpy_vel[2] - float(vel_from_jac[5])
+    vel_err_msg.angular.x = ang_vel[0] - float(vel_from_jac[3])
+    vel_err_msg.angular.y = ang_vel[1] - float(vel_from_jac[4])
+    vel_err_msg.angular.z = ang_vel[2] - float(vel_from_jac[5])
     self.publisher_vel_err.publish(vel_err_msg) 
 ```
 
@@ -590,9 +590,9 @@ def on_timer(self):
     homogeneous_matrix_deriv = (                            ) / 0.1 # Transformation derivative
     self.homogeneous_matrix_old = homogeneous_matrix # Update your old records
     homogeneous_matrix_inv = np.linalg.inv(homogeneous_matrix)
-    vel_skew = 
-    rpy_vel = [vel_skew[2, 1], vel_skew[0, 2], vel_skew[1, 0]] # Angular velocity vector of gripper w.r.t world frame
-    trans_vel = vel_skew[0:3,3] # Translational velocity vector of gripper w.r.t world frame
+    vel_brack = 
+    ang_vel = [vel_brack[2, 1], vel_brack[0, 2], vel_brack[1, 0]] # Angular velocity vector of gripper w.r.t world frame
+    trans_vel = vel_brack[0:3,3] # Translational velocity vector of gripper w.r.t world frame
 
     # Publish the velocity message
     vel_msg = 
@@ -638,9 +638,9 @@ def on_timer(self):
     vel_err_msg.linear.x = trans_vel[0] - float(vel_from_jac[0])
     vel_err_msg.linear.y = trans_vel[1] - float(vel_from_jac[1])
     vel_err_msg.linear.z = trans_vel[2] - float(vel_from_jac[2])
-    vel_err_msg.angular.x = rpy_vel[0] - float(vel_from_jac[3])
-    vel_err_msg.angular.y = rpy_vel[1] - float(vel_from_jac[4])
-    vel_err_msg.angular.z = rpy_vel[2] - float(vel_from_jac[5])
+    vel_err_msg.angular.x = ang_vel[0] - float(vel_from_jac[3])
+    vel_err_msg.angular.y = ang_vel[1] - float(vel_from_jac[4])
+    vel_err_msg.angular.z = ang_vel[2] - float(vel_from_jac[5])
     self.publisher_vel_err.publish(vel_err_msg) 
 ```
 
