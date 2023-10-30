@@ -232,7 +232,7 @@ You can now **rebuild the package**.
 
 # Part 3: Computing the homogeneous transformation and end-effector velocity and publishing it
 
-**Step 1.** For this part, we first need to convert the quaternion part of the received transformation to the rotation matrix conventions. A quaternion is another form of rotation description that is often used in ROS. We will add one supporting function to our class to convert the quaternion input to a rotation matrix that would be used to construct the homogeneous transformation matrix. Learn the quaternion notation to express orientations in robotics and then complete the code below, where you will write a function that will convert the unit quaternion to a rotation matrix:
+**Step 1.** For this part, we first need to convert the quaternion part of the received transformation to the rotation matrix convention. A quaternion is another form of rotation description that is often used in ROS. You should add one supporting function to your class to **convert the quaternion input to a rotation matrix** that would be used to construct the **homogeneous transformation matrix**. Learn the quaternion notation to express orientations in robotics and then complete the code below, where you will write a function that will convert the unit quaternion to a rotation matrix:
 
 Unit Quaternion Lesson:
 https://mecharithm.com/learning/lesson/unit-quaternions-to-express-orientations-in-robotics-14
@@ -240,7 +240,7 @@ https://mecharithm.com/learning/lesson/unit-quaternions-to-express-orientations-
 Complete this function and add it to your class code:
 
 ```python
-def [name](self, q1, q2, q3, q0):
+def [give it a name](self, q1, q2, q3, q0):
     """
     Convert a quaternion into a rotation matrix
 
@@ -252,7 +252,7 @@ def [name](self, q1, q2, q3, q0):
 
     # Create a 4x4 homogeneous transformation matrix with zero translational elements
     homogeneous_matrix = np.eye(4)
-    homogeneous_matrix[:3, :3] = R
+    homogeneous_matrix[:3, :3] = rotation_matrix
 
     return homogeneous_matrix
 ```
