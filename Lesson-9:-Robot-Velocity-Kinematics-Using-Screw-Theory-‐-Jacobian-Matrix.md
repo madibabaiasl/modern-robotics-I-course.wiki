@@ -4,7 +4,7 @@ There are numerous applications in robotics where we want to control the velocit
 
 <figure>
 <p align="center">
-<img width="437" alt="2dof-planar-no-background with coordinates" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/353f9ba2-9174-4f2b-b510-ec2311f2cf47">
+<img width="437" alt="two-robot-arms-are-painting-a-car-chassis" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/5c8f6918-99c2-43ca-88b7-a5297ecc9600">
 </p>
 </figure>
 
@@ -18,7 +18,7 @@ Consider a two-do planar open-chain robot arm modeled using STEM building blocks
 
 <figure>
 <p align="center">
-<img width="453" alt="2dof-planar-no-background with coordinates" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/c13d37da-40db-43c3-9eeb-a2744a540892">
+<img width="453" alt="2dof-planar-no-background with coordinates" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/d5bad6bf-b1a9-4cdd-ac64-16169a718182">
 </p>
 </figure>
 
