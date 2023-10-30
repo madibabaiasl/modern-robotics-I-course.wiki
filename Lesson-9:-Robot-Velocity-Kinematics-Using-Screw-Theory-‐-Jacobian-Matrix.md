@@ -225,7 +225,9 @@ $`J_{s1} = \mathcal{S}_1, J_{s2} = [Ad_{e^{[\mathcal{S}_1]q_1}}]\mathcal{S}_2, J
 
 **Note:** Each column of the space Jacobian represents the **spatial twist** resulting from the movement of an individual joint, with all other joint speeds set to zero except for the joint in consideration, which has a speed of one. For example, $`J_{s2}`$ is the twist of the end-effector when the speed of joint 2 is one and the speed of all other joints are zero. 
 
-**Note:** Note that the movement of joint i is only affected by the movement of joints i-1,i-2,...,1 and not the joints i and after the i, and that's why for the Jacobian matrix column associated with that joint, we only take into consideration the adjoint map of the screw motions of the joints until joint i. For example, the movement of joint three is only affected by the movement of joints 1 and 2.
+**Note:** Note that the movement of joint i is only affected by the movement of joints i-1,i-2,...,1 and not the joints i and after the i, and that's why for the Jacobian matrix column associated with that joint, we only take into consideration the adjoint map of the screw motions of the joints until joint i. For example, the movement of joint three is only affected by the movement of joints 1 and 2 (See the illustration below).
+
+![space jacobian illustrations](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/8b71a1df-ef20-4612-87cd-fe79f9a1347f)
 
 **In summary:**
 
