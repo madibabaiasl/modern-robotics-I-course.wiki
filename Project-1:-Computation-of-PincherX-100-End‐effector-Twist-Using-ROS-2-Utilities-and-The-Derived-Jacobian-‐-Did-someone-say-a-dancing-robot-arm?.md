@@ -650,6 +650,7 @@ def on_timer(self):
 ## Guidelines for Project Report and Presentation
 
 - Submit one report and code per group. Note that each member of the group should have an equal contribution to doing the project and documenting and writing the report.
+- Submit screenshots/videos to show that each part of the project is working as expected. 
 - Submit a 1-3 minute video showing that shows your robot is dancing and the end-effector twist and the error between the two methods are publishing in the command line interface. 
 - Each member of the group should present one part of the project and how they implement it to the whole class.  
 
