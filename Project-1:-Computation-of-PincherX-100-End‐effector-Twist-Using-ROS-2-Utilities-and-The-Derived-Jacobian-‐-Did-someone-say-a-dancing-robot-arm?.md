@@ -12,7 +12,7 @@
 
 ## Part 1: Yaml file manipulation and package creation
 
-**Step 1.** Before writing down your code, we need to alter the yaml file that includes the control package settings, as we need to modify the joint operation modes from position to velocity in order to send velocity commands to the robot joints. Navigate to the following directory: /interbotix_xsarm_control/config, then search for the modes.yaml file. You will need to remove the original content and copy the following code.
+**Step 1.** Before writing down your code, we need to alter the yaml file that includes the control package settings, as we need to modify the joint operation modes from **position to velocity** in order to send velocity commands to the robot joints. Navigate to the following directory: **/interbotix_xsarm_control/config**, then search for the modes.yaml file. You will need to remove the original content and replace it with the following code.
 
 ```yaml
 groups:
@@ -41,7 +41,7 @@ singles:
     torque_enable: true
 ```
 
-**Step 2.** We then need to create a **new package** for this project called vel_tut (or any appropriate name that you prefer) in the **interbotix_ws workspace** folder. We will then create an empty script in this package called px100_jac_ex.py and set its permission to become an executable file. Navigate to the interbotix workspace _interbotix_ws_ using your terminal. Once you are there, you can create your _vel_tut_ package using the following terminal command: `ros2 pkg create --build-type ament_python vel_tut`. Navigate into interbotix_ws/src/vel_tut/vel_tut. Recall that this directory is a Python package with the same name as the ROS 2 package it is nested in. You should be able to see an `__init__.py` file, next to which you will create another file (you can use VScode for that) called px100_jac_ex.py. For now, we will leave that script empty.
+**Step 2.** We then need to create a **new package** for this project called vel_tut (or any appropriate name that you prefer) in the **interbotix_ws workspace** folder. We will then create an empty script in this package called px100_jac_ex.py (or any name that you like) and set its permission to become an **executable** file. Navigate to the interbotix workspace _interbotix_ws_ using your terminal. Once you are there, you can create your _vel_tut_ package using the following terminal command: `ros2 pkg create --build-type ament_python vel_tut`. Navigate into interbotix_ws/src/vel_tut/vel_tut. Recall that this directory is a Python package with the same name as the ROS 2 package it is nested in. You should be able to see an `__init__.py` file, next to which you will create another file (you can use VScode for that) called px100_jac_ex.py. For now, we will leave that script empty.
 
 **Step 3.** Navigate one level back to the ros2_ws/src/vel_tut directory, where the setup.py, setup.cfg, and package.xml files have been created for you. Open package.xml with your text editor, you should add the following dependency lines to the dependency section of the xml code. These lines represent the dependencies (external libraries and packages) that we will need to use in the code:
 
@@ -73,7 +73,7 @@ entry_points={
 },
 ```
 
-**Step 5.** Still in the root of your workspace, build your new package: `colcon build --packages-select vel_tut` or `colcon build` will build all the existing packages again. 
+**Step 5.** Still in the root of your workspace, build your new package: `colcon build --packages-select vel_tut` that build only the selected package or `colcon build` will build all the existing packages again. 
 
 More information on ROS package creation can be found here: https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html. Also, you can find more information on creating Python node scripts in: https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html
 
