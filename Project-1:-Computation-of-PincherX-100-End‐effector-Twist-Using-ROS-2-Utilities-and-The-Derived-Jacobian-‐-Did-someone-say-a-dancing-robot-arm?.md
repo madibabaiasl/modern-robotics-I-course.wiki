@@ -276,8 +276,8 @@ def __init__(self):
     self.tf_buffer = Buffer()
     self.tf_listener = TransformListener(self.tf_buffer, self)
       
-    # Create publisher(s)  
-    # Velocity publisher
+    # Create velocity publishers for robot joints (waist, shoulder, elbow, wrist)  
+   
     self.publisher_vel = self.create_publisher(
               , 
       '      ', 
