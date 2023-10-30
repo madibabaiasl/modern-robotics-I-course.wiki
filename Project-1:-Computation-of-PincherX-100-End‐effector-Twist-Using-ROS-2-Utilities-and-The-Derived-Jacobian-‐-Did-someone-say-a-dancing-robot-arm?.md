@@ -414,7 +414,7 @@ def __init__(self):
     self.angles = [0.0, 0.0, 0.0, 0.0]
 ```
 
-**Step 2.** Update the _on_timer_ function to compute the Jacobian, the jacobian derived velocity and publish the velocity error between the ground truth velocity and the jacobian derived velocity. Copy the following code and fill in the missing spaces:
+**Step 2.** Update the _on_timer_ function to compute the Jacobian, the Jacobian derived velocity and publish the velocity error between the ground truth velocity and the jacobian derived velocity. Copy the following code and fill in the missing spaces:
 
 ```python
 def on_timer(self):
@@ -556,7 +556,7 @@ def __init__(self):
     self.angles = [0.0, 0.0, 0.0, 0.0]
 ```
 
-**Step 2.** We also need to update the _ontimer_ function to include the new publisher and change the joint velocities from zero to the published velocity commands, as follows:
+**Step 2.** We also need to update the _on_timer_ function to include the new publisher and change the joint velocities from zero to the published velocity commands, as follows:
 
 ```python
 def on_timer(self):
@@ -646,13 +646,13 @@ def on_timer(self):
     self.publisher_vel_err.publish(vel_err_msg) 
 ```
 
-**Step 3.** You are now ready to launch and run everything again after rebuilding the package. Feel free to echo the _\vel_err_ topic to see the magnitude of the error between your calculated jacobian and the ground truth jacobian. In an ideal scenario, the error should be zero, but because the ground truth velocity was calculated using a numerical method (which is not 100% accurate, but close enough), you should see very small values that almost approach zero.
+**Step 3.** You are now ready to launch and run everything again after rebuilding the package. Feel free to echo the _\vel_err_ topic to see the magnitude of the error between **your calculated Jacobian** and **the ground truth Jacobian**. In an ideal scenario, the error should be zero, but because the ground truth velocity was calculated using a numerical method (which is not 100% accurate, but close enough), you should see very small values that almost approach zero.
 
 **Step 4.** If everything worked fine in the simulation, go ahead and test your program on your robot arm.
 
 ## Guidelines for Project Report and Presentation
 
-- Submit one report and code per group. Note that each member of the group should have an equal contribution to doing the project and documenting and writing the report.
+- Submit one report and code per group. Note that each member of the group should have an equal contribution to doing the project and documenting and writing the report. Include your calculations in the report (hand-written eligible math is accepted). 
 - Submit screenshots/videos to show that each part of the project is working as expected. 
 - Submit a 1-3 minute video showing that shows your robot is dancing and the end-effector twist and the error between the two methods are publishing in the command line interface. 
 - Each member of the group should present one part of the project and how they implement it to the whole class.  
