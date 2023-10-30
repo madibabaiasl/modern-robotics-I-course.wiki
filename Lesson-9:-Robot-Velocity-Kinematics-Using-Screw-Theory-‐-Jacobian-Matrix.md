@@ -4,7 +4,7 @@ There are numerous applications in robotics where we want to control the velocit
 
 <figure>
 <p align="center">
-<img width="437" alt="two-robot-arms-are-painting-a-car-chassis" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/2d895e38-219a-4a49-9bbe-500365193753">
+<img width="437" alt="2dof-planar-no-background with coordinates" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/353f9ba2-9174-4f2b-b510-ec2311f2cf47">
 </p>
 </figure>
 
