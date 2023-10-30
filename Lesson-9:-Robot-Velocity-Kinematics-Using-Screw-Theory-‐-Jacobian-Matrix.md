@@ -266,39 +266,13 @@ For body Jacobian, the screw axes are defined in the body frame. Body Jacobian c
 
 $`\mathcal{V}_b = J_b(q)\dot{q}, \text{ where } J_b(q) \in \mathbb{R}^{6 \times n}`$
 
-The **body Jacobian** transforms **joint velocities into the body twist**. Since we did not go into details about how to find the screw axes in the body frame back in the forward kinematics lesson (which in my mind was not necessary), to find the body Jacobian, we only learn the mapping that can take the space Jacobian to the body Jacobian. The adjoint transformation can be used to map the space Jacobian to the body Jacobian:
+The **body Jacobian** transforms **joint velocities into the body twist**. Since we did not go into details about how to find the screw axes in the body frame back in the forward kinematics lesson (which in my mind was not necessary), to find the body Jacobian, we only learn the mapping that can take the space Jacobian to the body Jacobian. The **adjoint transformation** can be used to map the space Jacobian to the body Jacobian:
 
 $`J_b(q) = [Ad_{T_{bs}}]J_s(q)`$
 
 $`J_s(q) = [Ad_{T_{sb}}]J_b(q)`$
 
 Therefore, $`J_b`$ is obtained from $`J_s`$ by the matrix adjoint of $`T_{bs}`$, and $`J_s`$ is obtained from $`J_b`$ by the matrix adjoint of $`T_{sb}`$.
-
-## Robot Singularity Analysis Using the Jacobian Matrix
-
-The Jacobian matrix plays a crucial role in robotics. It helps in analyzing the relationships between different variables in a robotic system, making it a powerful tool for various applications in robotics. Some applications are **static analysis** of robotics systems, **inverse kinematics**, **velocity control**, **singularity analysis**, **manipulability analysis**, and **path planning**, to name a few. Here, we will study singularity analysis, and more uses will be studied in future lessons.
-
-The Jacobian allows us to tell whether the robot loses the ability to move in one direction or several at a given posture. Such a posture is known as a singularity. In a mathematical sense, a singular posture is a posture at which the rank of the Jacobian matrix is not full, which means some of the columns are linearly dependent. At singular postures, the tip frame loses the ability to generate instantaneous spatial velocities in one or more dimensions and thus becomes able to naturally resist external wrenches (forces and torques) in these directions.
-
-A generally good practice to find the singularities of a robot arm is as follows:
-
-- Calculate the forward kinematics using the screw theory method and extract the rotation matrix R and the position vector p from the transformation matrix T. 
-- Calculate the Space Jacobian using the steps outlined in this lesson 
-- Calculate the Body Jacobian: $`J_b(q) = [Ad_{T_{bs}}]J_s(q)`$ and thus the body twist $`\mathcal{V}_b = J_b(q)\dot{q}`$.
-- Extract the linear part $`v_b`$.
-- Find the linear velocity of the end-effector frame in the space frame using the following formula:
-
-$`v_b = R^T \dot{p} \rightarrow \dot{p} = Rv_b`$
-
-- Now write the above equation in a matrix form, relating the end-effector frame velocity to the joint velocities: $`\dot{p} = J_{3 \times n} \dot{q}`$ where n is the number of robot joints. 
-- Find the determinant of all $`3 \times 3`$ square submatrices of this Jacobian matrix and set them equal to 0 to find the joint positions in which the robot is kinematically singular. 
-
-I have not read this method anywhere, and I put it together based on the concepts that we learned in these two velocity lessons. This method does not require any differentiation, so I expect it will simplify the singularity analysis for robots. 
-
-**Class activity**
-
-
-
 
 ## References 
 
