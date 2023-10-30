@@ -248,7 +248,7 @@ def [give it a name](self, q1, q2, q3, q0):
    
     # Calculate the rotation matrix
 
-    R = 
+    rotation_matrix = 
 
     # Create a 4x4 homogeneous transformation matrix with zero translational elements
     homogeneous_matrix = np.eye(4)
