@@ -163,7 +163,7 @@ if __name__ == '__main__':
   main()
 ```
 
-**Step 3.** Now we will start developing our _FrameListener_ brick by brick. We first need to support it with **transform listening capabilities**, which will drive us to create two member functions inside the class called ___init__()_ and _on_timer(self)_. The init function is the class constructor and it makes the class inherit the ROS 2 node properties as well as initialize some internal parameters for each object. The on_timer function is a periodic function that is periodically invoked based on a predetermined rate. Let's start with the constructor...
+**Step 3.** Now we will start developing our _FrameListener_ brick by brick. We first need to support it with **transform listening capabilities**, which will drive us to create two member functions inside the class called ___init__()_ and _on_timer(self)_. The init function is the class constructor and it makes the class inherit the ROS 2 node properties as well as initialize some internal parameters for each object. The on_timer function is a periodic function that is periodically invoked based on a predetermined rate. Let's start with the constructor.
 
 The constructor is supposed to give the node this name _map_base_link_frame_listener_, declare the target frame (whose name in rviz is _px100/ee_gripper_link_), and set the timer period for the on_timer function to 0.1 seconds. Based on this data, copy the following class code into your script (right below the imports and right before the main function) and **fill the missing spaces**:
 
@@ -230,7 +230,7 @@ You can now **rebuild the package**.
 
 **Step 5.** Launch the RViz simulation using the terminal. You can then run the node using a new terminal tab: `ros2 run vel_tut px100_jac_ex.py`. You can open a new terminal tab to view the published transformations from RViz using: `ros2 topic echo \tf`.
 
-# Part 3: Computing the homogeneous transformation, and end-effector velocity with respect to base frame and publishing this velocity
+# Part 3: Computing the homogeneous transformation and end-effector velocity and publishing it
 
 **Step 1.** In order to process, we first need to convert the quaternion part of the received transformation to the rotation matrix conventions. A quaternion is another form of rotation description that is often used in ROS. We will add one supporting function to our class to convert the quaternion input to a rotation matrix that would be used to construct the homogeneous transformation matrix. Learn the quaternion notation to express orientations in robotics and then complete the code below, where you will write a function that will convert the unit quaternion to a rotation matrix:
 
