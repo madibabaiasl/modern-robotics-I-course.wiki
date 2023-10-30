@@ -163,7 +163,7 @@ if __name__ == '__main__':
   main()
 ```
 
-**Step 3.** Now we will start developing our _FrameListener_ brick by brick. We first need to support it with **transform listening capabilities**, which will drive us to create two member functions inside the class called __init__() and _on_timer(self)_. The init function is the class constructor and it makes the class inherit the ROS 2 node properties as well as initialize some internal parameters for each object. The on_timer function is a periodic function that is periodically invoked based on a predetermined rate. Let's start with the constructor...
+**Step 3.** Now we will start developing our _FrameListener_ brick by brick. We first need to support it with **transform listening capabilities**, which will drive us to create two member functions inside the class called ___init__()_ and _on_timer(self)_. The init function is the class constructor and it makes the class inherit the ROS 2 node properties as well as initialize some internal parameters for each object. The on_timer function is a periodic function that is periodically invoked based on a predetermined rate. Let's start with the constructor...
 
 The constructor is supposed to give the node this name _map_base_link_frame_listener_, declare the target frame (whose name in rviz is _px100/ee_gripper_link_), and set the timer period for the on_timer function to 0.1 seconds. Based on this data, copy the following class code into your script (right below the imports and right before the main function) and **fill the missing spaces**:
 
