@@ -462,7 +462,7 @@ As for the calculation for the screw axis that we saw in Lesson 6, we can do a s
 
 <figure>
 <p align="center">
-<img width="624" alt="screw motion and twist" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/acf7df2f-cdc5-43b9-bbdb-b1eab3b8af43">
+<img width="624" alt="screw motion and twist" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/cc2529d4-b1e9-44b6-9919-4ff5e311127c">
 </p>
 </figure>
 
