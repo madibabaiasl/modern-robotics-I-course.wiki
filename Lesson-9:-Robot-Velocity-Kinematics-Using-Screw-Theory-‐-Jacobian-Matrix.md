@@ -258,7 +258,9 @@ o & 0
 
 Show that they are the same. 
 
-**Question:** Why is this Jacobian different than the Jacobian that we calculated at the start of this lecture? Using the concepts that we learned in this lesson and the velocities in the robotics lesson, write a Matlab code that can convert the linear part of the spatial twist to the velocity of the end-effector frame in the space frame. 
+**Question 1:** Why is this Jacobian different than the Jacobian that we calculated at the start of this lecture? Using the concepts that we learned in this lesson and the velocities in the robotics lesson, write a Matlab code that can convert the linear part of the spatial twist to the velocity of the end-effector frame in the space frame. 
+
+**Question 2:** Does the 2R robot arm have singularities when considering the “output” to be the full 6-dof twist (as opposed to just the 2-dof linear velocity ($`\dot{x}`$, $`\dot{y}`$))?
 
 **Body Jacobian**
 
