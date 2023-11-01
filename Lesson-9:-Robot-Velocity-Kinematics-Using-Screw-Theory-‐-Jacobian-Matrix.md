@@ -282,9 +282,7 @@ We saw that the Jacobian matrix can relate the joint velocities to the end-effec
 
 $`\mathcal{V}_{6 \times 1} = J_{6 \times n}(q)\dot{q}_{n \times 1}`$
 
-The Jacobian is a $`6\times n`$ matrix, where n is the number of joints. This means that the rank of the Jacobian can be no greater than the minimum of 6 and n:
-
-$`rank J(q) \leq min(6,n)`$
+The Jacobian is a $`6\times n`$ matrix, where n is the number of joints. This means that the rank of the Jacobian can be no greater than the minimum of 6 and n: $`rank J(q) \leq min(6,n)`$
 
 - We know from linear algebra that the Jacobian matrix is called **full rank** at a configuration q if the rank is equal to the minimum of 6 and n: J is full rank if rank J(q) = min(6,n). 
 
