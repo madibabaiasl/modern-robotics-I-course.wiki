@@ -276,6 +276,32 @@ $`J_s(q) = [Ad_{T_{sb}}]J_b(q)`$
 
 Therefore, $`J_b`$ is obtained from $`J_s`$ by the matrix adjoint of $`T_{bs}`$, and $`J_s`$ is obtained from $`J_b`$ by the matrix adjoint of $`T_{sb}`$.
 
+## A Discussion about Rank of the Jacobian Matrix
+
+We saw that the Jacobian matrix can relate the joint velocities to the end-effector twist (spatial twist or body twist):
+
+$`\mathcal{V}_{6 \times 1} = J_{6 \times n}(q)\dot{q}_{n \times 1}`$
+
+The Jacobian is a $`6\times n`$ matrix, where n is the number of joints. This means that the rank of the Jacobian can be no greater than the minimum of 6 and n:
+
+$`rank J(q) \leq min(6,n)`$
+
+- We know from linear algebra that the Jacobian matrix is called **full rank** at a configuration q if the rank is equal to the minimum of 6 and n: J is full rank if rank J(q) = min(6,n). 
+
+- The Jacobian is singular at a configuration $`q^{*}`$ if the rank of the Jacobian at $`q^{*}`$ is less than the maximum rank the Jacobian can achieve at some configuration: 
+
+$`\text{singular at } q^{*} \text{ if rank }J(q^{*}) < \text{max rank }J(q) \text{(at some q)}`$
+
+As we saw before, in a singular configuration, the robot loses the ability to move in one or more directions. 
+
+## Types of Robots based on their Jacobians
+
+- **Kinematically Dificient Arms**: If the number of joints of the arms n is less than 6, then the $`6 \times n`$ Jacobian matrix will have more rows than columns, and it is "tall." In this case, the set of reachable configurations for the end-effector is less than 6-dimensional, so we call such robots kinematically deficient. Our Pincherx 100 robot arm has 4 joints so it is in this category. Being kinematically deficient is not a bad thing; it just means that the robot is not capable of general motion at the end-effector. 
+
+- **General-purpose manipulators**: If the number of robot joints is 6, then the Jacobian matrix is $`6 \times 6`$, and these robots are capable of general 6-dimensional rigid-body motion at their end-effectors, and that's why they are called general-purpose manipulators. The Kinova's 6R robot arm that you saw in the last homework is a general-purpose manipulator. 
+
+- **Redundant manipulators**: If the robot has more joints than 6, then the Jacobian matrix has more columns than rows, and it is "fat." These types of robots are called **redundant** since they can achieve the same end-effector twist with different joint velocities. Can you show redundancy in your own arm?
+
 ## Class Activity 
 
 Write a MATLAB/Python function that gets the screw axes expressed in the fixed frame and a list of joint angles and computes the Space Jacobian. It will also outputs body Jacobian using the adjoint transformation.  
