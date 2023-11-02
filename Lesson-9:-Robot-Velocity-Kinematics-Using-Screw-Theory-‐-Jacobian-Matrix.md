@@ -4,9 +4,11 @@ There are numerous applications in robotics where we want to control the velocit
 
 <figure>
 <p align="center">
-<img width="437" alt="two-robot-arms-are-painting-a-car-chassis" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/5c8f6918-99c2-43ca-88b7-a5297ecc9600">
+<img width="437" alt="two-robot-arms-are-painting-a-car-chassis" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/e0fbb151-ab61-440b-af55-215be558c9ef">
 </p>
 </figure>
+
+Note: The above figures are created by DALL·E 3.
 
 What other applications can you think of? 
 
