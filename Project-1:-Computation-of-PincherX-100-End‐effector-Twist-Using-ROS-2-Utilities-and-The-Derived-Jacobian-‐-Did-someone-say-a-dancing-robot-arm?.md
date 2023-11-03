@@ -217,7 +217,7 @@ You can now **rebuild the package**.
 
 **Step 5.** Launch the RViz simulation using the terminal. You can then run the node using a new terminal tab: `ros2 run vel_tut px100_jac_ex.py`. You can open a new terminal tab to view the published transformations from RViz using: `ros2 topic echo \tf`.
 
-# Part 3: Computing the homogeneous transformation and end-effector velocity and publishing it
+## Part 3: Computing the homogeneous transformation and end-effector velocity and publishing it
 
 **Step 1.** For this part, we first need to convert the quaternion part of the received transformation to the rotation matrix convention. A quaternion is another form of rotation description that is often used in ROS. You should add one supporting function to your class to **convert the quaternion input to a rotation matrix** that would be used to construct the **homogeneous transformation matrix**. Learn the quaternion notation to express orientations in robotics and then complete the code below, where you will write a function that will convert the unit quaternion to a rotation matrix:
 
