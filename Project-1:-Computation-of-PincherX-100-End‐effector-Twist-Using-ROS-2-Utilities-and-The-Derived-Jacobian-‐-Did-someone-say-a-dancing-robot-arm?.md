@@ -94,19 +94,6 @@ Our first step is to get the homogeneous transformation of the gripper frame rel
 ```python
 #!/usr/bin/env python3 
  
-"""
-Description:
-Publish the coordinate transformation between the map frame
-and the base_link frame.
--------
-Subscription Topics:
-/tf - geometry_msgs/TransformStamped[]
--------
-Publishing Topics:
-/map_to_base_link_pose2d – std_msgs/Float64MultiArray
--------
-"""
- 
 # Import the ROS client library for Python 
 import rclpy 
  
