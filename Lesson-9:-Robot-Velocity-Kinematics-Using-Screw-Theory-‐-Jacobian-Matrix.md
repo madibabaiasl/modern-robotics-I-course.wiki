@@ -288,7 +288,7 @@ The Jacobian is a $`6\times n`$ matrix, where n is the number of joints. This me
 
 - We know from linear algebra that the Jacobian matrix is called **full rank** at a configuration q if the rank is equal to the minimum of 6 and n: $`\text{J is full rank if rank }J(q) = min(6,n)`$. 
 
-- The Jacobian is singular at a configuration $`q^{*}`$ if the rank of the Jacobian at $`q^{*}`$ is less than the maximum rank the Jacobian can achieve at some configuration: $`\text{singular at } q^{*} \text{ if rank }J(q^{*}) < \text{max rank }J(q) \text{(at some q)}`$
+- The Jacobian is **singular** at a configuration $`q^{*}`$ if the rank of the Jacobian at $`q^{*}`$ is less than the maximum rank the Jacobian can achieve at some configuration: $`\text{singular at } q^{*} \text{ if rank }J(q^{*}) < \text{max rank }J(q) \text{(at some q)}`$
 
 As we saw before, in a singular configuration, the robot loses the ability to move in one or more directions. 
 
