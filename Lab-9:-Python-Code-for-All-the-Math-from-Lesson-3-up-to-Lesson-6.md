@@ -20,7 +20,7 @@ Based on the lessons that we have learned starting from Lesson 3: Orientation in
 
 - gest the 3-vector exponential coordinates for rotation $`\hat{\omega}\theta`$ and extracts the rotation axis $`\hat{\omega}`$ and the rotation amount $`\theta`$.
 
-- gets a $`3 \times 3`$ rotation matrix R and fidns the axis $`\hat{\omega}`$, and angle $`\theta`$ representation of it. 
+- gets a $`3 \times 3`$ rotation matrix R and finds the axis $`\hat{\omega}`$, and angle $`\theta`$ representation of it. 
 
 - gets the rotation matrix $`R \in SO(3)`$ and a position vector $`p \in \mathbb{R}^3`$ and returns the $`4 \times 4`$ homogenous matrix T coressponding to them. 
 
