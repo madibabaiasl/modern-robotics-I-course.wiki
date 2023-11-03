@@ -1,6 +1,6 @@
 ## Objectives of Project 1
 
-* The purpose of this project is to develop a code for end-effector twist using the the Jacobian method. You will be asked to derive the Jacobian matrix of the robot and use it to compute the gripper twist.
+* The purpose of this project is to develop a code for end-effector twist using the the Jacobian method. You will be asked to derive the Jacobian matrix of the robot and use it to compute the gripper twist by multiplying it with the joint velocities.
 * You will then need to validate your calculation by computing the **ground truth** actual velocity of the end-effector using ROS 2 utilities and comparing it against the velocity derived using the Jacobian operator.
 
 ## Required hardware and software
