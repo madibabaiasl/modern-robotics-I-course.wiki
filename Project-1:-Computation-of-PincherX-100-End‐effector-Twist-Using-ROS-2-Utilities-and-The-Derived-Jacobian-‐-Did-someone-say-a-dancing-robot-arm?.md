@@ -332,7 +332,7 @@ def on_timer(self):
 
 **Step 5.** You can now rebuild the package and launch the Rviz simulation. Run the node and open a new terminal tab to view the \end_eff_vel topic using the echo command. The published velocity should be zero as the robot is still static.
 
-# Part 4: Computing the velocity using the Jacobian and publishing the error between the Jacobian velocity and ground truth velocity
+## Part 4: Computing the velocity using the Jacobian and publishing the error between the Jacobian velocity and ground truth velocity
 
 **Step 1.** We now need to create a subscriber that listens to the robot joint states, since the jacobian matrix is dependent on the robot joint angles. Remember that the end-effector velocity is the sum of _n_ spatial twists, which can be represented as follows:
 
@@ -480,7 +480,7 @@ def listener_callback(self, data):
         self.angles = [data.position[0], data.position[1], data.position[2], data.position[3]]
 ```
 
-# Part 5: Publishing velocity commands to the robot and validation
+## Part 5: Publishing velocity commands to the robot and validation
 
 **Step 1.** So far the robot is static and our work is not yet visible. We need to create a publisher to publish velocity commands to the robot joints. The publisher topic name is _/px100/commands/joint_group_ and it has a custom message type designated for interbotix robots called _JointGroupCommand_. We are going to send a velocity trajectory to the robot that makes the robot follow the following pattern for 10 seconds: wake up->freeze->dance->freeze. As usual, we need to update the _init_ function and fill the missing spaces, as follows: 
 
