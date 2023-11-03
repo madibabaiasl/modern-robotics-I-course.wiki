@@ -294,7 +294,7 @@ As we saw before, in a singular configuration, the robot loses the ability to mo
 
 ## Types of Robots based on their Jacobians
 
-- **Kinematically Dificient Arms**: If the number of joints of the arms n is less than 6, then the $`6 \times n`$ Jacobian matrix will have more rows than columns, and it is "tall." In this case, the set of reachable configurations for the end-effector is less than 6-dimensional, so we call such robots kinematically deficient. Our Pincherx 100 robot arm has 4 joints so it is in this category. Being kinematically deficient is not a bad thing; it just means that the robot is not capable of general motion at the end-effector. 
+- **Kinematically Dificient Arms**: If the number of joints of the arms n is less than 6, then the $`6 \times n`$ Jacobian matrix will have more rows than columns, and it is "tall." In this case, the **set of reachable configurations** for the end-effector is **less than 6-dimensional**, so we call such robots kinematically deficient. Our Pincherx 100 robot arm has 4 joints so it is in this category. Being kinematically deficient is not a bad thing; it just means that the robot is not capable of general motion at the end-effector. 
 
 - **General-purpose manipulators**: If the number of robot joints is 6, then the Jacobian matrix is $`6 \times 6`$, and these robots are capable of general 6-dimensional rigid-body motion at their end-effectors, and that's why they are called general-purpose manipulators. The Kinova's 6R robot arm that you saw in the last homework is a general-purpose manipulator. 
 
