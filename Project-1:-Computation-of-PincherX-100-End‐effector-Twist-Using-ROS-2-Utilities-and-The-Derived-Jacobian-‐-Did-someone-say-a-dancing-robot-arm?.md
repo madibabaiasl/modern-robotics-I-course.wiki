@@ -77,7 +77,7 @@ entry_points={
 
 More information on ROS package creation can be found here: https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html. Also, you can find more information on creating Python node scripts in: https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html
 
-# Part 2: Creating a transform listener to listen to the transformation of the end-effector frame
+## Part 2: Creating a transform listener to listen to the transformation of the end-effector frame
 
 Additional resources to learn on how to create a transform listener from the ROS 2 humble wiki:
 
