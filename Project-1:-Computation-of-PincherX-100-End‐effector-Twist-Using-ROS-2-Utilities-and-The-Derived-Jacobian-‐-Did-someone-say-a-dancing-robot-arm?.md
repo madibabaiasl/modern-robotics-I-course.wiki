@@ -464,12 +464,12 @@ def on_timer(self):
     
     # Publish the velocity message
     vel_err_msg = 
-    vel_err_msg.linear.x = trans_vel[0] - float(vel_from_jac[0])
-    vel_err_msg.linear.y = trans_vel[1] - float(vel_from_jac[1])
-    vel_err_msg.linear.z = trans_vel[2] - float(vel_from_jac[2])
-    vel_err_msg.angular.x = ang_vel[0] - float(vel_from_jac[3])
-    vel_err_msg.angular.y = ang_vel[1] - float(vel_from_jac[4])
-    vel_err_msg.angular.z = ang_vel[2] - float(vel_from_jac[5])
+    vel_err_msg.linear.x = 
+    vel_err_msg.linear.y =
+    vel_err_msg.linear.z = 
+    vel_err_msg.angular.x = 
+    vel_err_msg.angular.y =
+    vel_err_msg.angular.z = 
     self.publisher_vel_err.publish(vel_err_msg) 
 ```
 
