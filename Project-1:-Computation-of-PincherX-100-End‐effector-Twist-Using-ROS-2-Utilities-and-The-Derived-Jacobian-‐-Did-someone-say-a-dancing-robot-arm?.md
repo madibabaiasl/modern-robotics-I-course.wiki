@@ -231,7 +231,7 @@ https://mecharithm.com/learning/lesson/unit-quaternions-to-express-orientations-
 Complete this function and add it to your class code:
 
 ```python
-def [give it a name](self, q1, q2, q3, q0):
+def [give it a name](self, q0, q1, q2, q3):
     """
     Convert a quaternion into a rotation matrix
 
