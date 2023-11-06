@@ -190,7 +190,7 @@ class FrameListener(Node):
     self.ti = self.get_clock().now().nanoseconds / 1e9 # Initial time
 ```
 
-**Step 4.** We also need to create the on_timer function, which is going to get the transformation of the gripper frame relative to _world_ frame. Add the following member function to your class code and fill the missing spaces:
+**Step 4.** We also need to create the on_timer function, which is going to get the transformation of the gripper frame relative to _world_ frame. Add the following member function to your class code and **fill the missing spaces**:
 
 ```python
 def on_timer(self):
