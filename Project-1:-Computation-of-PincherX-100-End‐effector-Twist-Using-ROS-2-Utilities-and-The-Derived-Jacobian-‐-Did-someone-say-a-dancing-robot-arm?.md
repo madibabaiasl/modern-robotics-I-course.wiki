@@ -481,7 +481,7 @@ def listener_callback(self, data):
         Callback function.
         """
         # Display the message on the console
-        self.angles = [data.position[0], data.position[1], data.position[2], data.position[3]]
+        self.angles = [data.position[0], , , ]
 ```
 
 ## Part 5: Publishing velocity commands to the robot and validation
