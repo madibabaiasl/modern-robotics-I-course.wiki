@@ -317,7 +317,7 @@ def on_timer(self):
     # Compute end-effector velocity using numerical differentiation
     homogeneous_matrix_deriv = (                          ) / 0.1 # Transformation derivative
     self.homogeneous_matrix_old = homogeneous_matrix # Update your old records
-    homogeneous_matrix_inv = np.linalg.inv(homogeneous_matrix)
+    homogeneous_matrix_inv = 
     # Compute the matrix form of the twist
     vel_brack = 
     ang_vel = [vel_brack[2, 1], vel_brack[0, 2], vel_brack[1, 0]] # Angular velocity vector of gripper w.r.t world frame
@@ -439,7 +439,7 @@ def on_timer(self):
     # Compute end-effector velocity using numerical differentiation
     homogeneous_matrix_deriv = (                         ) / 0.1 # Transformation derivative
     self.homogeneous_matrix_old = homogeneous_matrix # Update your old records
-    homogeneous_matrix_inv = np.linalg.inv(homogeneous_matrix)
+    homogeneous_matrix_inv = 
     # Compute the matrix form of the twist
     vel_brack = 
     ang_vel = [vel_brack[2, 1], vel_brack[0, 2], vel_brack[1, 0]] # Angular velocity vector of gripper w.r.t world frame
@@ -581,7 +581,7 @@ def on_timer(self):
     # Compute end-effector velocity using numerical differentiation
     homogeneous_matrix_deriv = (                            ) / 0.1 # Transformation derivative
     self.homogeneous_matrix_old = homogeneous_matrix # Update your old records
-    homogeneous_matrix_inv = np.linalg.inv(homogeneous_matrix)
+    homogeneous_matrix_inv = 
     # Compute the matrix form of the twist
     vel_brack = 
     ang_vel = [vel_brack[2, 1], vel_brack[0, 2], vel_brack[1, 0]] # Angular velocity vector of gripper w.r.t world frame
