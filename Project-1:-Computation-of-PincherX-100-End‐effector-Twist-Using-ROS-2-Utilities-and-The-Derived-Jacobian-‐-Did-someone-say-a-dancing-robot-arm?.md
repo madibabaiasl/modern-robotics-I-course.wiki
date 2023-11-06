@@ -283,7 +283,7 @@ def __init__(self):
     self.ti = self.get_clock().now().nanoseconds / 1e9 # Initial time
 ```
 
-**Step 3.** We need to update the on_timer function to incorporate the publishing utility. The function should compute the derivative of the transformation and its inverse. Copy the following updated code and fill the missing spaces: 
+**Step 3.** We need to update the on_timer function to incorporate the publishing utility. The function should compute the derivative of the transformation and its inverse. Copy the following updated code and **fill the missing spaces**: 
 
 ```python
 def on_timer(self):
@@ -346,7 +346,7 @@ Therefore, the Jacobian matrix can be written down as follows:
 
 [![\\ V_s = J_{s1} \dot{\theta} + J_{s2}(\theta) \dot{\theta}_2 + \ldots + J_{sn}(\theta) \dot{\theta}_n = \begin{bmatrix} J_{s1} & J_{s2} & \ldots & J_{sn} \end{bmatrix} \begin{bmatrix} \dot{\theta}_1 \\ \dot{\theta}_2 \\ \vdots \\ \dot{\theta}_n \end{bmatrix} = J_s(\theta) \dot{\theta} \\ ](https://latex.codecogs.com/svg.latex?%5C%5C%20V_s%20%3D%20J_%7Bs1%7D%20%5Cdot%7B%5Ctheta%7D%20%2B%20J_%7Bs2%7D(%5Ctheta)%20%5Cdot%7B%5Ctheta%7D_2%20%2B%20%5Cldots%20%2B%20J_%7Bsn%7D(%5Ctheta)%20%5Cdot%7B%5Ctheta%7D_n%20%3D%20%5Cbegin%7Bbmatrix%7D%20J_%7Bs1%7D%20%26%20J_%7Bs2%7D%20%26%20%5Cldots%20%26%20J_%7Bsn%7D%20%5Cend%7Bbmatrix%7D%20%5Cbegin%7Bbmatrix%7D%20%5Cdot%7B%5Ctheta%7D_1%20%5C%5C%20%5Cdot%7B%5Ctheta%7D_2%20%5C%5C%20%5Cvdots%20%5C%5C%20%5Cdot%7B%5Ctheta%7D_n%20%5Cend%7Bbmatrix%7D%20%3D%20J_s(%5Ctheta)%20%5Cdot%7B%5Ctheta%7D%20%5C%5C%20)](#_)
 
-We, therefore, need to edit the _init_ function again. The subscriber will receive a message of the type _JointState_ and the topic to which the node would subscribe is called _/px100/joint_states_. Copy the following updated _init_ code and fill the missing spaces:
+We, therefore, need to edit the _init_ function again. The subscriber will receive a message of the type _JointState_ and the topic to which the node would subscribe is called _/px100/joint_states_. Copy the following updated _init_ code and **fill the missing spaces**:
 
 ```python
 def __init__(self):
@@ -486,7 +486,7 @@ def listener_callback(self, data):
 
 ## Part 5: Publishing velocity commands to the robot and validation
 
-**Step 1.** So far the robot is static and our work is not yet visible. We need to create a publisher to publish velocity commands to the robot joints. The publisher topic name is _/px100/commands/joint_group_ and it has a custom message type designated for interbotix robots called _JointGroupCommand_. We are going to send a velocity trajectory to the robot that makes the robot follow the following pattern for 10 seconds: wake up->freeze->dance->freeze. As usual, we need to update the _init_ function and fill the missing spaces, as follows: 
+**Step 1.** So far the robot is static and our work is not yet visible. We need to create a publisher to publish velocity commands to the robot joints. The publisher topic name is _/px100/commands/joint_group_ and it has a custom message type designated for interbotix robots called _JointGroupCommand_. We are going to send a velocity trajectory to the robot that makes the robot follow the following pattern for 10 seconds: wake up->freeze->dance->freeze. As usual, we need to update the _init_ function and **fill the missing spaces**, as follows: 
 
 ```python
 def __init__(self):
