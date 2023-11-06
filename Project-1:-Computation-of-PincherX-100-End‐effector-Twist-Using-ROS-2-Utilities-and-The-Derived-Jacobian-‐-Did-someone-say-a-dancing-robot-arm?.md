@@ -248,7 +248,7 @@ def [give it a name](self, q0, q1, q2, q3):
     return homogeneous_matrix
 ```
 
-**Step 2.** We need to update our _init_ function in order to create a velocity publisher. The publisher message is of the type _Twist_ and we will call the topic _\end_eff_vel_. Copy the following updated code and fill the missing spaces:
+**Step 2.** We need to update our _init_ function in order to create a **velocity publisher**. The publisher message is of the type _Twist_ and we will call the topic _\end_eff_vel_. Copy the following updated code and fill the missing spaces:
 
 ```python
 def __init__(self):
