@@ -300,9 +300,9 @@ As we saw before, in a singular configuration, the robot loses the ability to mo
 
 - **Redundant manipulators**: If the robot has more joints than 6, then the Jacobian matrix has more columns than rows, and it is "fat." These types of robots are called **redundant** since they can achieve the same end-effector twist with different joint velocities. Can you show redundancy in your own arm?
 
-## Class Activity 
+<!-- ## Class Activity 
 
-Write a MATLAB/Python function that gets the screw axes expressed in the fixed frame and a list of joint angles and computes the Space Jacobian. It will also outputs body Jacobian using the adjoint transformation.  
+Write a MATLAB/Python function that gets the screw axes expressed in the fixed frame and a list of joint angles and computes the Space Jacobian. It will also outputs body Jacobian using the adjoint transformation. --> 
 
 ## References 
 
