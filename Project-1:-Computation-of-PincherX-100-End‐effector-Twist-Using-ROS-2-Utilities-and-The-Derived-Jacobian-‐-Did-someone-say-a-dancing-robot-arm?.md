@@ -3,7 +3,7 @@
 * The purpose of this project is to develop a code for end-effector twist using the the Jacobian method. You will be asked to derive the Jacobian matrix of the robot and use it to compute the gripper twist by multiplying it with the joint velocities.
 * You will then need to validate your calculation by computing the **ground truth** actual velocity of the end-effector using ROS 2 utilities and comparing it against the velocity derived using the Jacobian operator.
 
-The expected output will look something like this, where you will publish the error between the two twists calculated using the above methods (note that in the video I am just publishing the ground truth twist (\end_eff_vel topic) and not the error):
+The expected output will look something like this (feel free to tweak the dance moves based on your liking), where you will publish the error between the two twists calculated using the above methods (note that in the video, I am just publishing the ground truth twist (\end_eff_vel topic) and not the error):
 
 https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/7ec75926-2e53-45f4-b672-83ad0c72ab42
 
