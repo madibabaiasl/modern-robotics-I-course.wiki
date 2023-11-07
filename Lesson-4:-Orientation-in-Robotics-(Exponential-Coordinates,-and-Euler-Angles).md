@@ -65,7 +65,7 @@ Now let's solve the reverse problem. What if we have a rotation matrix $`R \in S
 
 $`\begin{cases}
     \exp : [\hat{\omega}]{\theta} \in so(3) \rightarrow \mathbb{R} \in SO(3) \\
-    \log : \mathbb{R} \rightarrow \text{SO}(3) \rightarrow [\hat{\omega}]{\theta} \in so(3) 
+    \log : \mathbb{R} \in \text{SO}(3) \rightarrow [\hat{\omega}]{\theta} \in so(3) 
 \end{cases}`$. 
 
 So now the problem is we have the rotation matrix $`R \in SO(3)`$ as:
