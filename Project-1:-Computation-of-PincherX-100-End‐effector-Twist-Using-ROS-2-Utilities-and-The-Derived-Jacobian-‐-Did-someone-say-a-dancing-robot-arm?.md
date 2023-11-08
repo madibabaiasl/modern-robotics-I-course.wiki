@@ -72,7 +72,7 @@ Add the following line within the console_scripts brackets of the entry_points f
 ```xml
 entry_points={
         'console_scripts': [
-                'talker = px100_jax_ex:main',
+                'talker = px100_jac_ex:main',
         ],
 },
 ```
