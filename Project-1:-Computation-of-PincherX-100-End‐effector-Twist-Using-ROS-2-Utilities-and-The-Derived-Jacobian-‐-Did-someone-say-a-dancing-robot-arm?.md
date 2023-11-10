@@ -93,7 +93,7 @@ Additional resources to learn on how to create a transform listener from the ROS
 
 [![\\ \left[ V_s \right] = \dot{T}_{sb} T_{sb}^{-1} \\  \\ ](https://latex.codecogs.com/svg.latex?%5C%5C%20%5Cleft%5B%20V_s%20%5Cright%5D%20%3D%20%5Cdot%7BT%7D_%7Bsb%7D%20T_%7Bsb%7D%5E%7B-1%7D%20%5C%5C%20%20%5C%5C%20)](#_)
 
-Our first step is to get the homogeneous transformation of the gripper frame relative to the world/base frame. Open your _px100_jac_ex.py_ script and include the following imports at the very beginning of the script. These are the external libraries/packages that we would need in our tutorial:
+Our first step is to get the homogeneous transformation of the gripper frame relative to the world/base frame. Open your _px100_jac_ex.py_ script and include the following imports at the very beginning of the script. These are the external libraries/packages that we would need in our project:
 
 ```python
 #!/usr/bin/env python3 
