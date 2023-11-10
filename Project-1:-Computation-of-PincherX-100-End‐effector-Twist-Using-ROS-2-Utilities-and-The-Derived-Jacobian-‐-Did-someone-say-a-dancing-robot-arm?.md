@@ -366,7 +366,7 @@ def __init__(self):
     self.tf_buffer = Buffer()
     self.tf_listener = TransformListener(self.tf_buffer, self)
       
-    # Create velocity publishers
+    # Create velocity publisher
 
     self.publisher_vel = self.create_publisher(
                , 
