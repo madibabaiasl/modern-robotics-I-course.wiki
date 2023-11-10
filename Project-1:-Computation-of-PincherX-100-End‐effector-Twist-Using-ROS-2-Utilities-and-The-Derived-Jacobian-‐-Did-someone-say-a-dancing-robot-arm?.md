@@ -387,6 +387,7 @@ def __init__(self):
     self.ti = self.get_clock().now().nanoseconds / 1e9 # Initial time
 
     # Define your jacobian matrix which is dependent on joint positions (angles)
+    # all zero elements of the matrix should be calculated and entered in this matrix as a function of joint angles
     self.J = np.array([[0.0, 0.0, 0.0, 0.0],
                        [0.0, 0.0, 0.0, 0.0],
                        [0.0, 0.0, 0.0, 0.0],
