@@ -386,7 +386,7 @@ def __init__(self):
     self.homogeneous_matrix_old = np.zeros((4, 4)); self.homogeneous_matrix_old[3, 3] = 1.0 # Past homogeneous matrix
     self.ti = self.get_clock().now().nanoseconds / 1e9 # Initial time
 
-    # Define your jacobian matrix
+    # Define your jacobian matrix which is dependent on joint positions (angles)
     self.J = np.array([[0.0, 0.0, 0.0, 0.0],
                        [0.0, 0.0, 0.0, 0.0],
                        [0.0, 0.0, 0.0, 0.0],
