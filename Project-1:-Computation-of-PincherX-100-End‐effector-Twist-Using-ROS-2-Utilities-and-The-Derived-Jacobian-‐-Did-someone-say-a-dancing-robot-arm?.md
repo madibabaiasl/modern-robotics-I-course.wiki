@@ -220,7 +220,7 @@ def on_timer(self):
 
 You can now **rebuild the package**.
 
-**Step 5.** Launch the RViz simulation using the terminal. You can then run the node using a new terminal tab: `ros2 run vel_tut px100_jac_ex.py`. You can open a new terminal tab to view the published transformations from RViz using: `ros2 topic echo \tf`.
+**Step 5.** Launch the RViz simulation using the terminal. You can then run the node using a new terminal tab: `ros2 run vel_tut px100_jac_ex`. You can open a new terminal tab to view the published transformations from RViz using: `ros2 topic echo \tf`.
 
 ## Part 3: Computing the homogeneous transformation and end-effector velocity and publishing it
 
