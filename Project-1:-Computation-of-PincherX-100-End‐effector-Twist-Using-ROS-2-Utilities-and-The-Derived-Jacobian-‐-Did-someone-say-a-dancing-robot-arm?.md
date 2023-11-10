@@ -116,7 +116,8 @@ from tf2_ros.transform_listener import TransformListener
 # We need the joint command message to send velcoity commands to joints
 from interbotix_xs_msgs.msg import JointGroupCommand
  
-# Handle float64 arrays
+# Import the 'Twist' message type from the 'geometry_msgs' package
+# 'Twist' represents linear and angular velocities in a 3D space
 from geometry_msgs.msg import Twist
 
 # Include joint state message
