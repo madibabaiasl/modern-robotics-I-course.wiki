@@ -1,4 +1,4 @@
-The following quizzes are designed for the Modern Robotics I course that are taken throughout the semester. These quizzes aim to assess students' understanding of the fundamental concepts and principles of robotics introduced in the course.
+The following quizzes are designed for the Modern Robotics course that are taken throughout the semester. These quizzes aim to assess students' understanding of the fundamental concepts and principles of robotics introduced in the course.
 
 ### <a href="https://docs.google.com/forms/d/e/1FAIpQLSc7NaPPTUQhTlY_h_w1hafIpzI5QurvYF8ctvufltt8m02WAg/viewform?usp=sf_link">Quiz 1: ROS2 Framework and ROS2 Simulation & Visualization Tools</a>
 
