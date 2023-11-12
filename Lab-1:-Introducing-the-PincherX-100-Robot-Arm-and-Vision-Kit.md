@@ -117,14 +117,14 @@ https://youtu.be/oLksdgBj2fI
 
 ## Guidelines for Lab 1 report:
 
-- Submit one report per group (disclose all your collaborators including the AI ones). Note that each member of the group should have an equal contribution to documenting and writing the report.
+- Submit one report per group (disclose all your collaborators including the AI ones). Note that each member of the group should have an equal contribution to completing the lab and documenting and writing the report.
 - The reports should follow the following template:
 
-[template_modern_robotics_I.pdf](https://github.com/madibabaiasl/modern-robotics-I-course/files/12414014/template_modern_robotics_I.pdf)
+[template_modern_robotics.pdf](https://github.com/madibabaiasl/modern-robotics-course/files/13327175/template_modern_robotics.pdf)
 
 You can download the source code at the link below:
 
-[template_modern robotics I.zip](https://github.com/madibabaiasl/modern-robotics-I-course/files/12414017/template_modern.robotics.I.zip)
+[template_modern robotics.zip](https://github.com/madibabaiasl/modern-robotics-course/files/13327187/template_modern.robotics.zip)
 
 What you need to do is first go to https://www.overleaf.com/ and sign up. Upload this zip file to a new project and start writing! Latex can be daunting at first but you will love it later. I tried to provide as many examples as possible to make this process less daunting for you. 
 - Reports are due one week after the class that they completed. You can submit the report one week later than the due date for half credit.
