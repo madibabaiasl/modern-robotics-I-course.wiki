@@ -102,7 +102,7 @@ plt.show()
 
 ## Guidelines for Lab 6 report
 
-- Submit one report per group. Note that each member of the group should have an equal contribution to documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
+- Submit one report per group. Note that each member of the group should have an equal contribution to completing the lab and documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
 - The codes that you wrote should be uploaded to your GitHub repo for this course (you can make a folder and call it Lab 6). Include the link in the report. 
 - Use a lot of descriptive figures when possible.
 - Reports are due one week after the class that they completed. You can submit the report one week later than the due date for half credit.
