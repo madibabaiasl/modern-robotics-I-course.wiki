@@ -605,6 +605,7 @@ def on_timer(self):
     a_msg.name = 'arm'
     
     # Robot motion commands
+    # Feel free to design your own dance moves!
     if t-self.ti <= 1:
         # Stretch the arm a bit
         a_msg.cmd = [0.0, 1.0, -1.0, 0.0] # Initial velocity (rad/sec.)
