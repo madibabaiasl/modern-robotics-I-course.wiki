@@ -34,11 +34,11 @@ Find the number of degrees of freedom of this system using Grubler's formula. Ve
 
 ## Guidelines for Lab 5 report
 
-- Submit one report per group. Note that each member of the group should have an equal contribution to documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
+- Submit one report per group. Note that each member of the group should have an equal contribution to completing the lab, documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
 - The reports should follow the same template as Lab 1.
 - The codes that you wrote should be uploaded to your GitHub repo for this course (you can make a folder and call it Lab 5). 
 - Use a lot of descriptive figures when possible.
-- Submit one 1-3 minute video that shows that your robot is actually doing what it is supposed to do (steps above). The video should start with you introducing yourself and then showcasing how your implementation of the lab on the robot actually works. 
+- Submit one 1-3 minute video that shows that your robot is actually doing what it is supposed to do (steps above).
 - Reports are due one week after the class that they completed. You can submit the report one week later than the due date for half credit.
 
 Pat yourself on the back for completing Lab 5! You've done a fantastic job.
