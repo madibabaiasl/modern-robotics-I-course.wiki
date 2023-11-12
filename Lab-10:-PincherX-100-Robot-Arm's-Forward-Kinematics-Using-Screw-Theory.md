@@ -31,7 +31,7 @@ Study the MATLAB code that is given to you in Lesson 7: Forward Kinematics of Ro
 
 ## Guidelines for Lab 10 report
 
-- Submit one report per group. Note that each member of the group should have an equal contribution to documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
+- Submit one report per group. Note that each member of the group should have an equal contribution to completing the lab and documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
 - Submit a lot of descriptive figures
 - Again, if you are short of time, it is OK to write math, etc. by hand. If you do so, make sure to take a photo and submit all of them in just one PDF.
 - Submit a 1-3 minute video showing that you give a set of angles to the robot arm and the physical position and orientation of the robot match your calculation. 
