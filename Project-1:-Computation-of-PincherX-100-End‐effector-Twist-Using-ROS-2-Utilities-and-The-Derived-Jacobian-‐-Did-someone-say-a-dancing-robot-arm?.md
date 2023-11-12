@@ -3,7 +3,7 @@
 * The purpose of this project is to develop a code for end-effector twist using the the Jacobian method. You will be asked to derive the Jacobian matrix of the robot and use it to compute the gripper twist by multiplying it with the joint velocities.
 * You will then need to validate your calculation by computing the **ground truth** actual velocity of the end-effector using ROS 2 utilities and comparing it against the velocity derived using the Jacobian operator.
 
-The expected output will look something like this (feel free to tweak the dance moves based on your liking), where you will publish the error between the two twists calculated using the above methods (note that in the video, I am just publishing the ground truth twist (\end_eff_vel topic) and not the error):
+The expected output will look something like this (feel free to **tweak the dance moves** based on your liking), where you will publish the error between the two twists calculated using the above methods (note that in the video, I am just publishing the ground truth twist (\end_eff_vel topic) and not the error):
 
 https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/7ec75926-2e53-45f4-b672-83ad0c72ab42
 
@@ -488,7 +488,7 @@ def listener_callback(self, data):
 
 ## Part 5: Publishing velocity commands to the robot and validation
 
-**Step 1.** So far the robot is static and our work is not yet visible. We need to create a publisher to publish velocity commands to the robot joints. The publisher topic name is _/px100/commands/joint_group_ and it has a custom message type designated for interbotix robots called _JointGroupCommand_. We are going to send a velocity trajectory to the robot that makes the robot follow the following pattern for 10 seconds: wake up->freeze->dance->freeze. As usual, we need to update the _init_ function and **fill the missing spaces**, as follows: 
+**Step 1.** So far the robot is static and our work is not yet visible. We need to create a publisher to publish velocity commands to the robot joints. The publisher topic name is _/px100/commands/joint_group_ and it has a custom message type designated for interbotix robots called _JointGroupCommand_. We are going to send a velocity trajectory to the robot that makes the robot follow the following pattern for 10 seconds: wake up->freeze->dance->freeze (Feel free to design your own dance moves). As usual, we need to update the _init_ function and **fill the missing spaces**, as follows: 
 
 ```python
 def __init__(self):
@@ -612,7 +612,7 @@ def on_timer(self):
         # Freeze
         a_msg.cmd = [0.0, 0.0, 0.0, 0.0] # Initial velocity (rad/sec.)
     elif t-self.ti > 3 and t-self.ti <= 10:
-        # Dance
+        # Dance --> Feel free to design your own dance moves
         a_msg.cmd = [0.3, 0.0, sin(2*pi*(self.get_clock().now().nanoseconds / 1e9)), 0.0] # Initial velocity (rad/sec.)
     else:
         # Freeze again
