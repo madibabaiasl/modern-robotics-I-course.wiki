@@ -42,7 +42,7 @@ Based on the lessons that we have learned starting from Lesson 3: Orientation in
 
 ## Guidelines for Lab 8 report
 
-- Submit one report per group. Note that each member of the group should have an equal contribution to documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
+- Submit one report per group. Note that each member of the group should have an equal contribution to completing the lab and documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
 
 - The report should include an example for each function that receives pertinent input and produces accurate output. Provide this in written format. 
 
