@@ -1428,8 +1428,6 @@ This was an introduction to Python programming for robotics applications that co
 
 https://youtu.be/RGOj5yH7evk 
 
-**Note:** An engineering student without a GitHub page is like a graphic artist without a portfolio (what does an employer think of a graphics artist with no portfolio? You get the idea). You can use it to collaborate on writing codes and also you can version control meaning that you can see your code progress over time. You can also create wiki pages for your projects for others to use and you can use other people's codes and never start from scratch on a project.
-
 **This GitHub page with codes in it is the lab report for this lesson.**
 
 ## References
