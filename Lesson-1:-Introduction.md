@@ -79,12 +79,12 @@ There are other classifications of robots based on their application that you ca
 
 https://www.mecharithm.com/news/robotics/based-on-application 
 
-In modern robotics I, we will deep dive into the stationery or arm-type robots and study their kinematics, dynamics, motion planning, and control. You may ask why we call this modern robotics. The reason is that we are using a modern approach to robotics and that is using the techniques of classical screw theory in today's robotics problems that can largely simplify the complexity of these problems.  
+In modern robotics, we will deep dive into the kinematics, dynamics, motion planning, and control of robots. You may ask why we call this modern robotics. The reason is that we are using a modern approach to robotics and that is using the techniques of classical screw theory in today's robotics problems that can largely simplify the complexity of these problems.  
 
 <figure>
 <p align="center">
 <img width="698" alt="modern robotics i_classical screw theory" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/0e5bd643-1ba6-42dc-88de-00b5e5ddd460">
-<figcaption> <p align="center">Modern Robotics I is about arm-type manipulators and we will use a modern approach to robotics using the methods of classical screw theory. </figcaption> </p>
+<figcaption> <p align="center">Modern Robotics is about the fundamentals of robotics, and we will use a modern approach to robotics using the methods of classical screw theory. </figcaption> </p>
 </p>
 </figure>
 
@@ -109,7 +109,7 @@ Unlike the fast-paced problem-solving approach needed in dealing with industrial
 </p>
 </figure>
 
-In modern robotics I, we approach robotics from a research perspective. While many concepts we discuss apply to industrial robots, such as coordinate frames, rotation matrices, and forward kinematics, our goal is to leverage tools like Python and ROS to pave the way for future innovations.
+In modern robotics, we approach robotics from a research perspective. While many concepts we discuss apply to industrial robots, such as coordinate frames, rotation matrices, and forward kinematics, our goal is to leverage tools like Python and ROS to pave the way for future innovations.
 
 Although robotics is an ever-evolving and actively researched field, the fundamental principles of robot design, including modeling, perception, planning, and control, are well-established. In this course, we will explore these fundamentals in theory and practice, focusing on arm-type manipulators. Through hands-on experience, you will have the opportunity to work with a real robotic arm, controlled by the Robot Operating System (ROS), to gain practical insights into these topics.
 
