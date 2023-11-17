@@ -347,7 +347,7 @@ $`\mathcal{V}_s = S_1 \dot{q}_1 + Ad_{e^{[S_1] q_1}}(S_2) \dot{q_2} + Ad_{e^{[S_
 
 Therefore, the Jacobian matrix can be written down as follows:
 
-\mathcal{V}_s = J_{s1}(q) \dot{q}_1 + J_{s2}(q) \dot{q}_2 + ... + J_{sn}(q) \dot{q}_n = \begin{bmatrix}
+$`\mathcal{V}_s = J_{s1}(q) \dot{q}_1 + J_{s2}(q) \dot{q}_2 + ... + J_{sn}(q) \dot{q}_n = \begin{bmatrix}
 J_{s1} & J_{s2} & . & . & . & J_{sn}
 \end{bmatrix}\begin{bmatrix}
 \dot{q}_1\\
@@ -356,7 +356,7 @@ J_{s1} & J_{s2} & . & . & . & J_{sn}
 .\\
 .\\
 \dot{q}_n\\
-\end{bmatrix} = J_s(q) \dot{q}
+\end{bmatrix} = J_s(q) \dot{q}`$
 
 We, therefore, need to edit the _init_ function again. The subscriber will receive a message of the type _JointState_ and the topic to which the node would subscribe is called _/px100/joint_states_. Copy the following updated _init_ code and **fill the missing spaces**:
 
