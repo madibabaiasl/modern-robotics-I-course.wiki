@@ -343,11 +343,20 @@ def on_timer(self):
 
 **Step 1.** We now need to create a subscriber that listens to the robot joint states, since the jacobian matrix is dependent on the robot joint angles. Remember that the end-effector velocity is the sum of _n_ spatial twists, which can be represented as follows:
 
-[![\\ V_s = S_1 \dot{q}_1 + A \, d_{e^{S_1 q_1}}(S_2) \dot{q_2 + A \, d_{e^{S_1 q_1} \, e^{S_2 q_2}}(S_3) \dot{q_3 + \ldots \\ ](https://latex.codecogs.com/svg.latex?%5C%5C%20V_s%20%3D%20S_1%20%5Cdot%7B%5Ctheta%7D_1%20%2B%20A%20%5C%2C%20d_%7Be%5E%7BS_1%20%5Ctheta_1%7D%7D(S_2)%20%5Cdot%7B%5Ctheta%7D_2%20%2B%20A%20%5C%2C%20d_%7Be%5E%7BS_1%20%5Ctheta_1%7D%20%5C%2C%20e%5E%7BS_2%20%5Ctheta_2%7D%7D(S_3)%20%5Cdot%7B%5Ctheta%7D_3%20%2B%20%5Cldots%20%5C%5C%20)](#_)
+$`\mathcal{V}_s = S_1 \dot{q}_1 + Ad_{e^{[S_1] q_1}}(S_2) \dot{q_2} + Ad_{e^{[S_1] q_1}e^{[S_2] q_2}}(S_3) \dot{q_3} + \ldots`$
 
 Therefore, the Jacobian matrix can be written down as follows:
 
-[![\\ V_s = J_{s1} \dot{q} + J_{s2}(q) \dot{q}_2 + \ldots + J_{sn}(q) \dot{q}_n = \begin{bmatrix} J_{s1} & J_{s2} & \ldots & J_{sn} \end{bmatrix} \begin{bmatrix} \dot{q}_1 \\ \dot{q}_2 \\ \vdots \\ \dot{q}_n \end{bmatrix} = J_s(q) \dot{q} \\ ](https://latex.codecogs.com/svg.latex?%5C%5C%20V_s%20%3D%20J_%7Bs1%7D%20%5Cdot%7B%5Ctheta%7D%20%2B%20J_%7Bs2%7D(%5Ctheta)%20%5Cdot%7B%5Ctheta%7D_2%20%2B%20%5Cldots%20%2B%20J_%7Bsn%7D(%5Ctheta)%20%5Cdot%7B%5Ctheta%7D_n%20%3D%20%5Cbegin%7Bbmatrix%7D%20J_%7Bs1%7D%20%26%20J_%7Bs2%7D%20%26%20%5Cldots%20%26%20J_%7Bsn%7D%20%5Cend%7Bbmatrix%7D%20%5Cbegin%7Bbmatrix%7D%20%5Cdot%7B%5Ctheta%7D_1%20%5C%5C%20%5Cdot%7B%5Ctheta%7D_2%20%5C%5C%20%5Cvdots%20%5C%5C%20%5Cdot%7B%5Ctheta%7D_n%20%5Cend%7Bbmatrix%7D%20%3D%20J_s(%5Ctheta)%20%5Cdot%7B%5Ctheta%7D%20%5C%5C%20)](#_)
+\mathcal{V}_s = J_{s1}(q) \dot{q}_1 + J_{s2}(q) \dot{q}_2 + ... + J_{sn}(q) \dot{q}_n = \begin{bmatrix}
+J_{s1} & J_{s2} & . & . & . & J_{sn}
+\end{bmatrix}\begin{bmatrix}
+\dot{q}_1\\
+\dot{q}_2\\
+.\\
+.\\
+.\\
+\dot{q}_n\\
+\end{bmatrix} = J_s(q) \dot{q}
 
 We, therefore, need to edit the _init_ function again. The subscriber will receive a message of the type _JointState_ and the topic to which the node would subscribe is called _/px100/joint_states_. Copy the following updated _init_ code and **fill the missing spaces**:
 
