@@ -659,7 +659,7 @@ def on_timer(self):
 
 - Submit one report and code per group. Note that each member of the group should have an equal contribution to doing the project and documenting and writing the report. Include your calculations in the report (hand-written legible math is accepted). 
 - Submit screenshots/videos to show that each part of the project is working as expected. 
-- Submit a 1-3 minute video showing that your robot is dancing and the end-effector twist and the error between the two methods are publishing in the command line interface. 
+- Submit a video showing that your robot is dancing and the end-effector twist and the error between the two methods are publishing in the command line interface. 
 - Each member of the group should present one part of the project and how they implement it to the whole class on the presentation day.  
 
 Good luck. 
