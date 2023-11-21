@@ -337,7 +337,7 @@ def on_timer(self):
     self.publisher_vel.publish(vel_msg) 
 ```
 
-**Step 5.** You can now rebuild the package and launch the Rviz simulation. Run the node and open a new terminal tab to view the \end_eff_vel topic using the echo command. The published velocity should be zero as the robot is still static.
+**Step 4.** You can now rebuild the package and launch the Rviz simulation. Run the node and open a new terminal tab to view the \end_eff_vel topic using the echo command. The published velocity should be zero as the robot is still static.
 
 ## Part 4: Computing the velocity using the Jacobian and publishing the error between the Jacobian velocity and ground truth velocity
 
