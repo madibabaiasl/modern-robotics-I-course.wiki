@@ -163,7 +163,7 @@ https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/5e0e551c
 
 The above algorithm was for when f is a function that maps real numbers to real numbers (1D case): $`f: \mathbb{R} \rightarrow \mathbb{R}`$. The same formula applies when f is **multi-dimensional**, that is: $`f: \mathbb{R}^n \rightarrow \mathbb{R}^n`$. Here, f is a vector function; therefore, we should extend the concept from scalar to vector functions. What do we do for the vector functions? You guessed it right. We should **replace** the **derivative** with the **Jacobian matrix**. So, the update formula in the multidimensional case can be written as:
 
-$`x_{k+1} = x_k - {J(x_k)}^{-1} f(x_k)`$
+$`x_{k+1} = x_k - {J^{-1}(x_k)} f(x_k)`$
 
 Here $`x_k`$, and $`x_{k+1}`$ are vectors in $`\mathbb{R}^n`$, and $`{J(x_k)}^{-1}`$ is the inverse of the Jacobian matrix evaluated at $`x_k`$. The Jacobian matrix is a $`n \times n`$ matrix where each element $`J_{ij}`$ is the partial derivative $`\frac{\partial f_i}{\partial x_j}`$. 
 
