@@ -4,9 +4,10 @@ Up to now, we have become familiar with [forward](https://github.com/madibabaias
 
 <figure>
 <p align="center">
-<img width="655" alt="fw vs ik diagram" src="https://github.com/madibabaiasl/modern-robotics-course/tree/main/images#:~:text=fw%20vs%20ik%20diagram.jpg">
+<img width="655" alt="fw vs ik diagram" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/74ba606f-8036-4745-9572-7d237d470074">
 </p>
 </figure>
+
 
 Formally, the inverse kinematics problem can be stated as follows: 
 
