@@ -165,7 +165,7 @@ The above algorithm was for when f is a function that maps real numbers to real 
 
 $`x_{k+1} = x_k - {J^{-1}(x_k)} f(x_k)`$
 
-Here $`x_k`$, and $`x_{k+1}`$ are vectors in $`\mathbb{R}^n`$, and $`{J(x_k)}^{-1}`$ is the inverse of the Jacobian matrix evaluated at $`x_k`$. The Jacobian matrix is a $`n \times n`$ matrix where each element $`J_{ij}`$ is the partial derivative $`\frac{\partial f_i}{\partial x_j}`$. 
+Here $`x_k`$, and $`x_{k+1}`$ are vectors in $`\mathbb{R}^n`$, and $`{J^{-1}(x_k)}`$ is the inverse of the Jacobian matrix evaluated at $`x_k`$. The Jacobian matrix is a $`n \times n`$ matrix where each element $`J_{ij}`$ is the partial derivative $`\frac{\partial f_i}{\partial x_j}`$. 
 
 **Summary:**
 
