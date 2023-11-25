@@ -4,7 +4,7 @@ Up to now, we have become familiar with [forward](https://github.com/madibabaias
 
 <figure>
 <p align="center">
-<img width="655" alt="fw vs ik diagram" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/fd319d3a-b578-46d5-9795-51d1d8438100">
+<img width="655" alt="fw vs ik diagram" src="https://github.com/madibabaiasl/modern-robotics-course/tree/main/images#:~:text=fw%20vs%20ik%20diagram.jpg">
 </p>
 </figure>
 
