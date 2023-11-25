@@ -4,7 +4,7 @@ Up to now, we have become familiar with [forward](https://github.com/madibabaias
 
 <figure>
 <p align="center">
-<img width="655" alt="forward and inverse kinematics diagram" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/18f13bee-7a94-4172-b7bf-bfc44f6375e9">
+<img width="655" alt="fw vs ik diagram" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/fd319d3a-b578-46d5-9795-51d1d8438100">
 </p>
 </figure>
 
