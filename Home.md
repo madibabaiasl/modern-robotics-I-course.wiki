@@ -12,7 +12,7 @@ Welcome to the Modern Robotics course wiki. Click on the lesson from the menu to
 ### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/Lab-4:-Working-with-Python%E2%80%90ROS-API-and-a-Simple-Pick%E2%80%90and%E2%80%90Place-Task">Lab 4: Working with Python‐ROS API and a Simple Pick‐and‐Place Task</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/Lesson-2:-Degrees-of-Freedom-DOF-in-Robotics">Lesson 2: Degrees of Freedom DOF in Robotics</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/Lab-5:-Exploring-DOFs-and-Joint-Types-in-the-PincherX-100-Robot-Arm-plus-DOFs-Practice-Questions">Lab 5: Exploring DOFs and Joint Types in the PincherX 100 Robot Arm plus DOFs Practice Questions</a>
-### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/HW-2:-Degrees-of-Freedom-(DOF)-in-Robotics">HW 2: Degrees of Freedom (DOF) in Robotics</a>
+### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/HW-2:-Degrees-of-Freedom-DOF-in-Robotics">HW 2: Degrees of Freedom DOF in Robotics</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/Lesson-3:-Orientation-in-Robotics-(Rotation-Matrices)">Lesson 3: Orientation in Robotics (Rotation Matrices)</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/Lab-6:-Tool-Orientation-of-PincherX-100-Robot-Arm-Using-Rotation-Matrices">Lab 6: Tool Orientation of PincherX 100 Robot Arm Using Rotation Matrices</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/HW-3:-Orientation-in-Robotics-(Rotation-Matrices)">HW 3: Orientation in Robotics (Rotation Matrices)</a>
