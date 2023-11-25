@@ -8,7 +8,6 @@ Up to now, we have become familiar with [forward](https://github.com/madibabaias
 </p>
 </figure>
 
-
 Formally, the inverse kinematics problem can be stated as follows: 
 
 Given an $`n`$ degree of freedom open chain, with forward kinematics represented by the variable homogeneous transformation $`T(q)`$, where $`q ∈ R^{n}`$, it is required to find a solution $`q`$ that satisfies $`T(q) = X`$, where $`X`$ is a **desired** (and given) homogenous transformation and $`X ∈ SE(3)`$ (IK: $`\text{given }X \in SE(3), \text{find } q \text{ such that }T(q) = X`$).
