@@ -4,10 +4,9 @@ Up to now, we have become familiar with [forward](https://github.com/madibabaias
 
 <figure>
 <p align="center">
-<img width="544" alt="forward and inverse kinematics diagram" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/be24bb14-63a9-439a-b09b-da2d4e28582c">
+<img width="544" alt="forward and inverse kinematics diagram" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/dc5d3c64-115c-4ceb-9eba-11857996af59">
 </p>
 </figure>
-
 
 Formally, the inverse kinematics problem can be stated as follows: 
 
