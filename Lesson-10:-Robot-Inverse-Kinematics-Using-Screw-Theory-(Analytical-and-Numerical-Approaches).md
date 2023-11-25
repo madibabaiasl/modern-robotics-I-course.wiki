@@ -4,7 +4,7 @@ Up to now, we have become familiar with [forward](https://github.com/madibabaias
 
 <figure>
 <p align="center">
-<img width="544" alt="forward and inverse kinematics diagram" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/7093e20d-4a80-4d54-ab0e-5376cd09b0f2">
+<img width="544" alt="forward and inverse kinematics diagram" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/f905605b-78af-4d5a-b48e-e6481300b4c0">
 </p>
 </figure>
 
@@ -27,7 +27,7 @@ Consider the 2R planar robot arm depicted in the figure below:
 
 <figure>
 <p align="center">
-<img width="453" alt="2dof-planar-no-background with coordinates" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/caeb2756-48cc-4bd4-9d0a-98e2cb871c8e">
+<img width="453" alt="2dof-planar-no-background with coordinates" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/0258e914-a5b6-46c2-9cb9-8b5f71399d55">
 </p>
 </figure>
 
@@ -42,20 +42,19 @@ https://mecharithm.com/learning/lesson/configuration-space-topology-representati
 
 As you see in the simulation video below, the workspace of a 2R robot depends on the lengths of the links of the robot arm. If $`L_1 = L_2`$, then the workspace is all the points in and on the circle of radius $`L_1 + L_2`$, if $`L_1 > L_2`$, then the workspace of this robot is an **annulus** of inner radius of $`L_1 - L_2`$, and if $`L_1 < L_2`$, then the workspace is an annulus of inner radius of $`L_2 - L_1`$ (the outer radius in both cases is $`L_1 + L_2`$):
 
-https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/31cf239f-a511-4dff-80ef-98de27123a21
+https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/7d1cf882-864f-4ee0-aefd-abc5fde8c1b2
 
 For now, let's assume that $`L_1 > L_2`$, then as we saw in the simulation, the workspace is an annulus. If the desired position of the end-effector is (x,y), then it is pretty easy to see that the inverse kinematics solution has **zero**, **one**, or **two solutions** depending on where the (x,y) is located on the annulus. If (x,y) is on the **boundary** of the annulus, then the inverse kinematics has **one solution**, no matter the elbow up or elbow down. If (x,y) is in the blue region of the annulus in the simulation below, then there will be **two sets of joint angles** that can provide us with the **desired position** (the **elbow up** (second joint angle is negative) or **elbow down** (second joint angle is positive) solutions), and thus, the inverse kinematics has **two solutions**. If (x,y) lies in the white region of the annulus, then as it is evident, there are n**o sets of joint angles** that can give us this desired position. See the simulation below for all these cases:
 
-https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/ebfc5447-f156-4eb1-a8cc-8e81a2ba1487
+https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/dbf8e2d1-2c90-43fa-886a-0529de465d65
 
 Let's now find a set of joint angles $`(\theta_1,\theta_2)`$ for the desired position (x,y) using a geometric approach:
 
 <figure>
 <p align="center">
-<img width="453" alt="2 dof inverse kinematics geomtric approach" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/48834dd4-7392-412a-99e1-38ca56d4ab70">
+<img width="453" alt="2 dof inverse kinematics geomtric approach" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/f5295776-2245-4881-afc0-ddfd2a6a7d68">
 </p>
 </figure>
-
 
 From the figure above and using the **law of cosines**, we can write:
 
@@ -73,7 +72,7 @@ atan2(y,x) is a **two-argument function** that is similar to **arctangent**, but
 
 <figure>
 <p align="center">
-<img width="514" alt="arctangent-first-third-quadrant-same" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/ecf1d99f-e9ad-46c0-902e-2a1df741e6be">
+<img width="514" alt="arctangent-first-third-quadrant-same" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/b15dcf76-0327-4e2c-8da3-224165811a46">
 <figcaption> <p align="center">Arctangent does not differentiate between angles in the first and third quadrants as well as angles in the second and fourth quadrants (the first and the third quadrants are shown as an example), and in robotics, we prefer the four-quadrant arctangent to make the quadrant in which the angle lies clear.
 </figcaption> </p>
 </p>
@@ -87,7 +86,7 @@ $`\theta_1 = \gamma - \alpha, \quad \theta_2 = \pi - \beta`$
 
 <figure>
 <p align="center">
-<img width="475" alt="elbow down solution" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/acc248f8-e894-4985-8baa-c49f5d4dc779">
+<img width="475" alt="elbow down solution" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/5c5f4c9f-1b2c-4dc3-be64-08a21d02bb7b">
 </p>
 </figure>
 
@@ -97,7 +96,7 @@ $`\theta_1 = \gamma + \alpha, \quad \theta_2 = \beta - \pi`$
 
 <figure>
 <p align="center">
-<img width="474" alt="elbow up solution" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/118206851/e0be1838-b243-4591-9131-f1cc8aa7a3c0">
+<img width="474" alt="elbow up solution" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/fd5d212e-f3e0-4460-b056-60fa261103c4">
 </p>
 </figure>
 
@@ -115,7 +114,7 @@ Suppose that $`T_{sb}`$ is the **pose of the end-effector frame in the base fram
 
 <figure>
 <p align="center">
-<img width="474" alt="space body and desired frames" src="https://github.com/madibabaiasl/modern-robotics-course-private/assets/118206851/88f5e5a5-6793-42f5-9c91-5ce931c2f787">
+<img width="474" alt="space body and desired frames" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/0409a894-9011-48fc-95ed-d7d10f7d7eda">
 </p>
 </figure>
 
@@ -145,7 +144,7 @@ This is the **core equation** of the **Newton-Raphson** method. It calculates th
 
 <figure>
 <p align="center">
-<img width="474" alt="newton_raphson_one_D_case_illustration" src="https://github.com/madibabaiasl/modern-robotics-course-private/assets/118206851/70fcf858-32a1-44e6-a089-69bbdb51cf38">
+<img width="474" alt="newton_raphson_one_D_case_illustration" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/df373af8-0afa-4605-b115-1f6861cae70c">
 </p>
 </figure>
 
@@ -160,7 +159,7 @@ If this value becomes **very small**, you can **stop the iterations** since you'
 
 As a very simple example, consider $`f(x) = x^2 - 2`$ that we want to use the Newton-Raphson method for its root-finding. Following the above algorithm, the root of this function can simply be found as the animation below shows:
 
-https://github.com/madibabaiasl/modern-robotics-course-private/assets/118206851/40d4d689-0970-47d5-b94b-b2b7174ca06a
+https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/5e0e551c-94dd-4553-b6c7-7b51cc301379
 
 The above algorithm was for when f is a function that maps real numbers to real numbers (1D case): $`f: \mathbb{R} \rightarrow \mathbb{R}`$. The same formula applies when f is **multi-dimensional**, that is: $`f: \mathbb{R}^n \rightarrow \mathbb{R}^n`$. Here, f is a vector function; therefore, we should extend the concept from scalar to vector functions. What do we do for the vector functions? You guessed it right. We should **replace** the **derivative** with the **Jacobian matrix**. So, the update formula in the multidimensional case can be written as:
 
