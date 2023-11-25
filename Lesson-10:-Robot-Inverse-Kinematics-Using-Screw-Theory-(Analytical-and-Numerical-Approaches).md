@@ -2,7 +2,11 @@
 
 Up to now, we have become familiar with [forward](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-7:-Forward-Kinematics-of-Robot-Arms-Using-Screw-Theory) and [velocity kinematics](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-9:-Robot-Velocity-Kinematics-Using-Screw-Theory-%E2%80%90-Jacobian-Matrix). We saw that forward kinematics calculates the position and orientation of the robot end-effector from the joint coordinates q (FK: $`\text{given }q, \text{find } T(q) \in SE(3)`$). In this lesson, we are interested in the opposite problem: finding **joint variables** that produce a **desired end-effector configuration**. This problem is called **inverse kinematics**. 
 
-![forward and inverse kinematics diagram](https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/45bcb1f4-2fa5-4ae1-985b-367fbf856b5f)
+<figure>
+<p align="center">
+<img width="453" alt="forward and inverse kinematics diagram" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/45bcb1f4-2fa5-4ae1-985b-367fbf856b5f">
+</p>
+</figure>
 
 Formally, the inverse kinematics problem can be stated as follows: 
 
