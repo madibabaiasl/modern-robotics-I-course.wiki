@@ -5,7 +5,7 @@ Welcome to the Modern Robotics course wiki. Click on the lesson from the menu to
 ### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/Modern-Robotics-Quizes">Modern Robotics Quizes</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/Lesson-1:-Introduction">Lesson 1: Introduction</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/Lab-1:-Introducing-the-PincherX-100-Robot-Arm-and-Vision-Kit">Lab 1: Introducing the PincherX 100 Robot Arm and Vision-Kit</a>
-### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/Prerequisite-1:-Introduction-to-Robot-Operating-System-ROS2">Prerequisite 1: Introduction to Robot Operating System (ROS2)</a>
+### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/Prerequisite-1:-Introduction-to-Robot-Operating-System-ROS2">Prerequisite 1: Introduction to Robot Operating System ROS2</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/Lab-2:-ROS2-Humble-Interface-Installation-&-Running-the-Robot-in-Simulation-&-Reality">Lab 2: ROS2 Humble Interface Installation & Running the Robot in Simulation & Reality</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/HW-1:-Introduction-to-Robot-Operating-System-ROS2">HW 1: Introduction to Robot Operating System (ROS2)</a>
 ### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/Prerequisite-2:-Introduction-to-Python-Programming-with-Emphasis-on-Robotics-Applications">Prerequisite 2: Introduction to Python Programming with Emphasis on Robotics Applications</a>
