@@ -35,7 +35,7 @@ In any imaging system, three main elements are needed for the job to be done cor
 
 <figure>
 <p align="center">
-<img width="800" alt="elements-of-imaging-device" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/1048a3b1-6246-4282-8f3f-54d56fc3a8cc">
+<img width="533" alt="elements-of-imaging-device" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/1048a3b1-6246-4282-8f3f-54d56fc3a8cc">
 <figcaption> <p align="center"> Basic elements of an imaging device </figcaption> </p>
 </p>
 </figure>
