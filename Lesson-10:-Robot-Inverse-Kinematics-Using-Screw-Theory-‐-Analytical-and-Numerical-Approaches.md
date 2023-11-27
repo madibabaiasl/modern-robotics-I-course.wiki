@@ -132,7 +132,7 @@ $`y = f(x_k) + f'(x_k) (x - x_k)`$
 
 Where, $`f(x_k)`$ is the value of the function at $`x_k`$, and $`f'(x_k)`$ is the derivative of the function at $`x_k`$. 
 
-**Step 3**. Now, we should solve for the next approximation. To find the next approximation, $`x_{n+1}`$, we should set $`y = 0`$ (since we're looking for where the tangent line crosses the x-axis):
+**Step 3**. Now, we should solve for the next approximation. To find the next approximation, $`x_{k+1}`$, we should set $`y = 0`$ (since we're looking for where the tangent line crosses the x-axis):
 
 $`0 = f(x_k) + f'(x_k) (x_{k+1} - x_k)`$
 
