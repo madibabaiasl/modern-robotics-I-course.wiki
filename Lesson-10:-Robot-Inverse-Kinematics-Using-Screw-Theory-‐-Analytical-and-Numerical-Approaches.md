@@ -200,7 +200,7 @@ $`J^\dagger = (J^T J)^{-1}J^T \text{ for the case }n\lt m`$
 
 $`J^T`$ represents the transpose of J. 
 
-We can also use MATLAB or Python to calculate the pseudoinverse. The _pinv_ function in MATLAB and the _numpy.linalg.pinv_ function in Python can do this for you. Therefore, the update in the above algorithm can be rewritten as:
+We can also use **MATLAB or Python** to calculate the pseudoinverse. The _pinv_ function in MATLAB and the _numpy.linalg.pinv_ function in Python can do this for you. Therefore, the update in the above algorithm can be rewritten as:
 
 $`q_{k+1} = q_k + J^{\dagger}(q_k)(x_d - f(q_k))`$
 
