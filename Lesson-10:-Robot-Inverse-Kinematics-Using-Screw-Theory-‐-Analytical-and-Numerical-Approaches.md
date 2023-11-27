@@ -2,12 +2,6 @@
 
 Up to now, we have become familiar with [forward](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-7:-Forward-Kinematics-of-Robot-Arms-Using-Screw-Theory) and [velocity kinematics](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-9:-Robot-Velocity-Kinematics-Using-Screw-Theory-%E2%80%90-Jacobian-Matrix). We saw that forward kinematics calculates the position and orientation of the robot end-effector from the joint coordinates q (FK: $`\text{given }q, \text{find } T(q) \in SE(3)`$). In this lesson, we are interested in the opposite problem: finding **joint variables** that produce a **desired end-effector configuration**. This problem is called **inverse kinematics**. 
 
-<figure>
-<p align="center">
-<img width="655" alt="fw vs ik diagram" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/2c0e71df-0a98-4167-9306-1d0d09606761">
-</p>
-</figure>
-
 Formally, the inverse kinematics problem can be stated as follows: 
 
 Given an $`n`$ degree of freedom open chain, with forward kinematics represented by the variable homogeneous transformation $`T(q)`$, where $`q ∈ R^{n}`$, it is required to find a solution $`q`$ that satisfies $`T(q) = X`$, where $`X`$ is a **desired** (and given) homogenous transformation and $`X ∈ SE(3)`$ (IK: $`\text{given }X \in SE(3), \text{find } q \text{ such that }T(q) = X`$).
