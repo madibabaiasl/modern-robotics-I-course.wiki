@@ -29,15 +29,13 @@ A **digital image** is a visual representation of an object, scene, or subject t
 
 ## Intensity Image Sensors
 In any imaging system, three main elements are needed for the job to be done correctly:
-1. Aperture: An opening (or "pupil") to limit the amount of light, and angle of incoming light.
-2. Optical System: Lenses that have the function of concentrating light from a specific point in a scene onto a single point in an image.
-3. Imaging photosensitive surface: Film or sensors, usually a plane that captures the received light.
-
-**this images is from the lecture slides**
+1. **Aperture**: An opening (or "pupil") to limit the amount of light and angle of incoming light.
+2. **Optical System**: Lenses that have the function of concentrating light from a specific point in a scene onto a single point in an image.
+3. **Imaging photosensitive surface**: Film or sensors, usually a plane that captures the received light.
 
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/23511d70-fe1a-46c0-9d22-487ac4812ba6">
+<img width="800" alt="elements-of-imaging-device" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/1048a3b1-6246-4282-8f3f-54d56fc3a8cc">
 <figcaption> <p align="center"> Basic elements of an imaging device </figcaption> </p>
 </p>
 </figure>
