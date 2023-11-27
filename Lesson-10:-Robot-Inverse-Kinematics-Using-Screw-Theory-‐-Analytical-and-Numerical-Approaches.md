@@ -27,7 +27,7 @@ Consider the 2R planar robot arm depicted in the figure below:
 
 <figure>
 <p align="center">
-  <img width="453" alt="2dof-planar-no-background with coordinates" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/196f7f46-618b-4613-a96d-4de4d55c6301">
+  <img width="453" alt="2dof-planar-no-background with coordinates" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/9ed21b25-7f02-4cc4-83f5-bc5d0ca5417a">
 </p>
 </figure>
 
@@ -52,7 +52,7 @@ Let's now find a set of joint angles $`(\theta_1,\theta_2)`$ for the desired pos
 
 <figure>
 <p align="center">
-<img width="453" alt="2 dof inverse kinematics geomtric approach" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/f5295776-2245-4881-afc0-ddfd2a6a7d68">
+  <img width="453" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/47e65f9d-52f2-438e-9e6d-268f4e72dab1">
 </p>
 </figure>
 
