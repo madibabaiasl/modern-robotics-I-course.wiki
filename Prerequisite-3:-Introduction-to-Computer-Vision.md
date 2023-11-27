@@ -92,9 +92,7 @@ $`\textrm{field of view} (\theta)  \rightarrow  \tan (\theta/2) = \frac{w/2}{f}`
 
 ### Camera vs Image Plane Coordinate
 
-**The images is from the lecture slides**
-
-<img align="right" width="500" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/e04691ca-ba57-47ff-9eee-f31023e8f2b7">
+<img align="right" width="500" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/4f83c99c-d31a-4d5a-9e91-bc01f198a2a4">
 
 **Camera Coordinate System {C}:**
 * A 3D coordinate system (X,Y,Z) – units say, in meters
