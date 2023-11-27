@@ -72,7 +72,7 @@ atan2(y,x) is a **two-argument function** that is similar to **arctangent**, but
 
 <figure>
 <p align="center">
-<img width="514" alt="arctangent-first-third-quadrant-same" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/b15dcf76-0327-4e2c-8da3-224165811a46">
+<img width="514" alt="arctangent-first-third-quadrant-same" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/975a91d1-5ca9-458a-9e51-731cd1c2b1d5">
 <figcaption> <p align="center">Arctangent does not differentiate between angles in the first and third quadrants as well as angles in the second and fourth quadrants (the first and the third quadrants are shown as an example), and in robotics, we prefer the four-quadrant arctangent to make the quadrant in which the angle lies clear.
 </figcaption> </p>
 </p>
