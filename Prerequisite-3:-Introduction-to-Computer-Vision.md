@@ -18,13 +18,11 @@ Computer vision is being used today in a wide variety of **real-world applicatio
 
 ## Sensors and Image Formation
 ### Digital Images
-A digital image is a visual representation of an object, scene, or subject that has been captured, created, or processed in a digital format. For representing an image in computer systems, digital images stored as an array of numbers (discrete elements called pixels). These numbers stands as intensity (gray level, or each color band), range, X-ray absorption coefficient, and so on.
-
-**this images is from the lecture slides**
+A **digital image** is a visual representation of an object, scene, or subject that has been captured, created, or processed in a digital format. For representing an image in computer systems, digital images are stored as an array of **numbers** (discrete elements called pixels). These numbers stand as **intensity** (gray level, or each color band), **range**, **X-ray absorption coefficient**, and so on.
 
 <figure>
 <p align="center">
-<img width="700" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/cd14aaeb-bb2b-4582-a881-6448d702745b](https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/cd14aaeb-bb2b-4582-a881-6448d702745b">
+<img width="700" alt="digital-image" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/518e50ca-89e3-4886-b2c8-25d345c72ca0">
 <figcaption> <p align="center"> Array of numbers for representing the image </figcaption> </p>
 </p>
 </figure>
