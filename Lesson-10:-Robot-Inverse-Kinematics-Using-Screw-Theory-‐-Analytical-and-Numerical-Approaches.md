@@ -114,7 +114,7 @@ Suppose that $`T_{sb}`$ is the **pose of the end-effector frame in the base fram
 
 <figure>
 <p align="center">
-<img width="474" alt="space body and desired frames" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/0409a894-9011-48fc-95ed-d7d10f7d7eda">
+<img width="474" alt="space body and desired frames" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/8abf6dd7-521e-4d7e-b8cf-06410855b628">
 </p>
 </figure>
 
