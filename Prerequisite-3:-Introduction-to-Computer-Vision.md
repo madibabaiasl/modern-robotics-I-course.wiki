@@ -1,19 +1,20 @@
 # Computer Vision
-Computer vision is a multidisciplinary field of artificial intelligence (AI) and computer science that focuses on enabling computers to interpret and understand visual information from the world. Its primary goal is to teach machines to replicate and even surpass human vision capabilities. This involves extracting meaningful information from images or videos, allowing computers to make decisions, recognize objects, and understand their surroundings. Researchers in computer vision have been developing, in parallel, mathematical techniques for recovering the three-dimensional shape and appearance of objects in imagery. In the process of enabling computers to comprehend visual data, several essential phases come into play. These include elements like Image Acquisition, Image Pre-processing, Feature Extraction, Object Detection, and more, which we will talk more about them during this course.
 
-computer vision is being used today in a wide variety of real-world applications, which include:
-* Optical character recognition (OCR): Reading handwritten words and automatic number plate recognition.
-* Machine inspection: Parts inspection for quality assurance.
-* 3D model building (photogrammetry): The complete automatic generation of 3D models from aerial photos
-* Medical imaging: Interpret and analyze medical images, such as X-rays, MRIs, and CT scans, to aid in diagnosis.
-* Automotive safety
+**Computer vision** is a multidisciplinary field of artificial intelligence (AI) and computer science that focuses on enabling computers to interpret and understand **visual information** from the world. Its primary goal is to teach machines to replicate and even surpass human vision capabilities. This involves extracting meaningful information from images or videos, allowing computers to make decisions, recognize objects, and understand their surroundings. Researchers in computer vision have been developing, in parallel, mathematical techniques for recovering the **three-dimensional** shape and appearance of objects in imagery. In the process of enabling computers to comprehend visual data, several essential phases come into play. These include elements like **Image Acquisition**, **Image Pre-processing**, **Feature Extraction**, **Object Detection**, and more, which we will talk more about them during this lesson.
 
-**These images is from the referenced book**
+Computer vision is being used today in a wide variety of **real-world applications**, which include:
+* **Optical character recognition (OCR):** Reading handwritten words and automatic number plate recognition.
+* **Machine inspection:** Parts inspection for quality assurance.
+* **3D model building (photogrammetry):** The complete automatic generation of 3D models from aerial photos
+* **Medical imaging:** Interpret and analyze medical images, such as X-rays, MRIs, and CT scans, to aid in diagnosis.
+* **Automotive Safety**
 
 <p align="center" width="50%">
-    <img width="40%" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/6a750d5c-7a44-45b4-adaf-82275fab070e"> 
-    <img width="40%" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/bf476a17-799e-42c3-98f1-9f84e8beff5b">
+    <img width="40%" alt="machine-vision-intro-1" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/ad49a1fa-824a-4e81-a405-f65f3d13af5c"> 
+    <img width="40%" alt="machine-vision-intro-2" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/bbdb9c9b-862b-4583-9bcd-b32db441608c">
 </p>
+
+**Note:** The above images are from the referenced book. 
 
 ## Sensors and Image Formation
 ### Digital Images
