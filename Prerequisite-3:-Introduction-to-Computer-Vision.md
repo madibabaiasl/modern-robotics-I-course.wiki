@@ -68,7 +68,7 @@ In this section, according to the pinhole camera model, we want to derive simple
 
 <figure>
 <p align="center">
-<img width="900" alt="Perspective Projection" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/fedd934c-e045-43ef-a50e-a47311bb1aa0">
+<img width="776" alt="Perspective Projection" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/3eae7c1f-4e2a-4a90-a93a-78cbc9382d3d">
 <figcaption> <p align="center"> Perspective Projection</figcaption> </p>
 </p>
 </figure>
