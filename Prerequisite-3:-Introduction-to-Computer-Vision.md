@@ -328,21 +328,21 @@ $$
 
 where $I^{'} $ is the corrected image, $I_{max}$ is the maximum intensity value of the original image, I is the original image, and $\gamma$ is the parameter. For different values of $\gamma$, the resulting image has different enhancement results, as shown in the figure [bellow](https://www.mdpi.com/1424-8220/21/3/845). When $\gamma < 1$, low-intensity pixels will be increased more than high-intensity pixels. When $\gamma > 1$, the opposite effect is generated. When $\gamma = 1$, the input and output intensities are equal.
 
-**The image is from the referenced paper**
-
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/de565e28-05f8-40b5-a759-e1c92b52d71e"
+<img width="838" alt="example of gamma correction" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/727dbf5f-78c9-4fe0-a3b8-575090c469ee">
 <figcaption> <p align="center"> An example of gamma correction, the enhanced images with different parameters γ. (a) Original image. (b) $\gamma=0.1$ (c)  $\gamma= 0.3$ (d) $\gamma= 0.8$ (e) $\gamma=1.2$ (f) $\gamma=1.5$ (g) The curve along with different parameters $\gamma$. </figcaption> </p>
 </p>
 </figure>
+
+**Note:** The image is from the referenced paper.
 
 ## Spatial (neighborhood) Filtering
 Spatial (neighborhood) filtering is a fundamental concept in image processing that involves manipulating the pixel values of an image based on their spatial locations. The goal of spatial filtering is to enhance or extract certain features or information from an image by applying a filter or kernel to the image's pixels and for doing that it consider the neighborhood pixels as well as the pixel itself.
 
 <figure>
 <p align="center">
-<img width="500" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/27d4eef9-1a55-4cb1-a390-ac3aa914637c"
+<img width="500" alt="Spatial Filtering" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/3a5c7f22-96f7-4723-919b-7fb357a1cb95">
 <figcaption> <p Spatial Filtering </figcaption> </p>
 </p>
 </figure>
@@ -368,11 +368,9 @@ $$
 
 The mask or kernel can be selected in different sizes and structures. For example, in the figure below, a 'Box-filter (average filter)' is applied to an image, comprising the original and resulting images. What happens to the picture?
 
-**The images is from a webpage**
-
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/7b3d3fde-d860-40a3-9187-707aa804dd52"
+<img width="800" alt="Box-filter" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/d853a0d2-7138-4cbd-ae0b-400db494bd22">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
@@ -381,10 +379,12 @@ As you can see in the pictures, we actually smooth the picture by averaging the 
 
 <figure>
 <p align="center">
-<img width="500" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/5a5c76f6-f396-412c-8c7f-ce1bad02f100"
+<img width="494" alt="box filter example" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/eed16e07-dcb7-4f79-9223-27a6d1bc5280">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
+
+**Note:** These images are from a webpage. 
 
 You can try to make a filter with different sizes and apply it to an image using opencv in python using the code bellow. What is the effect of the kernel size is on the picture?
 
@@ -416,11 +416,9 @@ cv2.destroyAllWindows()
 ### Gaussian Filter
 A Gaussian filter, also known as a Gaussian blur or Gaussian smoothing filter, is a type of filter used in image processing to perform smoothing or blurring operations on an image. Gaussian filter usually preferable to box filter because it is more versatile and suitable for tasks where you want to reduce noise while preserving image details and edges. It provides a more natural and visually pleasing blur compared to a box filter. You can observe the filter and its impact on image smoothing in the images below using the built in function in opencv using the provided code:
 
-**These images is from the lecture slides**
-
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/8607116a-4b50-417e-892c-727f962dda86"
+<img width="702" alt="Gaussian Filter" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/c5e841b7-1951-4ad5-a14d-539dd9d7222f">
 <figcaption> <p align="center"> Gaussian Filter </figcaption> </p>
 </p>
 </figure>
@@ -445,12 +443,11 @@ cv2.destroyAllWindows()
 
 ```
 
-
 **the original image is from example pictures of matlab tool box and I applied the filter on it**
 
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/1f15b7d2-14f5-413f-9e15-1a7517283062"
+<img width="789" alt="Gaussian Filter example" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/38faaa70-8032-4d16-9e9a-78f393418894">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
@@ -463,10 +460,9 @@ To delineate, for example if you have a 1D image (for example a row of an image)
 
 * First derivative (can also do central difference):
 
-
 <figure>
 <p align="center">
-<img width="200" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/c8aa2694-c3cd-4ede-9d96-c514a8942c50"
+<img width="200" alt="First derivative" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/de5e86d5-3adc-4995-90cd-c64bad9a1e3e">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
@@ -479,7 +475,7 @@ $$
 
 <figure>
 <p align="center">
-<img width="200" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/79e4f1ed-e5a6-4bf6-894e-e35ff9670ed3"
+<img width="200" alt="Second derivative" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/45bd7127-b5e8-46a7-a959-4309ea4c129e">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
@@ -494,7 +490,7 @@ Also, in the figure below, it shows how we can detect the edge in a smoothed ste
 
 <figure>
 <p align="center">
-<img width="500" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/14282c3b-6222-4478-81ce-b7e705ca7038"
+<img width="500" alt="detect the edge" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/0766ced0-af76-4017-8e0c-0dbc1690335d">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
@@ -505,12 +501,12 @@ There are many different kernels for edge detection in a 2D image, but the most 
 
 <figure>
 <p align="center">
-<img width="650" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/1a654c97-fc8b-4569-adaf-6d18eda884ae"
+<img width="630" alt="Edge Operators" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/83012aa3-4b58-4aa1-9348-5ef10ea2d7e7">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
 
-You can apply the Sobel filter on different images using the code bellow:
+You can apply the Sobel filter on different images using the code below:
 
 ```
 import cv2
@@ -553,10 +549,11 @@ Here is the original image and the result of the image after applying the filter
 
 <figure>
 <p align="center">
-<img width="500" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/71a6dbe8-45b4-4ee6-8aed-4bdc111526d6"
+<img width="500" alt="edge operator example" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/5f65cf4d-fd89-48f9-b8a0-fd7c2cce6962">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
+
 
 ## Binary Image
 
@@ -611,7 +608,7 @@ The images bellow also shows the original image and the thresholded image using 
 
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/94e1dac4-3c3b-4d3c-976a-4d08d501faea"
+<img width="789" alt="Binarization of a grayscale image" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/8906ab8e-6601-497d-90b7-3069e20b5d7e">
 <figcaption> <p align="center"> Binarization of a grayscale image </figcaption> </p>
 </p>
 </figure>
@@ -631,7 +628,7 @@ $$
 
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/81b4c7a3-ab3f-4cde-b914-6e4bb54179ac"
+<img width="800" alt="Dilation" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/1aec38c5-56f0-49cf-b375-67d85a81776b">
 <figcaption> <p align="center"> Dilation </figcaption> </p>
 </p>
 </figure>
@@ -660,11 +657,10 @@ $$
 
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/a9951460-9e4c-4738-a7c6-88a20193b56e"
+<img width="800" alt="Erosion" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/d7d37fe9-6dce-4c3b-971d-71b271ea4808">
 <figcaption> <p align="center"> Erosion </figcaption> </p>
 </p>
 </figure>
-
 
 In other words, according to the image, for erosion we sweep S over B and everywhere S is completely contained in B, output a 1 at the origin of S.
 
@@ -738,7 +734,7 @@ You should be able to reduce the noise using a proper kernel size and applying c
 
 <figure>
 <p align="center">
-<img width="600" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/16b64417-95ce-4968-a8a4-ed82c9a5e425"
+<img width="608" alt="Closing on a binary image" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/1ebc60eb-0fe9-4949-ba36-bf531b8f610b">
 <figcaption> <p align="center"> Closing on a binary image </figcaption> </p>
 </p>
 </figure>
@@ -758,7 +754,7 @@ RGB stands for Red, Green, and Blue. It's an additive color model in which red, 
 
 <figure>
 <p align="center">
-<img width="750" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/3eebbc5a-35a7-43a9-8a08-2dc94360c2f4"
+<img width="750" alt="RGB color model" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/eee76438-de3a-45d9-8360-b80bc20ac2c0">
 <figcaption> <p align="center"> RGB color model </figcaption> </p>
 </p>
 </figure>
@@ -773,7 +769,7 @@ HSI stands for Hue, Saturation, and Intensity. It's a color space that separates
 
 <figure>
 <p align="center">
-<img width="750" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/5f4c3666-62e2-4c57-95fa-f9f108fc6d3e"
+<img width="750" alt="" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/a864cf94-ac3c-4bac-a953-ca0eb78e3751"
 <figcaption> <p align="center"> HSI color model </figcaption> </p>
 </p>
 </figure>
