@@ -109,18 +109,15 @@ $`\textrm{field of view} (\theta)  \rightarrow  \tan (\theta/2) = \frac{w/2}{f}`
 <br clear="right"/>
 
 
-## Image Buffer vs Image Plane
+### Image Buffer vs Image Plane
 An image buffer, is infact a memory area or data structure used in computer graphics and imaging to temporarily store and manipulate image data during the rendering or post-processing process. Overall, the image buffer facilitates the conversion from the image plane (measured in millimeters) to pixel coordinates. To have a comparison on Image Plane and Image Buffer:
-
-**The images is from the lecture slides**
 
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/25be4040-8a6f-4eec-beaa-33d2e48da044">
+<img width="777" alt="Image plane and Image Buffer" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/951913dd-f17a-4f98-af32-3eb5b5950893">
 <figcaption> <p align="center"> Image plane and Image Buffer </figcaption> </p>
 </p>
 </figure>
-
 
 **Image Plane {π}:**
 * The real image is formed on the CCD plane
