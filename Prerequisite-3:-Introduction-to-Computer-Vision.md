@@ -608,7 +608,7 @@ The images bellow also shows the original image and the thresholded image using 
 
 <figure>
 <p align="center">
-<img width="789" alt="Binarization of a grayscale image" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/8906ab8e-6601-497d-90b7-3069e20b5d7e">
+<img width="789" alt="Binarization of a grayscale image-1" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/39b44290-08ba-4120-b3d5-f7cfab4b0593">
 <figcaption> <p align="center"> Binarization of a grayscale image </figcaption> </p>
 </p>
 </figure>
