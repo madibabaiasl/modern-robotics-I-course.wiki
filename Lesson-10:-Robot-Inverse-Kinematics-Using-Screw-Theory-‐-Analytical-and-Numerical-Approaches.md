@@ -144,7 +144,7 @@ This is the **core equation** of the **Newton-Raphson** method. It calculates th
 
 <figure>
 <p align="center">
-<img width="474" alt="newton_raphson_one_D_case_illustration" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/df373af8-0afa-4605-b115-1f6861cae70c">
+<img width="474" alt="newton_raphson_one_D_case_illustration" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/357571ec-3eb7-46e3-b933-f5b9d9716af1">
 </p>
 </figure>
 
