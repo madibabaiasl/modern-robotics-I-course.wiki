@@ -86,7 +86,7 @@ $`\theta_1 = \gamma - \alpha, \quad \theta_2 = \pi - \beta`$
 
 <figure>
 <p align="center">
-<img width="475" alt="elbow down solution" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/5c5f4c9f-1b2c-4dc3-be64-08a21d02bb7b">
+<img width="475" alt="elbow down solution" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/915bb72b-3250-4fcb-8120-a3c179fde179">
 </p>
 </figure>
 
@@ -96,7 +96,7 @@ $`\theta_1 = \gamma + \alpha, \quad \theta_2 = \beta - \pi`$
 
 <figure>
 <p align="center">
-<img width="474" alt="elbow up solution" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/fd5d212e-f3e0-4460-b056-60fa261103c4">
+<img width="474" alt="elbow up solution" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/4087fecd-e571-48cd-8151-c7407fc89e42">
 </p>
 </figure>
 
