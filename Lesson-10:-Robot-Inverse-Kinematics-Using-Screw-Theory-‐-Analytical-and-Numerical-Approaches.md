@@ -4,7 +4,7 @@ Up to now, we have become familiar with [forward](https://github.com/madibabaias
 
 <figure>
 <p align="center">
-  <img width="500" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/2c0e71df-0a98-4167-9306-1d0d09606761">
+  <img width="500" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/7f7de603-e758-4e99-9ce3-1c45602ed844">
 </p>
 </figure>
 
@@ -27,7 +27,7 @@ Consider the 2R planar robot arm depicted in the figure below:
 
 <figure>
 <p align="center">
-<img width="453" alt="2dof-planar-no-background with coordinates" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/0258e914-a5b6-46c2-9cb9-8b5f71399d55">
+  <img width="453" alt="2dof-planar-no-background with coordinates" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/196f7f46-618b-4613-a96d-4de4d55c6301">
 </p>
 </figure>
 
