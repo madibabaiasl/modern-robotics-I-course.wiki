@@ -27,7 +27,7 @@ A **digital image** is a visual representation of an object, scene, or subject t
 </p>
 </figure>
 
-## Intensity Image Sensors
+### Intensity Image Sensors
 In any imaging system, three main elements are needed for the job to be done correctly:
 1. **Aperture**: An opening (or "pupil") to limit the amount of light and angle of incoming light.
 2. **Optical System**: Lenses that have the function of concentrating light from a specific point in a scene onto a single point in an image.
@@ -40,14 +40,12 @@ In any imaging system, three main elements are needed for the job to be done cor
 </p>
 </figure>
 
-## Digital Camera
-A digital camera is an electronic device that captures and stores photographs and videos in a digital format. Unlike traditional film cameras, digital cameras use image sensors to convert light into digital data, which can be saved, displayed, and edited on various devices. There are different types of image sensors used in digital cameras like CCD (Charge-Coupled Device) and CMOS (Complementary Metal-Oxide-Semiconductor). The figure bellow shows a CCD camera imaging a 3D scene, discrete cells convert light energy into electrical charges, which are represented as small numbers when input to a computer.
-
-**This images is from the book**
+### Digital Camera
+A digital camera is an electronic device that captures and stores photographs and videos in a digital format. Unlike traditional film cameras, digital cameras use **image sensors** to convert light into digital data, which can be saved, displayed, and edited on various devices. There are different types of image sensors used in digital cameras like **CCD (Charge-Coupled Device)** and **CMOS (Complementary Metal-Oxide-Semiconductor)**. The figure below shows a CCD camera imaging a 3D scene where discrete cells convert **light energy** into **electrical charges**, which are represented as small numbers when input to a computer.
 
 <figure>
 <p align="center">
-<img width="600" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/0138aedf-792a-4a5d-ae93-5ee8f3ffa335">
+<img width="600" alt="ccd camera imaging a vase" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/867fd69c-8391-4aac-82d5-56cfbaa5fe38">
 <figcaption> <p align="center"> A CCD camera imaging a vase </figcaption> </p>
 </p>
 </figure>
