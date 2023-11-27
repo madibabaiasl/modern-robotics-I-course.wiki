@@ -50,45 +50,45 @@ A digital camera is an electronic device that captures and stores photographs an
 </p>
 </figure>
 
-## Camera Pinhole Model
-The pinhole camera model, also known as the camera obscura, is a simple and fundamental concept in the field of optics and photography. The model serves as a theoretical basis for understanding how images are formed in a camera. The pinhole camera model describes the mathematical relationship between the coordinates of a point in three-dimensional space and its projection onto the image plane of an ideal pinhole camera, where the camera aperture is described as a point and no lenses are used to focus light. The figure bellow present this model:
-
-**This image is from wikipedia**
+### Camera Pinhole Model
+The pinhole camera model, also known as the camera obscura, is a simple and fundamental concept in the field of optics and photography. The model serves as a theoretical basis for understanding **how images are formed in a camera**. The pinhole camera model describes the mathematical relationship between the coordinates of a point in three-dimensional space and its projection onto the image plane of an ideal pinhole camera, where the camera aperture is described as a point, and no lenses are used to focus light. The figure below presents this model:
 
 <figure>
 <p align="center">
-<img width="514" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/cece3b24-f94e-470e-a21e-86c14a72ab55">
+<img width="514" alt="Camera Pinhole Model" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/e1276441-565e-4465-84a6-50c101ab8d34">
 <figcaption> <p align="center">Camera Pinhole Model </figcaption> </p>
 </p>
 </figure>
 
-## Perspective Projection Equation
-In this section according to the pinhole camera model we want to derive a simple equations describe projection of a scene point onto the image plane. To simplify the process and prevent an inverted image, we begin by considering the image plane as if it were positioned in front of the pinhole, with a distance equivalent to the focal length. Also We define the origin of the camera’s coordinate system at the pinhole (note – this is a 3D XYZ coordinate frame). According to the image bellow we can compute the 2D position of a 3D point in the camera coordinate system in our image plane:
 
-**These images is from the lecture slides**
+**Note:** This image is from Wikipedia
+
+### Perspective Projection Equation
+In this section, according to the pinhole camera model, we want to derive simple equations describing the projection of a scene point onto the image plane. To simplify the process and prevent an inverted image, we begin by considering the image plane as if it were positioned in front of the pinhole, with a distance equivalent to the focal length. Also, We define the origin of the camera’s coordinate system at the pinhole (note – this is a 3D XYZ coordinate frame). According to the image below, we can compute the 2D position of a 3D point in the camera coordinate system in our image plane:
 
 <figure>
 <p align="center">
-<img width="900" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/c1239a19-ed3a-44da-8325-ed550f300dd7">
+<img width="900" alt="Perspective Projection" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/fedd934c-e045-43ef-a50e-a47311bb1aa0">
 <figcaption> <p align="center"> Perspective Projection</figcaption> </p>
 </p>
 </figure>
 
-By Similar Triangle for the 2D position of the point in the camera coordinate we will have:
-$$x= f.\frac{X}{Z}\qquad y = f.\frac{Y}{Z}$$
+By a Similar Triangle for the 2D position of the point in the camera coordinate, we will have:
 
-Also here we can compute the camera field of view which is in fact a parameter related to the image plane size. The field of view (FOV) in a camera refers to the extent of the observable world that can be seen through the camera lens or sensor and it is typically measured in degrees.
+$`x= f.\frac{X}{Z}\qquad y = f.\frac{Y}{Z}`$
+
+Also, here, we can compute the camera field of view, which is, in fact, a parameter related to the image plane size. The **field of view** (FOV) in a camera refers to the **extent of the observable world** that can be seen through the camera lens or sensor, and it is typically measured in degrees.
 
 As shown in the picture, we can calculate the field of view (FOV) of the camera using the following simple method:
 
+$`\textrm{field of view} (\theta)  \rightarrow  \tan (\theta/2) = \frac{w/2}{f}`$
+
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/aedc090d-b192-49cc-818d-3157873e2eb0">
+<img width="691" alt="Camera Field of View" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/7f923375-9c7e-4477-93e5-4e23842be4a0">
 <figcaption> <p align="center"> Camera Field of View </figcaption> </p>
 </p>
 </figure>
-
-$$\textrm{field of view} (\theta)  \rightarrow  \tan (\theta/2) = \frac{w/2}{f}  $$
 
 ### Camera vs Image Plane Coordinate
 
