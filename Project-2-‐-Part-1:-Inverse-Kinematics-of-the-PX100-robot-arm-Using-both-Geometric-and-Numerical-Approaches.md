@@ -148,8 +148,6 @@ def body_jacobian(self, angles):
     return J
 ```
 
-**Guide 5.** You will also need a helper function later to convert from **quaternion representation** to rotation matrix representation (you have done this before; use it!). 
-
 ## Algorithm implementation
 
 **Guide 1.** You will start by implementing the **geometric method**. You need to refer to the following link: https://github.com/cychitivav/px100_ikine to understand and write down the missing equations in the following function code (for the geometric method part):
