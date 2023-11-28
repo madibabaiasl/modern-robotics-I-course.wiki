@@ -44,7 +44,6 @@ from interbotix_xs_modules.xs_robot.arm import InterbotixManipulatorXS
 from math import atan2, sqrt, pi, acos, sin, cos, asin
 from scipy.linalg import logm, expm
 import numpy as np
-import sys
 
 class ourAPI:
     def __init__(self):
