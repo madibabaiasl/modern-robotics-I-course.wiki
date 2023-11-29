@@ -67,16 +67,16 @@ In this section according to the pinhole camera model we want to derive a simple
 </p>
 </figure>
 
-By Similar Triangle for the 2D position of the point in the camera coordinate we will have:
+By Similar Triangles for the 2D position of the point in the camera coordinate we will have:
 $$x= f.\frac{X}{Z}\qquad y = f.\frac{Y}{Z}$$
 
-Also here we can compute the camera field of view which is in fact a parameter related to the image plane size. The field of view (FOV) in a camera refers to the extent of the observable world that can be seen through the camera lens or sensor and it is typically measured in degrees.
+Also, here, we can compute the camera **field of view**, which is, in fact, a parameter related to the image plane size. The field of view (FOV) in a camera refers to the extent of the observable world that can be seen through the camera lens or sensor, and it is typically measured in **degrees**.
 
-As shown in the picture, we can calculate the field of view (FOV) of the camera using the following simple method:
+As shown in the picture, we can calculate the **field of view (FOV) of the camera** using the following simple method:
 
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/aedc090d-b192-49cc-818d-3157873e2eb0">
+<img width="691" alt="Camera Field of View" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/4a809680-ae0b-4cbc-9d26-9dea58885ed2">
 <figcaption> <p align="center"> Camera Field of View </figcaption> </p>
 </p>
 </figure>
