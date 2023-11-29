@@ -660,7 +660,7 @@ We can also combine dilation and erosion in a process of morphological transform
 
 ### Opening
 
-Opening is actually an erosion followed by a dilation and can eliminate small regions and projections. The initial erosion removes small objects and detaches objects that are close to each other. The subsequent dilation tends to restore the size of the remaining objects but does not bring back the eliminated noise and small objects. So Opening can be defined as follows:
+Opening is actually an erosion followed by a dilation and can **eliminate** **small regions** and **projections**. The initial erosion removes small objects and detaches objects that are close to each other. The subsequent dilation tends to restore the size of the remaining objects but does not bring back the eliminated noise and small objects. So Opening can be defined as follows:
 
 $$
 B \circ S = (B \ominus S) \oplus S
@@ -668,13 +668,13 @@ $$
 
 ### Closing
 
-closing is actually a dilation followed by an erosion and can fill small holes and gaps in an image. The initial dilation fills small holes and gaps and connects nearby objects.The subsequent erosion restores the objects to near their original size, but the small holes and gaps remain filled. So closing can be defined as follows:
+Closing is actually a dilation followed by an erosion and can **fill small holes** and **gaps** in an image. The initial dilation fills small holes and gaps and connects nearby objects. The subsequent erosion restores the objects to near their original size, but the small holes and gaps remain filled. So closing can be defined as follows:
 
 $$
 B \bullet S = (B \oplus S) \ominus S
 $$
 
-To have an example of these morphological transformation you can go back to the "coins" picture and try to remove the noises using the python code bellow: 
+To have an example of these morphological transformations, you can go back to the "coins" picture and try to remove the noises using the Python code below: 
 
 ```
 import cv2
@@ -709,14 +709,11 @@ else:
     plt.show()
 ```
 
-You should be able to reduce the noise using a proper kernel size and applying closing transformation. The image bellow shows the original image with noise and the filtered image side by side.
-
-
-**The original image is from matlab tool box example pictures and I apply the filter on it**
+You should be able to reduce the noise using a proper kernel size and applying the closing transformation. The image below shows the original image with noise and the filtered image side by side.
 
 <figure>
 <p align="center">
-<img width="600" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/16b64417-95ce-4968-a8a4-ed82c9a5e425"
+<img width="500" alt="Closing on a binary image" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/55b1963b-9a1e-4758-bc2c-920809621ff8">
 <figcaption> <p align="center"> Closing on a binary image </figcaption> </p>
 </p>
 </figure>
