@@ -242,6 +242,7 @@ def main():
     bot.arm.go_to_home_pose()
 
     # toggle between the geometric method and the numerical method below
+    # record the answers that you get in both cases. report your observations. 
 
     # Go to gripping position and grip
     joint_positions = my_api.geom_IK(Td_grasp) # Geometric inverse kinematics
