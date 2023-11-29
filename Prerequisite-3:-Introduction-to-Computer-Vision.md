@@ -590,7 +590,7 @@ plt.show()
 ```
 The images below also show the original image and the thresholded image using these methods:
 
-Note: The original image is from MATLAB toolbox example pictures, and I applied the filter on it.
+**Note:** The original image is from MATLAB toolbox example pictures, and I applied the filter on it.
 
 <figure>
 <p align="center">
@@ -601,7 +601,7 @@ Note: The original image is from MATLAB toolbox example pictures, and I applied 
 
 # Morphological Transformation
 
-As you can see in the above image, although we have binarized the image, there is some noise in the coins. This noise could cause problems for us in the future if we want to detect the objects from the background. In this context, we want to discuss morphological transformations, which will assist us in addressing this issue. Morphological image transformations are techniques used in image processing based on the shape or morphology of features in an image. These transformations are particularly useful in the preprocessing and post-processing stages of image analysis, especially when dealing with binary images (images with two distinct values, typically representing "object" and "background"). The basic idea behind morphological operations is to probe an image with a simple, pre-defined shape (known as a structuring element), drawing conclusions on how this shape fits or misses the parts of the image.
+As you can see in the above image, although we have binarized the image, there is some **noise** in the coins. This noise could cause problems for us in the future if we want to detect the objects from the background. In this context, we want to discuss morphological transformations, which will assist us in addressing this issue. Morphological image transformations are techniques used in image processing based on the shape or morphology of features in an image. These transformations are particularly useful in the preprocessing and post-processing stages of image analysis, especially when dealing with binary images (images with two distinct values, typically representing "object" and "background"). The basic idea behind morphological operations is to probe an image with a simple, pre-defined shape (known as a structuring element), drawing conclusions on how this shape fits or misses the parts of the image.
 
 ## Dilation
 
@@ -614,11 +614,10 @@ $$
 
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/81b4c7a3-ab3f-4cde-b914-6e4bb54179ac"
+<img width="519" alt="Dilation" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/86c2af74-8b1d-4acc-9bcd-44e1de219f9f">
 <figcaption> <p align="center"> Dilation </figcaption> </p>
 </p>
 </figure>
-
 
 In other words, according to the image, for dilation we sweep S over B and everywhere the origin of S touches a 1, "OR" S with the result image.
 
