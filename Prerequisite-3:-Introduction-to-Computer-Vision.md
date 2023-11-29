@@ -19,7 +19,7 @@ A **digital image** is a visual representation of an object, scene, or subject t
 
 <figure>
 <p align="center">
-<img width="800" alt="digital-image" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/37c45154-db69-4f0f-8b81-406c3d1ca53e">
+<img width="533" alt="digital-image" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/37c45154-db69-4f0f-8b81-406c3d1ca53e">
 <figcaption> <p align="center"> Array of numbers for representing the image </figcaption> </p>
 </p>
 </figure>
