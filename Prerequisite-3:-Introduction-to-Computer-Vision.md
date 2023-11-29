@@ -431,7 +431,7 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 
 ```
-Note: The original image is from example pictures of the Matlab toolbox, and I applied the filter to it
+**Note:** The original image is from example pictures of the Matlab toolbox, and I applied the filter to it
 
 <figure>
 <p align="center">
@@ -442,16 +442,16 @@ Note: The original image is from example pictures of the Matlab toolbox, and I a
 
 ## Sharpening Spetial Filters
 
-In the context of image processing, when you apply a smoothing filter (like a Gaussian filter) to an image, you're essentially "integrating" or averaging the pixel values in a local neighborhood around each pixel. The size and shape of this neighborhood are determined by the kernel you're using for convolution. In contrast, derivation in the context of images refers to the process of finding the rate of change or gradient of pixel values in an image. This is analogous to differentiation in calculus, where you find the rate of change of a function. In image processing, this concept is used to sharpening image, detect edges, sharp changes in intensity, and other features.
+In the context of image processing, when you apply a smoothing filter (like a Gaussian filter) to an image, you're essentially "integrating" or averaging the pixel values in a local neighborhood around each pixel. The size and shape of this neighborhood are determined by the kernel you're using for convolution. In contrast, derivation in the context of images refers to the process of finding the rate of change or gradient of pixel values in an image. This is analogous to **differentiation** in calculus, where you find the rate of change of a function. In image processing, this concept is used to sharpen images, detect edges, sharp changes in intensity, and other features.
 
-To delineate, for example if you have a 1D image (for example a row of an image) the first and second derivatives are defined like bellow and are calculated by applying the corresponding kernels displayed on the image.
+To delineate, for example, if you have a 1D image (for example, a row of an image), the first and second derivatives are defined like below and are calculated by applying the corresponding kernels displayed on the image.
 
 * First derivative (can also do central difference):
 
 
 <figure>
 <p align="center">
-<img width="200" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/c8aa2694-c3cd-4ede-9d96-c514a8942c50"
+<img width="129" alt="First derivative" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/ea93c66c-0e24-4378-8b01-5c7b942bb993">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
@@ -464,10 +464,11 @@ $$
 
 <figure>
 <p align="center">
-<img width="200" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/79e4f1ed-e5a6-4bf6-894e-e35ff9670ed3"
+<img width="135" alt="Second derivative" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/bae62a73-c6f5-4db1-90cc-91f50f5bae01">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
+
 
 $$
 \frac{\partial^2 f}{\partial x^2} \approx f(x+1) - 2f(x)  +f(x-1)
