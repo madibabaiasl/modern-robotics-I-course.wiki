@@ -105,7 +105,7 @@ An image buffer is in fact, a **memory area** or **data structure** used in comp
 
 <figure>
 <p align="center">
-<img width="777" alt="Image plane and Image Buffer" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/0c9fc0fa-f93f-474e-9a83-c50bad352490">
+<img width="647" alt="Image plane and Image Buffer" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/0c9fc0fa-f93f-474e-9a83-c50bad352490">
 <figcaption> <p align="center"> Image plane and Image Buffer </figcaption> </p>
 </p>
 </figure>
