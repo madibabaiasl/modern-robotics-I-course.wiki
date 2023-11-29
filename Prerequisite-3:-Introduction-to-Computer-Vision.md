@@ -132,20 +132,19 @@ Suppose the pixel image has its central point (principal point) positioned at pi
 </figure>
 
 
-Then for the conversion between the two coordinates we will have:
+Then for the conversion between the two coordinates, we will have:
 
 $$x = (x_{im} – c_{x}) s_{x} \qquad x_{im} = x/s_{x} + c_{x} $$
 
 $$  y = (y_{im} – c_{y}) s_{y} \qquad  y_{im} = y/s_{y} + c_{y} $$
 
-Combining this equation with what we have learned from Camera coordinate system conversion at the beginning of this lesson, we can write a direct transformation from camera coordinate system to the image buffer as bellow:
+Combining this equation with what we have learned from Camera coordinate system conversion at the beginning of this lesson, we can write a direct transformation from **camera coordinate system** to the **image buffer** as below:
 
 $$ x_{im} = (f / s_{x}) X/Z + c_{x} \qquad y_{im} = (f / s_{y}) Y/Z + c_{y}$$
 
 ## Intrinsic Camera Matrix
 
-The intrinsic camera matrix, often referred to as the camera calibration matrix or simply the camera matrix, is a fundamental component in computer vision and computer graphics. It describes the intrinsic properties of a camera, which are necessary for the conversion of 3D world points into 2D image points. In this section we want to represent the direct transformation from camera coordinate system to the image buffer in the form of a matrix multiplication with the help of camera intrinsic matrix. We can project 3D points onto 2D with
-a matrix multiplication and treat the result as a 2D point in homogeneous coordinates. So we divide through by the last element as bellow:
+The intrinsic camera matrix, often referred to as the **camera calibration matrix** or simply the camera matrix, is a fundamental component in computer vision and computer graphics. It describes the intrinsic properties of a camera, which are necessary for the **conversion** of **3D world points** into **2D image points**. In this section, we want to represent the **direct transformation** from the camera coordinate system to the **image buffer** in the form of a matrix multiplication with the help of the camera intrinsic matrix. We can project 3D points onto 2D with matrix multiplication and treat the result as a 2D point in homogeneous coordinates. So we divide through by the last element as below:
 
 $$\begin{split}
 \begin{pmatrix}
@@ -176,7 +175,7 @@ Y/Z  \\
 \end{pmatrix}
 \end{split}$$
 
-We also define camera intrinsic matrix as bellow:
+We also define the camera intrinsic matrix as below:
 
 $$\begin{split} K =\begin{pmatrix}
 f/s_{x} & 0 & c_{x}  \\
@@ -190,7 +189,7 @@ f_x & 0 & c_{x}  \\
 \end{pmatrix}
 \end{split}$$
 
-So to project 3D points represented in the **camera coordinate**, to the **2D image plane** in the form of matrix we will have:
+So, to project 3D points represented in the **camera coordinate** to the **2D image plane** in the form of a matrix we will have:
 
 $$\begin{split}\begin{pmatrix}
 x_1 \\
