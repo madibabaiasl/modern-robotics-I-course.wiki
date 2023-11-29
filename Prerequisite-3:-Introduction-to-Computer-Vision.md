@@ -52,7 +52,7 @@ The pinhole camera model, also known as the camera obscura, is a simple and fund
 
 <figure>
 <p align="center">
-<img width="514" alt="Camera Pinhole Model" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/ac813e8f-45fc-4ba0-bfef-a96438c91296">
+<img width="428" alt="Camera Pinhole Model" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/ac813e8f-45fc-4ba0-bfef-a96438c91296">
 <figcaption> <p align="center">Camera Pinhole Model </figcaption> </p>
 </p>
 </figure>
