@@ -69,7 +69,7 @@ The schematic of the robot arm in the home position is depicted in the figure be
 
 **Guide 2.** You will need to start writing the **class helper functions** and adding them to the class methods one by one. Remember the numerical inverse kinematics algorithm:
 
-(a) Initialization: Given $`T_{sd}`$ (transformation of the desired frame with respect to space frame) and an initial guess $`q_o \in R_n`$, set $`i = 0`$.
+(a) Initialization: Given $`T_{sd}`$ (transformation of the desired frame with respect to space frame) and an initial guess $`q_o \in R^n`$, set $`i = 0`$.
 
 (b) Set $`[{\mathcal{V}}_b] = log(T_{sb}^{-1} (q_i) T_{sd})`$. While the algorithm is not converged:
 
