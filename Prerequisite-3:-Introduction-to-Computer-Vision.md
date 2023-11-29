@@ -1,68 +1,58 @@
-# Computer Vision
-Computer vision is a multidisciplinary field of artificial intelligence (AI) and computer science that focuses on enabling computers to interpret and understand visual information from the world. Its primary goal is to teach machines to replicate and even surpass human vision capabilities. This involves extracting meaningful information from images or videos, allowing computers to make decisions, recognize objects, and understand their surroundings. Researchers in computer vision have been developing, in parallel, mathematical techniques for recovering the three-dimensional shape and appearance of objects in imagery. In the process of enabling computers to comprehend visual data, several essential phases come into play. These include elements like Image Acquisition, Image Pre-processing, Feature Extraction, Object Detection, and more, which we will talk more about them during this course.
+# Introduction
+Computer vision is a multidisciplinary field of artificial intelligence (AI) and computer science that focuses on enabling computers to interpret and understand visual information from the world. Its primary goal is to teach machines to replicate and even surpass human vision capabilities. This involves extracting meaningful information from images or videos, allowing computers to make decisions, recognize objects, and understand their surroundings. Researchers in computer vision have been developing, in parallel, mathematical techniques for recovering the **three-dimensional shape** and appearance of objects in imagery. In the process of enabling computers to comprehend visual data, several essential phases come into play. These include elements like **Image Acquisition**, **Image Pre-processing**, **Feature Extraction**, **Object Detection**, and more, which we will talk more about them during this lesson.
 
-computer vision is being used today in a wide variety of real-world applications, which include:
-* Optical character recognition (OCR): Reading handwritten words and automatic number plate recognition.
-* Machine inspection: Parts inspection for quality assurance.
-* 3D model building (photogrammetry): The complete automatic generation of 3D models from aerial photos
-* Medical imaging: Interpret and analyze medical images, such as X-rays, MRIs, and CT scans, to aid in diagnosis.
-* Automotive safety
-
-**These images is from the referenced book**
+Computer vision is being used today in a wide variety of real-world applications, which include:
+* **Optical character recognition (OCR):** Reading handwritten words and automatic number plate recognition.
+* **Machine inspection:** Parts inspection for quality assurance.
+* **3D model building (photogrammetry):** The complete automatic generation of 3D models from aerial photos
+* **Medical imaging:** Interpret and analyze medical images, such as X-rays, MRIs, and CT scans, to aid in diagnosis.
+* Automotive Safety
 
 <p align="center" width="50%">
-    <img width="40%" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/6a750d5c-7a44-45b4-adaf-82275fab070e"> 
-    <img width="40%" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/bf476a17-799e-42c3-98f1-9f84e8beff5b">
+    <img width="40%" alt="machine-vision-intro-1" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/f4263036-76d1-432b-9919-b92054d93265"> 
+    <img width="40%" alt="machine-vision-intro-2" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/461bd6f5-9135-4a13-8426-e56e55a501f8">
 </p>
 
 # Sensors and Image Formation
 ## Digital Images
-A digital image is a visual representation of an object, scene, or subject that has been captured, created, or processed in a digital format. For representing an image in computer systems, digital images stored as an array of numbers (discrete elements called pixels). These numbers stands as intensity (gray level, or each color band), range, X-ray absorption coefficient, and so on.
-
-**this images is from the lecture slides**
+A **digital image** is a visual representation of an object, scene, or subject that has been captured, created, or processed in a digital format. For representing an image in computer systems, digital images are stored as an **array of numbers** (discrete elements called pixels). These numbers stand as intensity (gray level, or each color band), range, X-ray absorption coefficient, and so on.
 
 <figure>
 <p align="center">
-<img width="700" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/cd14aaeb-bb2b-4582-a881-6448d702745b](https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/cd14aaeb-bb2b-4582-a881-6448d702745b">
+<img width="700" alt="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/53d3be7e-7030-42d5-a30f-543a64a314ec">
 <figcaption> <p align="center"> Array of numbers for representing the image </figcaption> </p>
 </p>
 </figure>
 
 ## Intensity Image Sensors
 In any imaging system, three main elements are needed for the job to be done correctly:
-1. Aperture: An opening (or "pupil") to limit the amount of light, and angle of incoming light.
-2. Optical System: Lenses that have the function of concentrating light from a specific point in a scene onto a single point in an image.
-3. Imaging photosensitive surface: Film or sensors, usually a plane that captures the received light.
-
-**this images is from the lecture slides**
+1. **Aperture:** An opening (or "pupil") to limit the amount of light and angle of incoming light.
+2. **Optical System:** Lenses that have the function of concentrating light from a specific point in a scene onto a single point in an image.
+3. **Imaging photosensitive surface:** Film or sensors, usually a plane that captures the received light.
 
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/23511d70-fe1a-46c0-9d22-487ac4812ba6">
+<img width="800" alt="elements-of-imaging-device" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/c18fdfc2-0d1a-4e5e-80e0-6e452bace55b">
 <figcaption> <p align="center"> Basic elements of an imaging device </figcaption> </p>
 </p>
 </figure>
 
 ## Digital Camera
-A digital camera is an electronic device that captures and stores photographs and videos in a digital format. Unlike traditional film cameras, digital cameras use image sensors to convert light into digital data, which can be saved, displayed, and edited on various devices. There are different types of image sensors used in digital cameras like CCD (Charge-Coupled Device) and CMOS (Complementary Metal-Oxide-Semiconductor). The figure bellow shows a CCD camera imaging a 3D scene, discrete cells convert light energy into electrical charges, which are represented as small numbers when input to a computer.
-
-**This images is from the book**
+A **digital camera** is an electronic device that captures and stores photographs and videos in a digital format. Unlike traditional film cameras, digital cameras use **image sensors** to **convert light** into **digital data**, which can be saved, displayed, and edited on various devices. There are different types of **image sensors** used in digital cameras like **CCD** (Charge-Coupled Device) and **CMOS** (Complementary Metal-Oxide-Semiconductor). The figure below shows a **CCD camera** imaging a 3D scene. Discrete cells convert light energy into electrical charges, which are represented as small numbers when inputted into a computer.
 
 <figure>
 <p align="center">
-<img width="600" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/0138aedf-792a-4a5d-ae93-5ee8f3ffa335">
+<img width="600" alt="ccd camera imaging a vase" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/d31b2c64-9273-4642-96ba-5d11c4a240d3">
 <figcaption> <p align="center"> A CCD camera imaging a vase </figcaption> </p>
 </p>
 </figure>
 
 ## Camera Pinhole Model
-The pinhole camera model, also known as the camera obscura, is a simple and fundamental concept in the field of optics and photography. The model serves as a theoretical basis for understanding how images are formed in a camera. The pinhole camera model describes the mathematical relationship between the coordinates of a point in three-dimensional space and its projection onto the image plane of an ideal pinhole camera, where the camera aperture is described as a point and no lenses are used to focus light. The figure bellow present this model:
-
-**This image is from wikipedia**
+The pinhole camera model, also known as the camera obscura, is a simple and fundamental concept in the field of optics and photography. The model serves as a theoretical basis for understanding how images are formed in a camera. The pinhole camera model describes the mathematical relationship between the coordinates of a point in three-dimensional space and its projection onto the image plane of an ideal pinhole camera, where the camera aperture is described as a point, and no lenses are used to focus light. The figure below presents this model:
 
 <figure>
 <p align="center">
-<img width="514" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/cece3b24-f94e-470e-a21e-86c14a72ab55">
+<img width="514" alt="Camera Pinhole Model" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/ac813e8f-45fc-4ba0-bfef-a96438c91296">
 <figcaption> <p align="center">Camera Pinhole Model </figcaption> </p>
 </p>
 </figure>
