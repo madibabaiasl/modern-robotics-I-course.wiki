@@ -431,13 +431,11 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 
 ```
-
-
-**the original image is from example pictures of matlab tool box and I applied the filter on it**
+Note: The original image is from example pictures of the Matlab toolbox, and I applied the filter to it
 
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/1f15b7d2-14f5-413f-9e15-1a7517283062"
+<img width="533" alt="Gaussian Filter example" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/8594e6d2-6626-452b-8081-58259f1b5744">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
