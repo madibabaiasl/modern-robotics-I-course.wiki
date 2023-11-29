@@ -67,7 +67,7 @@ The schematic of the robot arm in the home position is depicted in the figure be
 
 <img width="622" alt="pix100 robot arm in home position" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/58866ed1-363c-484e-b6d8-5b20ef336612">
 
-**Guide 2.** You will need to start writing the class helper functions and adding them to the class methods one by one. Remember the numerical inverse kinematics algorithm:
+**Guide 2.** You will need to start writing the **class helper functions** and adding them to the class methods one by one. Remember the numerical inverse kinematics algorithm:
 
 (a) Initialization: Given $`T_{sd}`$ (transformation of the desired frame with respect to space frame) and an initial guess $`q_o \in R_n`$, set $`i = 0`$.
 
