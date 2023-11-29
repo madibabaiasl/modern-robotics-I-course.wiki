@@ -98,18 +98,14 @@ $$\textrm{field of view} (\theta)  \rightarrow  \tan (\theta/2) = \frac{w/2}{f} 
 * Origin at the intersection of the optical axis with the image plane
 * In real systems, this is where the CCD or CMOS plane is
 
-
 <br clear="right"/>
 
-
 ## Image Buffer vs Image Plane
-An image buffer, is infact a memory area or data structure used in computer graphics and imaging to temporarily store and manipulate image data during the rendering or post-processing process. Overall, the image buffer facilitates the conversion from the image plane (measured in millimeters) to pixel coordinates. To have a comparison on Image Plane and Image Buffer:
-
-**The images is from the lecture slides**
+An image buffer is in fact, a **memory area** or **data structure** used in computer graphics and imaging to temporarily store and manipulate image data during the rendering or post-processing process. Overall, the image buffer facilitates the **conversion** from the **image plane** (measured in millimeters) to **pixel coordinates**. To have a comparison of **Image Plane** and **Image Buffer**:
 
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/25be4040-8a6f-4eec-beaa-33d2e48da044">
+<img width="777" alt="Image plane and Image Buffer" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/0c9fc0fa-f93f-474e-9a83-c50bad352490">
 <figcaption> <p align="center"> Image plane and Image Buffer </figcaption> </p>
 </p>
 </figure>
