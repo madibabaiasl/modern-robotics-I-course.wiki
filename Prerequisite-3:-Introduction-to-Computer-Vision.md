@@ -364,11 +364,11 @@ The mask or kernel can be selected in different sizes and structures. For exampl
 </p>
 </figure>
 
-As you can see in the pictures, we actually smooth the picture by averaging the image and as a result, instead of a sharp edge in the original image we have a smooth edge in the filtered image. This type of filter will greatly assist us in the process of smoothing noisy images and effectively diminishing the presence of these unwanted distortions. Also, you can see the picture bellow before and after applying a 11 by 11 box filter.
+As you can see in the pictures, we actually smooth the picture by averaging the image, and as a result, instead of a sharp edge in the original image, we have a smooth edge in the filtered image. This type of filter will greatly assist us in the process of smoothing noisy images and effectively diminishing the presence of these unwanted distortions. Also, you can see the picture below before and after applying an 11 by 11 box filter.
 
 <figure>
 <p align="center">
-<img width="500" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/5a5c76f6-f396-412c-8c7f-ce1bad02f100"
+<img width="494" alt="box filter example" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/b2bf53c4-dd64-4165-a57b-a178efbd0ef6">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
