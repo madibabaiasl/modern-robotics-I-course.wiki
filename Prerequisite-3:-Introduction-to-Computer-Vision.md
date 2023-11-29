@@ -119,7 +119,7 @@ An image buffer is in fact, a **memory area** or **data structure** used in comp
 **Image Buffer {I}:**
 * Digital (or pixel) image
 * (row, col) indices
-* We can also use ($$x_{im}$$, $$y_{im}$$)
+* We can also use ($`x_{im}`$, $`y_{im}`$)
 * Origin in upper left
 
 ### Conversion Between Image Plane and Pixel Image Coordinates
