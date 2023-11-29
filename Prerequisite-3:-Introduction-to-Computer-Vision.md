@@ -138,7 +138,7 @@ $$x = (x_{im} – c_{x}) s_{x} \qquad x_{im} = x/s_{x} + c_{x} $$
 
 $$  y = (y_{im} – c_{y}) s_{y} \qquad  y_{im} = y/s_{y} + c_{y} $$
 
-Combining this equation with what we have learned from [Camera coordinate system conversion](https://github.com/madibabaiasl/modern-robotics-I-course-private/wiki/Introduction-to-Computer-Vision/_edit#perspective-projection-equation) we can write a direct transformation from camera coordinate system to the image buffer as bellow:
+Combining this equation with what we have learned from Camera coordinate system conversion at the beginning of this lesson, we can write a direct transformation from camera coordinate system to the image buffer as bellow:
 
 $$ x_{im} = (f / s_{x}) X/Z + c_{x} \qquad y_{im} = (f / s_{y}) Y/Z + c_{y}$$
 
