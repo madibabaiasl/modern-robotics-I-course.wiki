@@ -534,7 +534,7 @@ plt.show()
 ```
 Here is the original image and the result of the image after applying the filter in different directions:
 
-Note: The original image is from MATLAB toolbox example pictures, and I applied the filter to it.
+**Note:** The original image is from MATLAB toolbox example pictures, and I applied the filter to it.
 
 <figure>
 <p align="center">
@@ -545,16 +545,15 @@ Note: The original image is from MATLAB toolbox example pictures, and I applied 
 
 # Binary Image
 
-A binary image is an image that has only two possible values for each pixel, typically 0 (representing black) and 1 (representing white). This type of image is also sometimes referred to as a 1-bit image because each pixel is represented by a single bit.
+A binary image is an image that has only **two possible values** for each pixel, typically 0 (representing black) and 1 (representing white). This type of image is also sometimes referred to as a 1-bit image because each pixel is represented by a single bit.
 
-Binary images are often used in image processing tasks such as segmentation, object recognition, and morphological operations because of their simplicity. The process of converting a grayscale or color image to a binary image is called "binarization" or "thresholding". Here's how it's typically done:
+Binary images are often used in image processing tasks such as **segmentation**, **object recognition**, and **morphological** operations because of their simplicity. The process of converting a grayscale or color image to a binary image is called "binarization" or "thresholding". Here's how it's typically done:
 
-1. Choose a Threshold Value: If the image is grayscale, you select a threshold value between 0 and 255. Any pixel value above this threshold will be set to 1 (white), and any pixel value below this threshold will be set to 0 (black). There are different methods to choose the threshold value like adaptive thresholding and Otsu's thresholding, which can be more effective for images with varying lighting conditions.
+1. **Choose a Threshold Value:** If the image is grayscale, you select a threshold value between 0 and 255. Any pixel value above this threshold will be set to 1 (white), and any pixel value below this threshold will be set to 0 (black). There are different methods to choose the threshold value, like **adaptive thresholding** and **Otsu's thresholding**, which can be more effective for images with varying lighting conditions.
 
 For color images, it's common to first convert the image to grayscale and then apply thresholding.
 
-2. Apply the Threshold: Convert each pixel value based on the threshold.
-
+2. **Apply the Threshold:** Convert each pixel value based on the threshold.
 
 We're not delving deep into the details of thresholding techniques here; our focus is on learning how to implement them on images using the OpenCV library. The following Python code demonstrates the implementation of various thresholding methods on an image:
 
