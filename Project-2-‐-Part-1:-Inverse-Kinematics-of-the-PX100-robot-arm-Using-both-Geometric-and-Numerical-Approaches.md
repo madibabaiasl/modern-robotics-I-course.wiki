@@ -186,7 +186,7 @@ def geom_IK(self, Td):
     return [q1, q2, q3, q4]
 ```
 
-**Guide 2**. You also need to implement the **numerical solution**. Fill the missing lines in the following code and refer to the previously mentioned algorithm:
+**Guide 2**. You also need to implement the **numerical solution** using the Newton-Raphson algorithm given. Fill the missing lines in the following code and refer to the previously mentioned algorithm:
 
 ```python
 def num_IK(self, Tsd, InitGuess):
