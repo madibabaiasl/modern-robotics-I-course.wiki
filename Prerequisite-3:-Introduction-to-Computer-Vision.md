@@ -127,7 +127,7 @@ Suppose the pixel image has its central point (principal point) positioned at pi
 
 <figure>
 <p align="center">
-<img width="333" alt="Image Plane and Pixel Image Coordinates" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/0ebdfe84-71c2-4a74-bfb4-11d81c15e804">
+<img width="277" alt="Image Plane and Pixel Image Coordinates" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/0ebdfe84-71c2-4a74-bfb4-11d81c15e804">
 </p>
 </figure>
 
