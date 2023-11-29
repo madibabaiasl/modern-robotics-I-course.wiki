@@ -221,10 +221,6 @@ def num_IK(self, Tsd, InitGuess):
 
 def main():
     # Determine the desired end-effector transform
-    Td_home = np.array([[, , , ],
-                            [, , , ],
-                            [, , , ],
-                            [, , , ]]) # Home location
     Td_grasp = np.array([[,  ,  ,  ],
                     [,  ,  ,  ],
                     [,  ,  , ],
