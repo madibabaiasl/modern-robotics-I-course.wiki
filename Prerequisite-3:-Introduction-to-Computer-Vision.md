@@ -745,9 +745,7 @@ HSI stands for **Hue**, **Saturation**, and **Intensity**. It's a color space th
 </figure>
 
 * **Hue**: Represents the type of color (such as red, blue, or yellow) and is often represented as an angle on the color wheel (0° to 360°).
-
 * **Saturation**: Represents the vibrancy or purity of the color (0% is a shade of gray, and 100% is the full color).
-
 * **Intensity**: Represents the brightness or darkness of the color.
 
 To talk about the differences between two color spaces, RGB mixes color and luminance information in all three channels, while HSI and HSV separate the luminance (intensity or value) from the color information (hue and saturation), which is often beneficial for color-based image processing tasks. In fact, we can detect the colors without the intervention of the luminance or intensity in the image.
