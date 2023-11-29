@@ -60,11 +60,9 @@ The pinhole camera model, also known as the camera obscura, is a simple and fund
 # Perspective Projection Equation
 In this section according to the pinhole camera model we want to derive a simple equations describe projection of a scene point onto the image plane. To simplify the process and prevent an inverted image, we begin by considering the image plane as if it were positioned in front of the pinhole, with a distance equivalent to the focal length. Also We define the origin of the camera’s coordinate system at the pinhole (note – this is a 3D XYZ coordinate frame). According to the image bellow we can compute the 2D position of a 3D point in the camera coordinate system in our image plane:
 
-**These images is from the lecture slides**
-
 <figure>
 <p align="center">
-<img width="900" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/c1239a19-ed3a-44da-8325-ed550f300dd7">
+<img width="776" alt="Perspective Projection" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/88a13163-e15b-4641-8b9a-5182d7cdcc66">
 <figcaption> <p align="center"> Perspective Projection</figcaption> </p>
 </p>
 </figure>
