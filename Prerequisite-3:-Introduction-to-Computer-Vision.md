@@ -746,13 +746,13 @@ HSI stands for **Hue**, **Saturation**, and **Intensity**. It's a color space th
 
 * **Hue**: Represents the type of color (such as red, blue, or yellow) and is often represented as an angle on the color wheel (0° to 360°).
 
-* **Saturation**: Represents the vibrancy or purity of the color (0% is a shade of gray and 100% is the full color).
+* **Saturation**: Represents the vibrancy or purity of the color (0% is a shade of gray, and 100% is the full color).
 
 * **Intensity**: Represents the brightness or darkness of the color.
 
-To talk about the differences of two color spaces, RGB mixes color and luminance information in all three channels, while HSI and HSV separate the luminance (intensity or value) from the color information (hue and saturation), which is often beneficial for color-based image processing tasks. In fact we can detect the colors without the intervention of the luminance or intensity in the image.
+To talk about the differences between two color spaces, RGB mixes color and luminance information in all three channels, while HSI and HSV separate the luminance (intensity or value) from the color information (hue and saturation), which is often beneficial for color-based image processing tasks. In fact, we can detect the colors without the intervention of the luminance or intensity in the image.
 
-To theoretically perform the transformation from RGB to HSI, you may apply the following formulas which involves a transformation from a Cartesian coordinate system (RGB) to a cylindrical coordinate system (HSI):
+To theoretically perform the transformation from RGB to HSI, you may apply the following formulas, which involve a transformation from a Cartesian coordinate system (RGB) to a cylindrical coordinate system (HSI):
 
 For Intensity:
 
@@ -783,9 +783,9 @@ $$
 
 Although the theoretical formulas for converting RGB to HSV provide the mathematical basis for the transformation, in practice, we typically use a convenient function like `cv2.cvtColor(rgb_image, cv2.COLOR_BGR2HSV)` in OpenCV with Python to effortlessly perform the conversion.
 
-The HSV color space is utilized for tasks such as object detection and segmentation. To demonstrate this utility, the following code can be executed. It enables the identification of the H, S, and V values corresponding to a particular color on an object and facilitates its detection within a live video feed from your camera.
+The HSV color space is utilized for tasks such as **object detection** and **segmentation**. To demonstrate this utility, the following code can be executed. It enables the identification of the H, S, and V values corresponding to a particular color on an object and facilitates its detection within a live video feed from your camera.
 
-> **NOTE**:  After applying masks in HSV color space we can find and segment the object by detecting the contours. Contours can be understood as the curves joining all the continuous points along the boundary of an object that have the same color or intensity. They are a useful approach for shape analysis and object detection—particularly when dealing with binary images. The function `cv2.findContours` is a powerful tool in openCV, used primarily for shape analysis and object detection and recognition. It analyzes a binary image and extracts the contours of objects within it. For more information you can see openCV documentation for [Contours](https://docs.opencv.org/4.x/d4/d73/tutorial_py_contours_begin.html) and [contours hierarchy](https://docs.opencv.org/4.x/d9/d8b/tutorial_py_contours_hierarchy.html)
+> **NOTE**:  After applying masks in HSV color space, we can find and segment the object by detecting the contours. Contours can be understood as the curves joining all the continuous points along the boundary of an object that have the same color or intensity. They are a useful approach for shape analysis and object detection—particularly when dealing with binary images. The function `cv2.findContours` is a powerful tool in openCV, used primarily for shape analysis and object detection and recognition. It analyzes a binary image and extracts the contours of objects within it. For more information, you can see openCV documentation for [Contours](https://docs.opencv.org/4.x/d4/d73/tutorial_py_contours_begin.html) and [contours hierarchy](https://docs.opencv.org/4.x/d9/d8b/tutorial_py_contours_hierarchy.html)
 
 ```
 import cv2
@@ -874,7 +874,5 @@ while(True):
 # References
 
 * Richard Szeliski, [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/2ndEdition.htm)
-
 * [Introduction to computer vision](https://www.williamhoff.tech/intro-to-computer-vision) by Prof. William Hoff
-
 * [OpenCV documentation](https://docs.opencv.org/3.4/d6/d00/tutorial_py_root.html)
