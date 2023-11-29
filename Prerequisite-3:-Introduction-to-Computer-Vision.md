@@ -123,7 +123,7 @@ An image buffer is in fact, a **memory area** or **data structure** used in comp
 * Origin in upper left
 
 ### Conversion Between Image Plane and Pixel Image Coordinates
-Suppose the pixel image has its central point (principal point) positioned at pixel coordinates (cx, cy), with pixel spacing (size of pixels) measuring (sx, sy) in millimeters.
+Suppose the pixel image has its central point (principal point) positioned at pixel coordinates ($`c_x`$, $`c_y`$), with pixel spacing (size of pixels) measuring ($`s_x`$, $`s_y`$) in millimeters.
 
 <figure>
 <p align="center">
