@@ -474,13 +474,11 @@ $$
 \frac{\partial^2 f}{\partial x^2} \approx f(x+1) - 2f(x)  +f(x-1)
 $$
 
-Also, in the figure below, it shows how we can detect the edge in a smoothed step edge of a signal using the first and second derivatives
-
-**These images is from a webpage**
+Also, the figure below shows how we can detect the edge in a smoothed step edge of a signal using the first and second derivatives.
 
 <figure>
 <p align="center">
-<img width="500" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/14282c3b-6222-4478-81ce-b7e705ca7038"
+<img width="333" alt="detect the edge" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/39127e58-a953-4fb0-b2a0-cc84803555c1">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
