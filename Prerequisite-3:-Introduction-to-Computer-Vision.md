@@ -327,11 +327,11 @@ Where $I^{'} $ is the corrected image, $I_{max}$ is the maximum intensity value 
 </figure>
 
 ## Spatial (neighborhood) Filtering
-Spatial (neighborhood) filtering is a fundamental concept in image processing that involves manipulating the pixel values of an image based on their spatial locations. The goal of spatial filtering is to enhance or extract certain features or information from an image by applying a filter or kernel to the image's pixels and for doing that it consider the neighborhood pixels as well as the pixel itself.
+Spatial (neighborhood) filtering is a fundamental concept in image processing that involves manipulating the pixel values of an image based on their spatial locations. The goal of spatial filtering is to enhance or extract certain features or information from an image by applying a filter or kernel to the image's pixels, and for doing that it considers the neighborhood pixels as well as the pixel itself.
 
 <figure>
 <p align="center">
-<img width="500" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/27d4eef9-1a55-4cb1-a390-ac3aa914637c"
+<img width="416" alt="Spatial Filtering" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/5db4c5dc-f1ca-4b09-8294-4f4b23b066f2">
 <figcaption> <p Spatial Filtering </figcaption> </p>
 </p>
 </figure>
