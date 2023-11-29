@@ -76,7 +76,7 @@ The schematic of the robot arm in the home position is depicted in the figure be
 * Set $`q_{i+1} = q_i + J^\dagger_b(q_i){\mathcal{V}}_b`$.
 * Increment $`i`$.
 
-The numerical method relies on the **forward kinematics** (homogeneous transformation of the end-effector with respect to the base frame $`T_{sb}`$). This requires screw axes assignments and computing the exponential form of the transformation matrix that you have done before. Therefore you need to create the function that will convert a combination of a screw axis and joint angle to a homogeneous transformation matrix (exponentiation), as follows (**fill in the missing spaces**):
+The numerical method relies on the **forward kinematics** (homogeneous transformation of the end-effector with respect to the base frame $`T_{sb}`$). This requires screw axes assignments and computing the exponential form of the transformation matrix **that you have done before**. Therefore you need to create the function that will convert a combination of a screw axis and joint angle to a homogeneous transformation matrix (exponentiation), as follows (**fill in the missing spaces**):
 
 ```python
 def screw_axis_to_transformation_matrix(self, screw_axis, angle):
