@@ -373,7 +373,7 @@ As you can see in the pictures, we actually smooth the picture by averaging the 
 </p>
 </figure>
 
-You can try to make a filter with different sizes and apply it to an image using opencv in python using the code bellow. What is the effect of the kernel size is on the picture?
+You can try to make a filter with different sizes and apply it to an image using opencv in Python using the code bellow. What is the effect of the kernel size on the picture?
 
 > NOTE: If you don't have the OpenCV module already installed, you can easily install it using `pip install opencv-python` or from the Ubuntu repositories using `sudo apt install python3-opencv`.
 
@@ -401,16 +401,16 @@ cv2.destroyAllWindows()
 
 ```
 ## Gaussian Filter
-A Gaussian filter, also known as a Gaussian blur or Gaussian smoothing filter, is a type of filter used in image processing to perform smoothing or blurring operations on an image. Gaussian filter usually preferable to box filter because it is more versatile and suitable for tasks where you want to reduce noise while preserving image details and edges. It provides a more natural and visually pleasing blur compared to a box filter. You can observe the filter and its impact on image smoothing in the images below using the built in function in opencv using the provided code:
-
-**These images is from the lecture slides**
+A Gaussian filter, also known as a **Gaussian blur** or **Gaussian smoothing filter**, is a type of filter used in image processing to perform smoothing or blurring operations on an image. Gaussian filter is usually preferable to the box filter because it is more versatile and suitable for tasks where you want to reduce noise while preserving image details and edges. It provides a more natural and visually pleasing blur compared to a box filter. 
 
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/8607116a-4b50-417e-892c-727f962dda86"
+<img width="533" alt="Gaussian Filter" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/ba53e3bd-d15a-49f2-9ef5-eeb1e13fa47c">
 <figcaption> <p align="center"> Gaussian Filter </figcaption> </p>
 </p>
 </figure>
+
+You can observe the filter and its impact on image smoothing in the images below using the built-in function in OpenCV using the provided code:
 
 ```
 import cv2
