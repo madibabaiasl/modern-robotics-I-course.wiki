@@ -8,9 +8,9 @@ Computer vision is being used today in a wide variety of real-world applications
 * **Medical imaging:** Interpret and analyze medical images, such as X-rays, MRIs, and CT scans, to aid in diagnosis.
 * Automotive Safety
 
-<p align="center" width="50%">
-    <img width="40%" alt="machine-vision-intro-1" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/f4263036-76d1-432b-9919-b92054d93265"> 
-    <img width="40%" alt="machine-vision-intro-2" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/461bd6f5-9135-4a13-8426-e56e55a501f8">
+<p align="center" width="40%">
+    <img width="30%" alt="machine-vision-intro-1" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/f4263036-76d1-432b-9919-b92054d93265"> 
+    <img width="30%" alt="machine-vision-intro-2" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/461bd6f5-9135-4a13-8426-e56e55a501f8">
 </p>
 
 # Sensors and Image Formation
