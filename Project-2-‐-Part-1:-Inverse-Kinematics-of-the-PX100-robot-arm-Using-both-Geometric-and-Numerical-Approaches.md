@@ -277,7 +277,7 @@ if __name__ == '__main__':
 - Each group will give a **live demonstration** of their designed task. For part 1, you design the experiment with **no camera feedback**.
 - Be **prepared** for questions (both theoretical and implementation) during the presentation. 
 - Submit your code and a video of your experiment. 
-- **Important note:** In order for the inverse kinematics problem to have a solution and for the robot to operate safely, it is recommended that you design the location of objects within 70% of the reach/span (**recommend workspace**). See the link below for more information about the workspace:
+- **Important note:** In order for the inverse kinematics problem to have a solution and for the robot to operate safely, it is recommended that you design the location of objects within 70% of the reach/span (**recommend workspace**). See the link below for more information about the robot's workspace:
 
 https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications.html#workspace 
 
