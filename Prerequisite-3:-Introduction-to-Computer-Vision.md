@@ -332,7 +332,7 @@ Spatial (neighborhood) filtering is a fundamental concept in image processing th
 <figure>
 <p align="center">
 <img width="416" alt="Spatial Filtering" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/5db4c5dc-f1ca-4b09-8294-4f4b23b066f2">
-<figcaption> <p Spatial Filtering </figcaption> </p>
+<figcaption> <p align="center"> Spatial Filtering  </figcaption> </p>
 </p>
 </figure>
 
