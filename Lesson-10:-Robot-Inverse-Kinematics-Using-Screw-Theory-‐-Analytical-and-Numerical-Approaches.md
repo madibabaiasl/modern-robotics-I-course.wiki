@@ -246,7 +246,7 @@ $`T_{sd} = \begin{pmatrix}
 **Notes:**
 
 - Suppose $`L_1 = 2, L_2 = 1`$. 
-- You also have $`T_{sb}`$ from forward kinematics. 
+- You also have $`T_{sb}`$ from forward kinematics. You just need to evaluate it at the current guess in the for loop. 
 - The algorithm can be implemented by a simple _for_ loop. 
 - It is easy to set the convergence criteria as when the previous calculated angles are close enough to the current calculated joint angles. 
 - _pinv_ function calculates the pseudo-inverse in MATLAB.
