@@ -1,98 +1,105 @@
 # Computer Vision
+Computer vision is a multidisciplinary field of artificial intelligence (AI) and computer science that focuses on enabling computers to interpret and understand visual information from the world. Its primary goal is to teach machines to replicate and even surpass human vision capabilities. This involves extracting meaningful information from images or videos, allowing computers to make decisions, recognize objects, and understand their surroundings. Researchers in computer vision have been developing, in parallel, mathematical techniques for recovering the three-dimensional shape and appearance of objects in imagery. In the process of enabling computers to comprehend visual data, several essential phases come into play. These include elements like Image Acquisition, Image Pre-processing, Feature Extraction, Object Detection, and more, which we will talk more about them during this course.
 
-**Computer vision** is a multidisciplinary field of artificial intelligence (AI) and computer science that focuses on enabling computers to interpret and understand **visual information** from the world. Its primary goal is to teach machines to replicate and even surpass human vision capabilities. This involves extracting meaningful information from images or videos, allowing computers to make decisions, recognize objects, and understand their surroundings. Researchers in computer vision have been developing, in parallel, mathematical techniques for recovering the **three-dimensional** shape and appearance of objects in imagery. In the process of enabling computers to comprehend visual data, several essential phases come into play. These include elements like **Image Acquisition**, **Image Pre-processing**, **Feature Extraction**, **Object Detection**, and more, which we will talk more about them during this lesson.
+computer vision is being used today in a wide variety of real-world applications, which include:
+* Optical character recognition (OCR): Reading handwritten words and automatic number plate recognition.
+* Machine inspection: Parts inspection for quality assurance.
+* 3D model building (photogrammetry): The complete automatic generation of 3D models from aerial photos
+* Medical imaging: Interpret and analyze medical images, such as X-rays, MRIs, and CT scans, to aid in diagnosis.
+* Automotive safety
 
-Computer vision is being used today in a wide variety of **real-world applications**, which include:
-* **Optical character recognition (OCR):** Reading handwritten words and automatic number plate recognition.
-* **Machine inspection:** Parts inspection for quality assurance.
-* **3D model building (photogrammetry):** The complete automatic generation of 3D models from aerial photos
-* **Medical imaging:** Interpret and analyze medical images, such as X-rays, MRIs, and CT scans, to aid in diagnosis.
-* **Automotive Safety**
+**These images is from the referenced book**
 
 <p align="center" width="50%">
-    <img width="40%" alt="machine-vision-intro-1" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/ad49a1fa-824a-4e81-a405-f65f3d13af5c"> 
-    <img width="40%" alt="machine-vision-intro-2" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/bbdb9c9b-862b-4583-9bcd-b32db441608c">
+    <img width="40%" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/6a750d5c-7a44-45b4-adaf-82275fab070e"> 
+    <img width="40%" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/bf476a17-799e-42c3-98f1-9f84e8beff5b">
 </p>
 
-**Note:** The above images are from the referenced book. 
+# Sensors and Image Formation
+## Digital Images
+A digital image is a visual representation of an object, scene, or subject that has been captured, created, or processed in a digital format. For representing an image in computer systems, digital images stored as an array of numbers (discrete elements called pixels). These numbers stands as intensity (gray level, or each color band), range, X-ray absorption coefficient, and so on.
 
-## Sensors and Image Formation
-### Digital Images
-A **digital image** is a visual representation of an object, scene, or subject that has been captured, created, or processed in a digital format. For representing an image in computer systems, digital images are stored as an array of **numbers** (discrete elements called pixels). These numbers stand as **intensity** (gray level, or each color band), **range**, **X-ray absorption coefficient**, and so on.
+**this images is from the lecture slides**
 
 <figure>
 <p align="center">
-<img width="700" alt="digital-image" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/518e50ca-89e3-4886-b2c8-25d345c72ca0">
+<img width="700" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/cd14aaeb-bb2b-4582-a881-6448d702745b](https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/cd14aaeb-bb2b-4582-a881-6448d702745b">
 <figcaption> <p align="center"> Array of numbers for representing the image </figcaption> </p>
 </p>
 </figure>
 
-### Intensity Image Sensors
+## Intensity Image Sensors
 In any imaging system, three main elements are needed for the job to be done correctly:
-1. **Aperture**: An opening (or "pupil") to limit the amount of light and angle of incoming light.
-2. **Optical System**: Lenses that have the function of concentrating light from a specific point in a scene onto a single point in an image.
-3. **Imaging photosensitive surface**: Film or sensors, usually a plane that captures the received light.
+1. Aperture: An opening (or "pupil") to limit the amount of light, and angle of incoming light.
+2. Optical System: Lenses that have the function of concentrating light from a specific point in a scene onto a single point in an image.
+3. Imaging photosensitive surface: Film or sensors, usually a plane that captures the received light.
+
+**this images is from the lecture slides**
 
 <figure>
 <p align="center">
-<img width="533" alt="elements-of-imaging-device" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/1048a3b1-6246-4282-8f3f-54d56fc3a8cc">
+<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/23511d70-fe1a-46c0-9d22-487ac4812ba6">
 <figcaption> <p align="center"> Basic elements of an imaging device </figcaption> </p>
 </p>
 </figure>
 
-### Digital Camera
-A digital camera is an electronic device that captures and stores photographs and videos in a digital format. Unlike traditional film cameras, digital cameras use **image sensors** to convert light into digital data, which can be saved, displayed, and edited on various devices. There are different types of image sensors used in digital cameras like **CCD (Charge-Coupled Device)** and **CMOS (Complementary Metal-Oxide-Semiconductor)**. The figure below shows a CCD camera imaging a 3D scene where discrete cells convert **light energy** into **electrical charges**, which are represented as small numbers when input to a computer.
+## Digital Camera
+A digital camera is an electronic device that captures and stores photographs and videos in a digital format. Unlike traditional film cameras, digital cameras use image sensors to convert light into digital data, which can be saved, displayed, and edited on various devices. There are different types of image sensors used in digital cameras like CCD (Charge-Coupled Device) and CMOS (Complementary Metal-Oxide-Semiconductor). The figure bellow shows a CCD camera imaging a 3D scene, discrete cells convert light energy into electrical charges, which are represented as small numbers when input to a computer.
+
+**This images is from the book**
 
 <figure>
 <p align="center">
-<img width="600" alt="ccd camera imaging a vase" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/867fd69c-8391-4aac-82d5-56cfbaa5fe38">
+<img width="600" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/0138aedf-792a-4a5d-ae93-5ee8f3ffa335">
 <figcaption> <p align="center"> A CCD camera imaging a vase </figcaption> </p>
 </p>
 </figure>
 
-### Camera Pinhole Model
-The pinhole camera model, also known as the camera obscura, is a simple and fundamental concept in the field of optics and photography. The model serves as a theoretical basis for understanding **how images are formed in a camera**. The pinhole camera model describes the mathematical relationship between the coordinates of a point in three-dimensional space and its projection onto the image plane of an ideal pinhole camera, where the camera aperture is described as a point, and no lenses are used to focus light. The figure below presents this model:
+## Camera Pinhole Model
+The pinhole camera model, also known as the camera obscura, is a simple and fundamental concept in the field of optics and photography. The model serves as a theoretical basis for understanding how images are formed in a camera. The pinhole camera model describes the mathematical relationship between the coordinates of a point in three-dimensional space and its projection onto the image plane of an ideal pinhole camera, where the camera aperture is described as a point and no lenses are used to focus light. The figure bellow present this model:
+
+**This image is from wikipedia**
 
 <figure>
 <p align="center">
-<img width="514" alt="Camera Pinhole Model" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/e1276441-565e-4465-84a6-50c101ab8d34">
+<img width="514" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/cece3b24-f94e-470e-a21e-86c14a72ab55">
 <figcaption> <p align="center">Camera Pinhole Model </figcaption> </p>
 </p>
 </figure>
 
+# Perspective Projection Equation
+In this section according to the pinhole camera model we want to derive a simple equations describe projection of a scene point onto the image plane. To simplify the process and prevent an inverted image, we begin by considering the image plane as if it were positioned in front of the pinhole, with a distance equivalent to the focal length. Also We define the origin of the camera’s coordinate system at the pinhole (note – this is a 3D XYZ coordinate frame). According to the image bellow we can compute the 2D position of a 3D point in the camera coordinate system in our image plane:
 
-**Note:** This image is from Wikipedia
-
-### Perspective Projection Equation
-In this section, according to the pinhole camera model, we want to derive simple equations describing the projection of a scene point onto the image plane. To simplify the process and prevent an inverted image, we begin by considering the image plane as if it were positioned in front of the pinhole, with a distance equivalent to the focal length. Also, We define the origin of the camera’s coordinate system at the pinhole (note – this is a 3D XYZ coordinate frame). According to the image below, we can compute the 2D position of a 3D point in the camera coordinate system in our image plane:
+**These images is from the lecture slides**
 
 <figure>
 <p align="center">
-<img width="776" alt="Perspective Projection" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/3eae7c1f-4e2a-4a90-a93a-78cbc9382d3d">
+<img width="900" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/c1239a19-ed3a-44da-8325-ed550f300dd7">
 <figcaption> <p align="center"> Perspective Projection</figcaption> </p>
 </p>
 </figure>
 
-By a Similar Triangle for the 2D position of the point in the camera coordinate, we will have:
+By Similar Triangle for the 2D position of the point in the camera coordinate we will have:
+$$x= f.\frac{X}{Z}\qquad y = f.\frac{Y}{Z}$$
 
-$`x= f.\frac{X}{Z}\qquad y = f.\frac{Y}{Z}`$
-
-Also, here, we can compute the camera field of view, which is, in fact, a parameter related to the image plane size. The **field of view** (FOV) in a camera refers to the **extent of the observable world** that can be seen through the camera lens or sensor, and it is typically measured in degrees.
+Also here we can compute the camera field of view which is in fact a parameter related to the image plane size. The field of view (FOV) in a camera refers to the extent of the observable world that can be seen through the camera lens or sensor and it is typically measured in degrees.
 
 As shown in the picture, we can calculate the field of view (FOV) of the camera using the following simple method:
 
-$`\textrm{field of view} (\theta)  \rightarrow  \tan (\theta/2) = \frac{w/2}{f}`$
-
 <figure>
 <p align="center">
-<img width="691" alt="Camera Field of View" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/7f923375-9c7e-4477-93e5-4e23842be4a0">
+<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/aedc090d-b192-49cc-818d-3157873e2eb0">
 <figcaption> <p align="center"> Camera Field of View </figcaption> </p>
 </p>
 </figure>
 
-### Camera vs Image Plane Coordinate
+$$\textrm{field of view} (\theta)  \rightarrow  \tan (\theta/2) = \frac{w/2}{f}  $$
 
-<img align="right" width="500" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/4f83c99c-d31a-4d5a-9e91-bc01f198a2a4">
+## Camera vs Image Plane Coordinate
+
+**The images is from the lecture slides**
+
+<img align="right" width="500" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/e04691ca-ba57-47ff-9eee-f31023e8f2b7">
 
 **Camera Coordinate System {C}:**
 * A 3D coordinate system (X,Y,Z) – units say, in meters
@@ -109,15 +116,18 @@ $`\textrm{field of view} (\theta)  \rightarrow  \tan (\theta/2) = \frac{w/2}{f}`
 <br clear="right"/>
 
 
-### Image Buffer vs Image Plane
+## Image Buffer vs Image Plane
 An image buffer, is infact a memory area or data structure used in computer graphics and imaging to temporarily store and manipulate image data during the rendering or post-processing process. Overall, the image buffer facilitates the conversion from the image plane (measured in millimeters) to pixel coordinates. To have a comparison on Image Plane and Image Buffer:
+
+**The images is from the lecture slides**
 
 <figure>
 <p align="center">
-<img width="777" alt="Image plane and Image Buffer" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/951913dd-f17a-4f98-af32-3eb5b5950893">
+<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/25be4040-8a6f-4eec-beaa-33d2e48da044">
 <figcaption> <p align="center"> Image plane and Image Buffer </figcaption> </p>
 </p>
 </figure>
+
 
 **Image Plane {π}:**
 * The real image is formed on the CCD plane
@@ -135,7 +145,7 @@ Suppose the pixel image has its central point (principal point) positioned at pi
 
 <figure>
 <p align="center">
-<img width="430" alt="Image Plane and Pixel Image Coordinates" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/993bba65-b5f4-4a65-a348-413fa7923416">
+<img width="400" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/507a8068-d9a6-4643-a65a-c988950cda40">
 </p>
 </figure>
 
@@ -149,7 +159,7 @@ Combining this equation with what we have learned from [Camera coordinate system
 
 $$ x_{im} = (f / s_{x}) X/Z + c_{x} \qquad y_{im} = (f / s_{y}) Y/Z + c_{y}$$
 
-### Intrinsic Camera Matrix
+## Intrinsic Camera Matrix
 
 The intrinsic camera matrix, often referred to as the camera calibration matrix or simply the camera matrix, is a fundamental component in computer vision and computer graphics. It describes the intrinsic properties of a camera, which are necessary for the conversion of 3D world points into 2D image points. In this section we want to represent the direct transformation from camera coordinate system to the image buffer in the form of a matrix multiplication with the help of camera intrinsic matrix. We can project 3D points onto 2D with
 a matrix multiplication and treat the result as a 2D point in homogeneous coordinates. So we divide through by the last element as bellow:
@@ -273,10 +283,10 @@ f_yY/Z+c_y\\
 \end{split}$$
 
 
-## Complete Perspective Projection
+# Complete Perspective Projection
 The most complete form of a projection would be the Projection of a 3D point in the **world coordinate system** to a point in the **pixel image $(x_{im},y_{im})$**. We can find the equations for this type of projection with the help of Extrinsic Camera Matrix.
 
-### Extrinsic Camera Matrix
+## Extrinsic Camera Matrix
 The extrinsic camera matrix, often denoted as [R|t], represents the camera's pose in the world coordinate system. It describes the camera's orientation (rotation) and position (translation) with respect to the 3D world. 
 
 For Complete Perspective Projection first if 3D points are in **world coordinates**, we first need to transform them to **camera coordinate** by use of [homogeneous transformation matrix](https://github.com/madibabaiasl/modern-robotics-I-course-private/wiki/%5BArchived%5D-Lesson-5:-Pose-in-Robotics-(Homogeneous-Transformation-Matrices)#uses-of-homogeneous-transformation-matrices):
@@ -316,10 +326,10 @@ $$
 
 where K is the Camera intrinsic matrix and $M_{ext}$ is a 3*4 extrinsic camera matrix.
 
-## Image Filtering
+# Image Filtering
 Image filtering is a technique used in digital image processing to enhance or modify an image. It involves applying a certain mathematical operation to an image to highlight or suppress particular features or characteristics within the image. Filters can be applied for various purposes, including Noise Reduction, Sharpening, Blurring or Smoothing, Edge Detection, color enhancement, and etc.  we aim to provide a quick overview of different approaches and principles linked to the techniques used in image filtering.
 
-### Gray Level Transformation
+## Gray Level Transformation
 Gray level transformation involves changing the intensity levels of pixels in an image without changing its basic structure. It's a technique used to manipulate the contrast or brightness of an image. This process primarily involves changing the intensity values of pixels in a grayscale image with resopct to a predefined function or formula. It's often used to enhance image quality by adjusting the brightness or contrast levels. The function should define wisely to change the contrast and brightness in different range of the input pixels. There are different functions that can be use for this kinds of transformations and one of the most important ones named "Gamma Correction". Gamma correction is a common method for illumination enhancement and is defined as:
 
 $$
@@ -328,21 +338,21 @@ $$
 
 where $I^{'} $ is the corrected image, $I_{max}$ is the maximum intensity value of the original image, I is the original image, and $\gamma$ is the parameter. For different values of $\gamma$, the resulting image has different enhancement results, as shown in the figure [bellow](https://www.mdpi.com/1424-8220/21/3/845). When $\gamma < 1$, low-intensity pixels will be increased more than high-intensity pixels. When $\gamma > 1$, the opposite effect is generated. When $\gamma = 1$, the input and output intensities are equal.
 
+**The image is from the referenced paper**
+
 <figure>
 <p align="center">
-<img width="838" alt="example of gamma correction" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/727dbf5f-78c9-4fe0-a3b8-575090c469ee">
+<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/de565e28-05f8-40b5-a759-e1c92b52d71e"
 <figcaption> <p align="center"> An example of gamma correction, the enhanced images with different parameters γ. (a) Original image. (b) $\gamma=0.1$ (c)  $\gamma= 0.3$ (d) $\gamma= 0.8$ (e) $\gamma=1.2$ (f) $\gamma=1.5$ (g) The curve along with different parameters $\gamma$. </figcaption> </p>
 </p>
 </figure>
-
-**Note:** The image is from the referenced paper.
 
 ## Spatial (neighborhood) Filtering
 Spatial (neighborhood) filtering is a fundamental concept in image processing that involves manipulating the pixel values of an image based on their spatial locations. The goal of spatial filtering is to enhance or extract certain features or information from an image by applying a filter or kernel to the image's pixels and for doing that it consider the neighborhood pixels as well as the pixel itself.
 
 <figure>
 <p align="center">
-<img width="500" alt="Spatial Filtering" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/3a5c7f22-96f7-4723-919b-7fb357a1cb95">
+<img width="500" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/27d4eef9-1a55-4cb1-a390-ac3aa914637c"
 <figcaption> <p Spatial Filtering </figcaption> </p>
 </p>
 </figure>
@@ -368,9 +378,11 @@ $$
 
 The mask or kernel can be selected in different sizes and structures. For example, in the figure below, a 'Box-filter (average filter)' is applied to an image, comprising the original and resulting images. What happens to the picture?
 
+**The images is from a webpage**
+
 <figure>
 <p align="center">
-<img width="800" alt="Box-filter" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/d853a0d2-7138-4cbd-ae0b-400db494bd22">
+<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/7b3d3fde-d860-40a3-9187-707aa804dd52"
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
@@ -379,12 +391,10 @@ As you can see in the pictures, we actually smooth the picture by averaging the 
 
 <figure>
 <p align="center">
-<img width="494" alt="box filter example" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/eed16e07-dcb7-4f79-9223-27a6d1bc5280">
+<img width="500" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/5a5c76f6-f396-412c-8c7f-ce1bad02f100"
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
-
-**Note:** These images are from a webpage. 
 
 You can try to make a filter with different sizes and apply it to an image using opencv in python using the code bellow. What is the effect of the kernel size is on the picture?
 
@@ -413,12 +423,14 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 
 ```
-### Gaussian Filter
+## Gaussian Filter
 A Gaussian filter, also known as a Gaussian blur or Gaussian smoothing filter, is a type of filter used in image processing to perform smoothing or blurring operations on an image. Gaussian filter usually preferable to box filter because it is more versatile and suitable for tasks where you want to reduce noise while preserving image details and edges. It provides a more natural and visually pleasing blur compared to a box filter. You can observe the filter and its impact on image smoothing in the images below using the built in function in opencv using the provided code:
+
+**These images is from the lecture slides**
 
 <figure>
 <p align="center">
-<img width="702" alt="Gaussian Filter" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/c5e841b7-1951-4ad5-a14d-539dd9d7222f">
+<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/8607116a-4b50-417e-892c-727f962dda86"
 <figcaption> <p align="center"> Gaussian Filter </figcaption> </p>
 </p>
 </figure>
@@ -443,11 +455,12 @@ cv2.destroyAllWindows()
 
 ```
 
+
 **the original image is from example pictures of matlab tool box and I applied the filter on it**
 
 <figure>
 <p align="center">
-<img width="789" alt="Gaussian Filter example" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/38faaa70-8032-4d16-9e9a-78f393418894">
+<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/1f15b7d2-14f5-413f-9e15-1a7517283062"
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
@@ -460,9 +473,10 @@ To delineate, for example if you have a 1D image (for example a row of an image)
 
 * First derivative (can also do central difference):
 
+
 <figure>
 <p align="center">
-<img width="200" alt="First derivative" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/de5e86d5-3adc-4995-90cd-c64bad9a1e3e">
+<img width="200" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/c8aa2694-c3cd-4ede-9d96-c514a8942c50"
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
@@ -475,7 +489,7 @@ $$
 
 <figure>
 <p align="center">
-<img width="200" alt="Second derivative" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/45bd7127-b5e8-46a7-a959-4309ea4c129e">
+<img width="200" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/79e4f1ed-e5a6-4bf6-894e-e35ff9670ed3"
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
@@ -490,7 +504,7 @@ Also, in the figure below, it shows how we can detect the edge in a smoothed ste
 
 <figure>
 <p align="center">
-<img width="500" alt="detect the edge" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/0766ced0-af76-4017-8e0c-0dbc1690335d">
+<img width="500" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/14282c3b-6222-4478-81ce-b7e705ca7038"
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
@@ -501,12 +515,12 @@ There are many different kernels for edge detection in a 2D image, but the most 
 
 <figure>
 <p align="center">
-<img width="630" alt="Edge Operators" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/83012aa3-4b58-4aa1-9348-5ef10ea2d7e7">
+<img width="650" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/1a654c97-fc8b-4569-adaf-6d18eda884ae"
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
 
-You can apply the Sobel filter on different images using the code below:
+You can apply the Sobel filter on different images using the code bellow:
 
 ```
 import cv2
@@ -549,13 +563,12 @@ Here is the original image and the result of the image after applying the filter
 
 <figure>
 <p align="center">
-<img width="500" alt="edge operator example" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/5f65cf4d-fd89-48f9-b8a0-fd7c2cce6962">
+<img width="500" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/71a6dbe8-45b4-4ee6-8aed-4bdc111526d6"
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
 
-
-## Binary Image
+# Binary Image
 
 A binary image is an image that has only two possible values for each pixel, typically 0 (representing black) and 1 (representing white). This type of image is also sometimes referred to as a 1-bit image because each pixel is represented by a single bit.
 
@@ -608,16 +621,16 @@ The images bellow also shows the original image and the thresholded image using 
 
 <figure>
 <p align="center">
-<img width="789" alt="Binarization of a grayscale image-1" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/39b44290-08ba-4120-b3d5-f7cfab4b0593">
+<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/94e1dac4-3c3b-4d3c-976a-4d08d501faea"
 <figcaption> <p align="center"> Binarization of a grayscale image </figcaption> </p>
 </p>
 </figure>
 
-## Morphological Transformation
+# Morphological Transformation
 
 As you can see in the above image, although we have binarized the image, there is some noise in the coins. This noise could cause problems for us in the future if we want to detect the objects from the background. In this context, we want to discuss morphological transformations, which will assist us in addressing this issue. Morphological image transformations are techniques used in image processing based on the shape or morphology of features in an image. These transformations are particularly useful in the preprocessing and post-processing stages of image analysis, especially when dealing with binary images (images with two distinct values, typically representing "object" and "background"). The basic idea behind morphological operations is to probe an image with a simple, pre-defined shape (known as a structuring element), drawing conclusions on how this shape fits or misses the parts of the image.
 
-### Dilation
+## Dilation
 
 Dilation is one of the basic operations in the area of morphological image processing. It's used to gradually enlarge the boundaries of regions of foreground pixels (i.e., the white pixels, typically in binary images). Dilation is defined as:
 
@@ -628,7 +641,7 @@ $$
 
 <figure>
 <p align="center">
-<img width="800" alt="Dilation" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/1aec38c5-56f0-49cf-b375-67d85a81776b">
+<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/81b4c7a3-ab3f-4cde-b914-6e4bb54179ac"
 <figcaption> <p align="center"> Dilation </figcaption> </p>
 </p>
 </figure>
@@ -645,7 +658,7 @@ In other words, according to the image, for dilation we sweep S over B and every
 3. **Round Corners:** The corners of objects might get rounded depending on the shape of the structuring element.
 
 
-### Erosion
+## Erosion
 
 I contrast, erosion is also a fundamental morphological operation that is used to reduce or thin the features of an image. It is particularly useful when working with binary images, where the image is composed of foreground pixels (typically represented by 1s) and background pixels (typically represented by 0s). Erosion is defined as:
 
@@ -657,10 +670,11 @@ $$
 
 <figure>
 <p align="center">
-<img width="800" alt="Erosion" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/d7d37fe9-6dce-4c3b-971d-71b271ea4808">
+<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/a9951460-9e4c-4738-a7c6-88a20193b56e"
 <figcaption> <p align="center"> Erosion </figcaption> </p>
 </p>
 </figure>
+
 
 In other words, according to the image, for erosion we sweep S over B and everywhere S is completely contained in B, output a 1 at the origin of S.
 
@@ -734,7 +748,7 @@ You should be able to reduce the noise using a proper kernel size and applying c
 
 <figure>
 <p align="center">
-<img width="608" alt="Closing on a binary image" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/1ebc60eb-0fe9-4949-ba36-bf531b8f610b">
+<img width="600" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/16b64417-95ce-4968-a8a4-ed82c9a5e425"
 <figcaption> <p align="center"> Closing on a binary image </figcaption> </p>
 </p>
 </figure>
@@ -754,7 +768,7 @@ RGB stands for Red, Green, and Blue. It's an additive color model in which red, 
 
 <figure>
 <p align="center">
-<img width="750" alt="RGB color model" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/eee76438-de3a-45d9-8360-b80bc20ac2c0">
+<img width="750" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/3eebbc5a-35a7-43a9-8a08-2dc94360c2f4"
 <figcaption> <p align="center"> RGB color model </figcaption> </p>
 </p>
 </figure>
@@ -769,7 +783,7 @@ HSI stands for Hue, Saturation, and Intensity. It's a color space that separates
 
 <figure>
 <p align="center">
-<img width="750" alt="" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/a864cf94-ac3c-4bac-a953-ca0eb78e3751"
+<img width="750" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/5f4c3666-62e2-4c57-95fa-f9f108fc6d3e"
 <figcaption> <p align="center"> HSI color model </figcaption> </p>
 </p>
 </figure>
@@ -901,7 +915,7 @@ while(True):
     rgb_contours = cv2.drawContours(rgb, contours, -1, (0,255,0), 2)   
 ```
 
-### References
+# References
 
 * Richard Szeliski, [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/2ndEdition.htm)
 
