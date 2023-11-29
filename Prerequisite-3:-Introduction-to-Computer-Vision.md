@@ -720,24 +720,18 @@ You should be able to reduce the noise using a proper kernel size and applying t
 
 # Color Image
 
-A color image is a digital representation of an image that includes color information for each pixel. Unlike grayscale images which only contain intensity information, color images contain data that can be displayed in shades of colors. There are different color spaces used to represent the color in various applications such as image processing, computer graphics, and digital photography. Each color space represents colors in a unique way, serving different purposes and use cases. Here we want to talk more about RGB and HSI(HSV) color spaces.
+A color image is a digital representation of an image that includes color information for each pixel. Unlike grayscale images, which only contain intensity information, color images contain data that can be displayed in shades of colors. There are different **color spaces** used to represent the color in various applications such as image processing, computer graphics, and digital photography. Each color space represents colors in a unique way, serving different purposes and use cases. Here, we want to talk more about **RGB** and **HSI(HSV)** color spaces.
 
 ## RGB Color Space
 
-RGB stands for Red, Green, and Blue. It's an additive color model in which red, green, and blue light are added together in various ways to reproduce a broad array of colors. The main purpose of the RGB color model is for the sensing, representation, and display of images in electronic systems, such as televisions and computers. In the RGB color model, an image usually consists of colored pixels, each represented by 3 numbers (R, G, B). These numbers shows the respective intensities of the red, green, and blue elements.
-
-
-
-
-**The  image is from wikipedia**
+RGB stands for Red, Green, and Blue. It's an additive color model in which red, green, and blue lights are added together in various ways to reproduce a broad array of colors. The main purpose of the RGB color model is for the sensing, representation, and display of images in electronic systems, such as televisions and computers. In the RGB color model, an image usually consists of colored pixels, each represented by 3 numbers (R, G, B). These numbers show the respective intensities of the red, green, and blue elements.
 
 <figure>
 <p align="center">
-<img width="750" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/3eebbc5a-35a7-43a9-8a08-2dc94360c2f4"
+<img width="750" alt="RGB color model" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/363a1da9-c010-46df-b838-00060e2ff782">
 <figcaption> <p align="center"> RGB color model </figcaption> </p>
 </p>
 </figure>
-
 
 ## HSI Color Space
 
