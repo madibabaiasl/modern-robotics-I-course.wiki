@@ -182,8 +182,8 @@ def geom_IK(self, Td):
     q3 =  # Elbow angle
     q4 =  # Wrist angle
 
-    # Update angle message elements
-    self.angle_msg.cmd = [q1, q2, q3, q4]
+    # Return angles
+    return [q1, q2, q3, q4]
 ```
 
 **Guide 2**. You also need to implement the **numerical solution**. Fill the missing lines in the following code and refer to the previously mentioned algorithm:
