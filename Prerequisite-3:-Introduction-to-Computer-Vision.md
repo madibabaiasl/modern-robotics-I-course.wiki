@@ -341,7 +341,7 @@ According to the image to filter the image using this method we should operate a
 
 1. Begin with a filter or mask or "kernel", denoted as "w," which has dimensions of "m x n."
 
-2. Apply this filter to the image "f" which has dimensions of "M x N."
+2. Apply this filter to the image "f," which has dimensions of "M x N."
 
 3. Calculate the sum of products by multiplying the filter coefficients with the corresponding pixels under the filter.
 
@@ -349,7 +349,7 @@ According to the image to filter the image using this method we should operate a
 
 5. This process is also known as "cross-correlation," where the filter is moved across the image, and the operations are performed at each position.
 
-We can show the cross-correlation formula as bellow:
+We can show the cross-correlation formula as below:
 
 $$
 g(x,y) = \sum_{s=-m/2}^{s=m/2} \sum_{t=-n/2}^{t=n/2} w(s,t) f(x+s, y+t) = w(x, y)\otimes f(x, y)
@@ -357,11 +357,9 @@ $$
 
 The mask or kernel can be selected in different sizes and structures. For example, in the figure below, a 'Box-filter (average filter)' is applied to an image, comprising the original and resulting images. What happens to the picture?
 
-**The images is from a webpage**
-
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/7b3d3fde-d860-40a3-9187-707aa804dd52"
+<img width="533" alt="Box-filter" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/0379c814-08b8-4975-bafe-6a3003d312a6">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
