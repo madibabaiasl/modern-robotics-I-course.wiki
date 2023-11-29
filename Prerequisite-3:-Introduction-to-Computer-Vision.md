@@ -311,19 +311,17 @@ where K is the Camera intrinsic matrix and $M_{ext}$ is a $3 \times 4$ extrinsic
 Image filtering is a technique used in digital image processing to **enhance or modify** an image. It involves applying a certain **mathematical operation** to an image to highlight or suppress particular features or characteristics within the image. Filters can be applied for various purposes, including **Noise Reduction**, **Sharpening**, **Blurring** or **Smoothing**, **Edge Detection**, **color enhancement**, etc. I aim to provide a quick overview of different approaches and principles linked to the techniques used in image filtering.
 
 ## Gray Level Transformation
-Gray level transformation involves changing the intensity levels of pixels in an image without changing its basic structure. It's a technique used to manipulate the contrast or brightness of an image. This process primarily involves changing the intensity values of pixels in a grayscale image with resopct to a predefined function or formula. It's often used to enhance image quality by adjusting the brightness or contrast levels. The function should define wisely to change the contrast and brightness in different range of the input pixels. There are different functions that can be use for this kinds of transformations and one of the most important ones named "Gamma Correction". Gamma correction is a common method for illumination enhancement and is defined as:
+Gray-level transformation involves changing the intensity levels of pixels in an image without changing its basic structure. It's a technique used to manipulate the contrast or brightness of an image. This process primarily involves changing the intensity values of pixels in a grayscale image with respect to a predefined function or formula. It's often used to enhance image quality by adjusting the brightness or contrast levels. The function should be defined wisely to change the contrast and brightness in different ranges of the input pixels. There are different functions that can be used for these kinds of transformations, and one of the most important ones is named "Gamma Correction". **Gamma correction** is a common method for illumination enhancement and is defined as:
 
 $$
 I^{'} = I_{max}.(\frac{I}{I_{max}})^\gamma
 $$
 
-where $I^{'} $ is the corrected image, $I_{max}$ is the maximum intensity value of the original image, I is the original image, and $\gamma$ is the parameter. For different values of $\gamma$, the resulting image has different enhancement results, as shown in the figure [bellow](https://www.mdpi.com/1424-8220/21/3/845). When $\gamma < 1$, low-intensity pixels will be increased more than high-intensity pixels. When $\gamma > 1$, the opposite effect is generated. When $\gamma = 1$, the input and output intensities are equal.
-
-**The image is from the referenced paper**
+Where $I^{'} $ is the corrected image, $I_{max}$ is the maximum intensity value of the original image, I is the original image, and $\gamma$ is the parameter. For different values of $\gamma$, the resulting image has different enhancement results, as shown in the figure [below](https://www.mdpi.com/1424-8220/21/3/845). When $\gamma < 1$, low-intensity pixels will be increased more than high-intensity pixels. When $\gamma > 1$, the opposite effect is generated. When $\gamma = 1$, the input and output intensities are equal.
 
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/de565e28-05f8-40b5-a759-e1c92b52d71e"
+<img width="533" alt="An example of gamma correction" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/cbacaf22-06cb-4851-9a97-55003c7db2ce">
 <figcaption> <p align="center"> An example of gamma correction, the enhanced images with different parameters γ. (a) Original image. (b) $\gamma=0.1$ (c)  $\gamma= 0.3$ (d) $\gamma= 0.8$ (e) $\gamma=1.2$ (f) $\gamma=1.5$ (g) The curve along with different parameters $\gamma$. </figcaption> </p>
 </p>
 </figure>
