@@ -42,7 +42,7 @@ A **digital camera** is an electronic device that captures and stores photograph
 
 <figure>
 <p align="center">
-<img width="600" alt="ccd camera imaging a vase" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/d31b2c64-9273-4642-96ba-5d11c4a240d3">
+<img width="500" alt="ccd camera imaging a vase" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/d31b2c64-9273-4642-96ba-5d11c4a240d3">
 <figcaption> <p align="center"> A CCD camera imaging a vase </figcaption> </p>
 </p>
 </figure>
