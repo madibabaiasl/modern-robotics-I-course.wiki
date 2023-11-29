@@ -76,7 +76,7 @@ As shown in the picture, we can calculate the **field of view (FOV) of the camer
 
 <figure>
 <p align="center">
-<img width="691" alt="Camera Field of View" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/4a809680-ae0b-4cbc-9d26-9dea58885ed2">
+<img width="460" alt="Camera Field of View" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/4a809680-ae0b-4cbc-9d26-9dea58885ed2">
 <figcaption> <p align="center"> Camera Field of View </figcaption> </p>
 </p>
 </figure>
