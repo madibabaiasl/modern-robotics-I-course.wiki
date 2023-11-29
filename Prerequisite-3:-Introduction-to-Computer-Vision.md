@@ -534,11 +534,11 @@ plt.show()
 ```
 Here is the original image and the result of the image after applying the filter in different directions:
 
-**The original image is from matlab tool box example pictures and I apply the filter on it**
+Note: The original image is from MATLAB toolbox example pictures, and I applied the filter to it.
 
 <figure>
 <p align="center">
-<img width="500" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/71a6dbe8-45b4-4ee6-8aed-4bdc111526d6"
+<img width="416" alt="edge operator example" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/a924ef0a-0c20-46c9-a11b-fbb65e28db1d">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
