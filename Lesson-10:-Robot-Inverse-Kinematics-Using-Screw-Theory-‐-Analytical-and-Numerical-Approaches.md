@@ -246,7 +246,6 @@ $`T_{sd} = \begin{pmatrix}
 **Notes:**
 
 - Suppose $`L_1 = 2, L_2 = 1`$. 
-- You already have the space Jacobian for this arm from the previous class activity. Use that and convert it to the body Jacobian using the adjoint transformation.
 - You also have $`T_{sb}`$ from forward kinematics. 
 - The algorithm can be implemented by a simple _for_ loop. 
 - It is easy to set the convergence criteria as when the previous calculated angles are close enough to the current calculated joint angles. 
