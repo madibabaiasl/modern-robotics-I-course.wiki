@@ -485,14 +485,15 @@ Also, the figure below shows how we can detect the edge in a smoothed step edge 
 
 ### Edge Operators for 2D Images
 
-There are many different kernels for edge detection in a 2D image, but the most commonly used edge operators are the Sobel and Laplacian operators, as shown in the image below. The Sobel kernel applies the derivative in X and Y direction and Laplacian filter detects areas of rapid intensity change, such as edges. 
+There are many different kernels for edge detection in a 2D image, but the most commonly used edge operators are the **Sobel** and **Laplacian** operators, as shown in the image below. The Sobel kernel applies the derivative in the X and Y direction, and the Laplacian filter detects areas of rapid intensity change, such as edges. 
 
 <figure>
 <p align="center">
-<img width="650" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/1a654c97-fc8b-4569-adaf-6d18eda884ae"
+<img width="625" alt="Sobel and Laplacian operators" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/a3151cf1-b285-46a5-95b5-e7c66c7c3ff1">
 <figcaption> <p align="center">  </figcaption> </p>
 </p>
 </figure>
+
 
 You can apply the Sobel filter on different images using the code bellow:
 
