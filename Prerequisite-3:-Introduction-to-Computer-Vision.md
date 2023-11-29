@@ -264,14 +264,13 @@ f_yY/Z+c_y\\
 \end{pmatrix} 
 \end{split}$$
 
-
 # Complete Perspective Projection
-The most complete form of a projection would be the Projection of a 3D point in the **world coordinate system** to a point in the **pixel image $(x_{im},y_{im})$**. We can find the equations for this type of projection with the help of Extrinsic Camera Matrix.
+The most complete form of a projection would be the Projection of a 3D point in the **world coordinate system** to a point in the **pixel image $(x_{im},y_{im})$**. We can find the equations for this type of projection with the help of the **Extrinsic Camera Matrix**.
 
 ## Extrinsic Camera Matrix
 The extrinsic camera matrix, often denoted as [R|t], represents the camera's pose in the world coordinate system. It describes the camera's orientation (rotation) and position (translation) with respect to the 3D world. 
 
-For Complete Perspective Projection first if 3D points are in **world coordinates**, we first need to transform them to **camera coordinate** by use of [homogeneous transformation matrix](https://github.com/madibabaiasl/modern-robotics-I-course-private/wiki/%5BArchived%5D-Lesson-5:-Pose-in-Robotics-(Homogeneous-Transformation-Matrices)#uses-of-homogeneous-transformation-matrices):
+For Complete Perspective Projection first if 3D points are in **world coordinates**, we first need to transform them to **camera coordinate** by use of homogeneous transformation matrix:
 
 $$ ^C {P} = \prescript{C}{W}{H}. \prescript{W}{}{P}
 =\begin{pmatrix}
@@ -279,7 +278,7 @@ $$ ^C {P} = \prescript{C}{W}{H}. \prescript{W}{}{P}
 0   &   1\\
 \end{pmatrix} \prescript{W}{}{P} $$
 
-We can write this as an extrinsic camera matrix, that does the rotation and translation, then a projection from 3D to 2D.
+We can write this as an extrinsic camera matrix that does the rotation and translation, then a projection from 3D to 2D.
 
 $$
 M_{ext} = \left( \prescript{C}{W}{R} \quad \prescript{C}{}{t_{Worg}} \right) 
@@ -306,7 +305,7 @@ Z\\
 \end{pmatrix}}, \qquad   x_{img}=x_1/x_3, \quad y_{img} = x_2/x_3
 $$
 
-where K is the Camera intrinsic matrix and $M_{ext}$ is a 3*4 extrinsic camera matrix.
+where K is the Camera intrinsic matrix and $M_{ext}$ is a $3 \times 4$ extrinsic camera matrix.
 
 # Image Filtering
 Image filtering is a technique used in digital image processing to enhance or modify an image. It involves applying a certain mathematical operation to an image to highlight or suppress particular features or characteristics within the image. Filters can be applied for various purposes, including Noise Reduction, Sharpening, Blurring or Smoothing, Edge Detection, color enhancement, and etc.  we aim to provide a quick overview of different approaches and principles linked to the techniques used in image filtering.
