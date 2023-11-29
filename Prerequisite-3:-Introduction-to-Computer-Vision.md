@@ -619,7 +619,7 @@ $$
 </p>
 </figure>
 
-In other words, according to the image, for dilation we sweep S over B and everywhere the origin of S touches a 1, "OR" S with the result image.
+In other words, according to the image, for dilation, we sweep S over B, and everywhere the origin of S touches a 1, "OR" S with the resulting image.
 
 **Effects of Dilation:**
 
@@ -629,26 +629,22 @@ In other words, according to the image, for dilation we sweep S over B and every
 
 3. **Round Corners:** The corners of objects might get rounded depending on the shape of the structuring element.
 
-
 ## Erosion
 
-I contrast, erosion is also a fundamental morphological operation that is used to reduce or thin the features of an image. It is particularly useful when working with binary images, where the image is composed of foreground pixels (typically represented by 1s) and background pixels (typically represented by 0s). Erosion is defined as:
-
+In contrast, erosion is also a fundamental morphological operation that is used to reduce or thin the features of an image. It is particularly useful when working with **binary images**, where the image is composed of foreground pixels (typically represented by 1s) and background pixels (typically represented by 0s). Erosion is defined as:
 
 $$
 B \ominus S = \left( b|b+s \in B, \forall s \in S \right)
 $$ 
 
-
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/a9951460-9e4c-4738-a7c6-88a20193b56e"
+<img width="519" alt="Erosion" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/44aae645-5d04-48ac-abff-33110f55eb4a">
 <figcaption> <p align="center"> Erosion </figcaption> </p>
 </p>
 </figure>
 
-
-In other words, according to the image, for erosion we sweep S over B and everywhere S is completely contained in B, output a 1 at the origin of S.
+In other words, according to the image, for erosion, we sweep S over B, and everywhere S is completely contained in B, output a 1 at the origin of S.
 
 **Effects of Erosion:**
 
