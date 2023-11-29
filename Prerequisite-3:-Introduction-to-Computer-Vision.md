@@ -588,14 +588,13 @@ for i in range(4):
 plt.tight_layout()
 plt.show()
 ```
-The images bellow also shows the original image and the thresholded image using these methods:
+The images below also show the original image and the thresholded image using these methods:
 
-
-**The original image is from matlab tool box example pictures and I apply the filter on it**
+Note: The original image is from MATLAB toolbox example pictures, and I applied the filter on it.
 
 <figure>
 <p align="center">
-<img width="800" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/94e1dac4-3c3b-4d3c-976a-4d08d501faea"
+<img width="800" alt="Binarization of a grayscale image-1" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/c31505ee-97a4-4f68-87a0-30a2addeb528">
 <figcaption> <p align="center"> Binarization of a grayscale image </figcaption> </p>
 </p>
 </figure>
