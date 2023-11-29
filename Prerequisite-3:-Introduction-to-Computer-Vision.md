@@ -735,14 +735,11 @@ RGB stands for Red, Green, and Blue. It's an additive color model in which red, 
 
 ## HSI Color Space
 
-HSI stands for Hue, Saturation, and Intensity. It's a color space that separates image luminance (or intensity) from color information (hue and saturation). This is useful because it allows for more intuitive control over color adjustments and is closer to how humans perceive color. Based on the image below, observing the RGB cube from another perspective provides us with an alternative method for representing color in an image. HSV is also similar to HSI but differs in the representation of the third component. V in HSV stands for Value (Brightness) and Represents the brightness of the color. Value differs from intensity in that it represents the brightness relative to the color's own brightness, not the total light intensity.
-
-
-**The image is from a webpage**
+HSI stands for **Hue**, **Saturation**, and **Intensity**. It's a color space that separates image luminance (or intensity) from color information (hue and saturation). This is useful because it allows for more intuitive control over color adjustments and is closer to how humans perceive color. Based on the image below, observing the RGB cube from another perspective provides us with an alternative method for representing color in an image. HSV is also similar to HSI but differs in the representation of the third component. V in HSV stands for **Value** (Brightness) and Represents the brightness of the color. Value differs from intensity in that it represents the brightness relative to the color's own brightness, not the total light intensity.
 
 <figure>
 <p align="center">
-<img width="750" alt="" src="https://github.com/madibabaiasl/modern-robotics-I-course-private/assets/83370141/5f4c3666-62e2-4c57-95fa-f9f108fc6d3e"
+<img width="625" alt="HSI color model" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/50c2b26a-03ee-4689-9119-bba4a3c5a45b">
 <figcaption> <p align="center"> HSI color model </figcaption> </p>
 </p>
 </figure>
