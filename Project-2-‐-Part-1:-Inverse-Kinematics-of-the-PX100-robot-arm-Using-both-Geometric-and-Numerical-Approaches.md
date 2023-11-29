@@ -133,7 +133,7 @@ def twist_vector_from_twist_matrix(self, twist_matrix):
     return np.concatenate((w, v))
 ```
 
-**Guide 4**. In the **numerical algorithm**, you need to compute the **body jacobian** of the robot iteratively. Let's create a jacobian function that takes in the arm angles and gives out the body jacobian. You can also refer to the robot documentation to get the parameters you need (https://www.trossenrobotics.com/docs/interbotix_xsarms/specifications/px100.html). Use your knowledge of screw theory to write down the expression for the Jacobian (you already have the space Jacobian, use that to compute the body version):
+**Guide 4**. In the **numerical algorithm**, you need to compute the **body jacobian** of the robot iteratively. Let's create a jacobian function that takes in the arm angles and gives out the body jacobian. You can also refer to the robot documentation to get the parameters you need (https://www.trossenrobotics.com/docs/interbotix_xsarms/specifications/px100.html). Use your knowledge of screw theory to write down the expression for the Jacobian (you already **have the space Jacobian**, use that to compute the body version):
 
 ```python
 def body_jacobian(self, angles):
