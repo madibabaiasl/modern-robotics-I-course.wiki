@@ -37,7 +37,7 @@ singles:
     torque_enable: true
 ```
 
-After that, create a **new script** called px100_IK_ex2.py (or any appropriate name you choose). In this script, develop a **main function** and a **special class** for **inverse kinematics**. I called this class as ourAPI. The code below gives you a template to start this:
+After that, create a **new script** called px100_IK_ex.py (or any appropriate name you choose). In this script, develop a **main function** and a **special class** for **inverse kinematics**. I called this class as ourAPI. The code below gives you a template to start this:
 
 ```python
 from interbotix_xs_modules.xs_robot.arm import InterbotixManipulatorXS
