@@ -206,11 +206,10 @@ def num_IK(self, Tsd, InitGuess):
 
         # Check if you're done and update initial guess
         if(np.linalg.norm(abs(NewGuess-InitGuess)) <= 0.001):
-            self.angle_msg.cmd = 
-            return None
+            return [NewGuess[0], NewGuess[1], NewGuess[2], NewGuess[3]] 
         else:
             InitGuess = NewGuess
-    return None
+    print('Numerical solution failed!!')
 ```
 
 ## Main creation
