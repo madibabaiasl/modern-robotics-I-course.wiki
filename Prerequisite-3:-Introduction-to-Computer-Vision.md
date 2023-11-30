@@ -503,7 +503,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Read the image
-image = cv2.imread('/home/kamiab/Pictures/Screenshots/29.png',  cv2.IMREAD_GRAYSCALE)
+image = cv2.imread('path/name.png',  cv2.IMREAD_GRAYSCALE)
 
 # Check if the image was loaded
 if image is None:
@@ -562,7 +562,7 @@ import cv2
 import matplotlib.pyplot as plt
 
 # Read the image in grayscale
-image = cv2.imread('/home/kamiab/Pictures/Screenshots/31.png', cv2.IMREAD_GRAYSCALE)
+image = cv2.imread('path/name.png', cv2.IMREAD_GRAYSCALE)
 
 # Simple Binary Thresholding - you can change the threshold value experimentally
 _, binary = cv2.threshold(image, 100, 255, cv2.THRESH_BINARY)
@@ -682,7 +682,7 @@ import numpy as np
 from matplotlib import pyplot as plt
 
 # Read the image in grayscale
-image = cv2.imread('/home/kamiab/Pictures/Screenshots/31.png', cv2.IMREAD_GRAYSCALE)
+image = cv2.imread('path/name.png', cv2.IMREAD_GRAYSCALE)
 
 # Check if image is loaded properly
 if image is None:
