@@ -8,34 +8,7 @@ The guides below will help you implement this part of the project faster. Rememb
 
 ## Setup and helper functions
 
-**Guide 1**. Change the yaml file content to 'position' mode. Change the robot settings by copying the following to the yaml file:
-
-```yaml
-groups:
-  arm:
-    operating_mode: position
-    profile_type: time
-    profile_velocity: 2000
-    profile_acceleration: 300
-    torque_enable: true
-
-singles:
-  waist:
-    operating_mode: position
-    torque_enable: true
-  shoulder:
-    operating_mode: position
-    torque_enable: true
-  elbow:
-    operating_mode: position
-    torque_enable: true
-  wrist_angle:
-    operating_mode: position
-    torque_enable: true
-  gripper:
-    operating_mode: pwm
-    torque_enable: true
-```
+**Guide 1**. Change the yaml file content to 'position' mode.
 
 After that, create a **new script** called px100_IK_ex.py (or any appropriate name you choose). In this script, develop a **main function** and a **special class** for **inverse kinematics**. I called this class as ourAPI. The code below gives you a template to start this:
 
