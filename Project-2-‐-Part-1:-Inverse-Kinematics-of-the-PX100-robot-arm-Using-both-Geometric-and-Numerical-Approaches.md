@@ -225,7 +225,7 @@ def main():
     
     # Go to throwing position and throw
     joint_positions = my_api.geom_IK(Td_release) # Geometric inverse kinematics
-    #joint_positions = my_api.num_IK(Td_grasp, np.array([0.0, 0.0, 0.0, 0.0])) # Numeric inverse kinematics
+    #joint_positions = my_api.num_IK(Td_release, np.array([0.0, 0.0, 0.0, 0.0])) # Numeric inverse kinematics
     bot.arm.set_joint_positions(joint_positions) # Set positions
     bot.gripper.release(2.0) # Release
     
