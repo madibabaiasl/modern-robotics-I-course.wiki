@@ -143,7 +143,7 @@ def geom_IK(self, Td):
     # Calculate some intermediate variables
     r = 
     c = 
-    epsi = 
+    sai = 
     phi = 
     gamma = 
     alpha = 
