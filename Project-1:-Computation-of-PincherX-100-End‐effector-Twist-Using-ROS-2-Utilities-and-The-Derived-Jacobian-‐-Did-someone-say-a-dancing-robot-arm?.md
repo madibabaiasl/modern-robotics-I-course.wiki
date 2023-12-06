@@ -18,7 +18,7 @@ https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/7ec759
 
 ## Part 1: Yaml file manipulation and package creation
 
-**Step 1.** Before writing down your code, we need to alter the yaml file that includes the control package settings, as we need to modify the joint operation modes from **position to velocity** in order to send velocity commands to the robot joints. Navigate to the following directory: **/interbotix_xsarm_control/config**, then search for the modes.yaml file. You will need to remove the original content and replace it with the following code.
+**Step 1.** Before writing down your code, we need to alter the yaml file that includes the control package settings, as we need to modify the joint operation modes from **position to velocity** in order to send velocity commands to the robot joints. Navigate to the control directory, then search for the modes.yaml file. You will need to remove the original content and replace it with the following code.
 
 ```yaml
 groups:
@@ -30,20 +30,8 @@ groups:
     torque_enable: true
 
 singles:
-  waist:
-    operating_mode: velocity
-    torque_enable: true
-  shoulder:
-    operating_mode: velocity
-    torque_enable: true
-  elbow:
-    operating_mode: velocity
-    torque_enable: true
-  wrist_angle:
-    operating_mode: velocity
-    torque_enable: true
   gripper:
-    operating_mode: pwm
+    operating_mode: PWM
     torque_enable: true
 ```
 
