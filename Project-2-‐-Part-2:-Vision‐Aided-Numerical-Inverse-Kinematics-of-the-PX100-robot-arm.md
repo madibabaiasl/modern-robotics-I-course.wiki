@@ -63,7 +63,6 @@ AprilTags are a type of **fiducial marker system** designed for computer vision 
 <figure>
 <p align="center">
 <img width="300" alt="Apriltag" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/3ff7259f-bd16-44c7-88c2-105a6a958035">
-<figcaption> <p align="center"> Image plane and Image Buffer </figcaption> </p>
 </p>
 </figure>
 
