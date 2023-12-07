@@ -83,7 +83,7 @@ The image processing techniques associated with AprilTags are designed to detect
 
 <figure>
 <p align="center">
-<img width="300" alt="Image Preprocessing" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/3f92dbbb-772e-4d1b-af47-ad51081fc547">
+<img width="400" alt="Image Preprocessing" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/3f92dbbb-772e-4d1b-af47-ad51081fc547">
 </p>
 </figure>
 
