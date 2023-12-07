@@ -87,7 +87,7 @@ The image processing techniques associated with AprilTags are designed to detect
 </p>
 </figure>
 
-3. **Edge Detection:** AprilTags are characterized by black and white square patterns, and edge detection algorithms are commonly used to identify the boundaries of these patterns. Edges are points in the image where there is a significant change in intensity, and detecting them helps outline the contours of the tags. See an example of Edge detection [**HERE**](https://learnopencv.com/edge-detection-using-opencv/). 
+3. **Edge Detection:** AprilTags are characterized by black and white square patterns, and edge detection algorithms are commonly used to identify the boundaries of these patterns. Edges are points in the image where there is a significant change in intensity, and detecting them helps outline the contours of the tags.
 
 ![pg3-edge-detection](https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/a26af393-babb-4493-8e55-1d7dc0508379)
 
