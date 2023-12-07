@@ -131,7 +131,7 @@ The image processing techniques associated with AprilTags are designed to detect
 
 The combination of these image processing techniques allows for robust and real-time detection of AprilTags, making them suitable for various computer vision applications. The efficiency of the algorithms is one of the reasons AprilTags are popular in robotics, augmented reality, and other fields.
 
-## Setup and Inverse Kinematics Library
+## Vision-aided Inverse Kinematics Code Guides
 
 **Guide 1**. By now and for part 1, your should have changed the yaml file content to 'position' mode, if you have not done so, change the robot settings by copying the following to the yaml file:
 
