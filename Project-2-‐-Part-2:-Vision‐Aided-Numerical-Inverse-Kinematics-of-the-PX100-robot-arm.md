@@ -103,7 +103,7 @@ The image processing techniques associated with AprilTags are designed to detect
 
 <figure>
 <p align="center">
-<img width="300" alt="Segmentation" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/8e1b93a7-4b8b-4bcb-90a3-d2afc55895cc">
+<img width="300" alt="Segmentation" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/cce9add0-e33b-47fb-ae28-84a56a220f35">
 </p>
 </figure>
 
