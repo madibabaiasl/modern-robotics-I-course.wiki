@@ -15,7 +15,7 @@ A **digital image** is a visual representation of an object, scene, or subject t
 
 ### Camera vs Image Plane Coordinate
 
-<img align="right" width="333" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/f7b6ed48-157a-4aac-9963-dbbe170c9f51">
+<img align="right" width="450" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/f7b6ed48-157a-4aac-9963-dbbe170c9f51">
 
 **Camera Coordinate System {C}:**
 * A 3D coordinate system (X,Y,Z) – units, say, in meters
