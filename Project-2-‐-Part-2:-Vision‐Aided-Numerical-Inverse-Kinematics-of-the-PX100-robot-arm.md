@@ -111,7 +111,7 @@ The image processing techniques associated with AprilTags are designed to detect
 
 <figure>
 <p align="center">
-<img width="500" alt="Binary Thresholding" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/abaf4a7f-2274-4d65-b781-d98aa9641171">
+<img width="600" alt="Binary Thresholding" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/abaf4a7f-2274-4d65-b781-d98aa9641171">
 </p>
 </figure>
 
