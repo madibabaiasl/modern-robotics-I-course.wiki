@@ -36,7 +36,7 @@ An image buffer is, in fact, a memory area or data structure used in computer gr
 
 <figure>
 <p align="center">
-<img width="777" alt="Image plane and Image Buffer" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/2300fcc9-3b1e-47a6-bbd6-2e934d677f27">
+<img width="518" alt="Image plane and Image Buffer" src="https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/2300fcc9-3b1e-47a6-bbd6-2e934d677f27">
 <figcaption> <p align="center"> Image plane and Image Buffer </figcaption> </p>
 </p>
 </figure>
