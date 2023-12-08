@@ -199,7 +199,7 @@ You also have the **inverse kinematics script** from part 1, which we will use f
 
 ```python
 from interbotix_perception_modules.armtag import InterbotixArmTagInterface
-from interbotix_perception_modules.point cloud import InterbotixPointCloudInterface
+from interbotix_perception_modules.pointcloud import InterbotixPointCloudInterface
 from interbotix_xs_modules.xs_robot.arm import InterbotixManipulatorXS
 from IK import ourAPI
 import numpy as np
