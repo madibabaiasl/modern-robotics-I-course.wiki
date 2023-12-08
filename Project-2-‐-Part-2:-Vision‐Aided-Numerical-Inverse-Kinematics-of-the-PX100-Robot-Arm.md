@@ -142,7 +142,7 @@ The combination of these image processing techniques allows for robust and real-
 
 ## Physical Setup and Running the Perception Pipeline
 
-First, you need to make the **physical setup** ready. To begin, construct your stand and fasten the RealSense camera onto the 1/4-inch screw located at the top. Subsequently, position the stand in your designated workspace and manipulate the goose-neck or ball/socket joint to orient the camera towards your tabletop. Then, arrange your target objects in a way that they are clearly visible in the camera's view. Here is my setup (for your reference):
+First, you need to make the **physical setup** ready. To begin, construct your stand and fasten the RealSense camera onto the 1/4-inch screw located at the top. Subsequently, position the stand in your designated workspace and manipulate the goose-neck or ball/socket joint to orient the camera towards your tabletop. Then, arrange your target objects and the robot in a way that they are clearly visible in the camera's view. Here is my setup (for your reference):
 
 <figure>
 <p align="center">
