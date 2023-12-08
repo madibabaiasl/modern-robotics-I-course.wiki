@@ -324,6 +324,8 @@ if __name__ == '__main__':
 
 ## Possible Challenges
 
+
+
 ## References
 
 * Richard Szeliski, [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/2ndEdition.htm)
