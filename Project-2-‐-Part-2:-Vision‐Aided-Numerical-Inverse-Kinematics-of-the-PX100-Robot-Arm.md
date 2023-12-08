@@ -204,7 +204,7 @@ from interbotix_xs_modules.xs_robot.arm import InterbotixManipulatorXS
 from IK import ourAPI
 import numpy as np
 from math import atan2, sin, cos, pi
-# I used this for creating delay in my experiment. If you do not need it do not use it. 
+# You can use the time library if you ever need to make some delay. For example: time.sleep(3) 
 import time
 ```
 
