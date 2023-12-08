@@ -61,7 +61,7 @@ An image buffer is, in fact, a memory area or data structure used in computer gr
 * We can also use ($`x_{im}`$, $`y_{im}`$)
 * Origin in upper left
 
-### AprilTag technology
+### AprilTag Technology
 
 AprilTags are a type of **fiducial marker system** designed for computer vision applications. They are often used for **pose estimation** and **camera calibration**. Here's a basic overview of how AprilTags work:
 
@@ -83,7 +83,7 @@ AprilTags are a type of **fiducial marker system** designed for computer vision 
 
 6. **Applications:** AprilTags find applications in various fields, including robotics, augmented reality, camera calibration, and object tracking. They are lightweight, easy to detect, and computationally efficient, making them suitable for real-time applications.
 
-### AprilTag image processing steps
+### AprilTag Image Processing Steps
 The image processing techniques associated with AprilTags are designed to detect, identify, and estimate the pose (position and orientation) of the tags within a camera's field of view. Here are the key steps involved in the image processing pipeline for AprilTag detection:
 
 1. **Image Acquisition:** The process begins with capturing images or video frames using a camera. The images are then processed to identify AprilTags within the scene. 
