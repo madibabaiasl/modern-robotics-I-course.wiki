@@ -201,9 +201,11 @@ You also have the **inverse kinematics script** from part 1, which we will use f
 from interbotix_perception_modules.armtag import InterbotixArmTagInterface
 from interbotix_perception_modules.point cloud import InterbotixPointCloudInterface
 from interbotix_xs_modules.xs_robot.arm import InterbotixManipulatorXS
-from px100_IK_ex import ourAPI
+from IK import ourAPI
 import numpy as np
 from math import atan2, sin, cos, pi
+# I used this for creating delay in my experiment. If you do not need it do not use it. 
+import time
 ```
 
 **Guide 3**. We now need to define some constants required for the vision module operation as well as the standard homogeneous transformation for the basket (or any object based on your design) pose. Remember that the vision module needs to define a number of reference frames: the **camera's reference frame** (the vision module references the 3D coordinate data with respect to the camera's optical center), the **arm tag reference frame** (the frame of the AprilTag attached to the robot arm, which is captured by the camera in the very beginning to determine where the end-effector stands from the camera's optical center), and finally the **robot's base frame** (which is required to reference everything with respect to the robot's base frame instead of the camera's optical center). This can be done as follows:
