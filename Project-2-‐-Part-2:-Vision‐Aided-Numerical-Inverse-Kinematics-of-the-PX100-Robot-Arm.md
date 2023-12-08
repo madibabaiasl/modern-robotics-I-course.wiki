@@ -278,7 +278,7 @@ def main():
 
 **Guide 9**. Now, it is time to write down our mission planner. We need to loop over the clusters/cubes one at a time and do the following in order:
 1. Determine the cube's (x,y) coordinate and add a **slight offset** to the **z coordinate** to avoid pushing the cube away while approaching.
-2. Adjust the end-effector orientation so that its **x-axis is perfectly aligned with the horizontal axis** (in other words, the end-effector frame should point forward). The end-effector frame pitch angle is left open-ended with no particular constraint; however, it could be chosen so as to avoid singular poses and make it perfectly aligned with the rest of the arm. This can be done by further rotating the arm about the moving frame by an angle $`\theta`$, where $`\theta`$ could be computed as follows: $`\theta = atan2(x,y)`$, where x, and y are the detected cluster position x and y coordinates. 
+2. Adjust the end-effector orientation so that its **x-axis is perfectly aligned with the horizontal axis** (in other words, the end-effector frame should point forward). The first joint (waist) should be rotated by the angle $`\theta`$, where $`\theta`$ could be computed as follows: $`\theta = atan2(x,y)`$, where x, and y are the detected cluster position x and y coordinates. This will make sure that the end-effector is oriented towards the object. 
 3. The end-effector will go down to hold the cube and then grasp it.
 4. The end-effector will go back to the original slightly higher position to avoid hitting other cubes on its way to the basket.
 ```python
