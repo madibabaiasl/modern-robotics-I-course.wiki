@@ -168,6 +168,9 @@ At this point, you should see a **pointcloud** version of your tabletop with the
 
 **NOTE:** If you save your configurations after tuning them, these settings will also be saved in a YAML file named 'filter_params.yaml' in the perception directory.
 
+To understand how to create a perception pipeline, you can follow the link below:
+https://industrial-training-master.readthedocs.io/en/melodic/_source/session5/Building-a-Perception-Pipeline.html
+
 Now, let's go ahead and **implement our own code** for cluster detection using the camera and picking and placing by solving the numerical inverse kinematics of the arm at the **desired poses detected by the camera**.  
 
 ## Vision-aided Inverse Kinematics Code Guides
