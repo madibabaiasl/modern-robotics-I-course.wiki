@@ -83,7 +83,7 @@ AprilTags are a type of **fiducial marker system** designed for computer vision 
 
 6. **Applications:** AprilTags find applications in various fields, including robotics, augmented reality, camera calibration, and object tracking. They are lightweight, easy to detect, and computationally efficient, making them suitable for real-time applications.
 
-### AprilTag Image Processing Steps
+#### AprilTag Image Processing Steps
 The image processing techniques associated with AprilTags are designed to detect, identify, and estimate the pose (position and orientation) of the tags within a camera's field of view. Here are the key steps involved in the image processing pipeline for AprilTag detection:
 
 1. **Image Acquisition:** The process begins with capturing images or video frames using a camera. The images are then processed to identify AprilTags within the scene. 
