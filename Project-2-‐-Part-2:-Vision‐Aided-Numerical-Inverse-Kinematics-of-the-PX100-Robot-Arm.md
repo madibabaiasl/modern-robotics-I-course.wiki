@@ -350,8 +350,8 @@ boxes and class probabilities directly, making it efficient for real-time applic
 
 **Faster R-CNN (Region-based Convolutional Neural Network):**
 
-        - Task: Object Detection
-        - Description: Faster R-CNN introduced region proposal networks to generate potential bounding box proposals. It is widely used for accurate object detection.
+- Task: Object Detection
+- Description: Faster R-CNN introduced region proposal networks to generate potential bounding box proposals. It is widely used for accurate object detection.
 
 3.    SSD (Single Shot Multibox Detector):
         Task: Object Detection
