@@ -318,11 +318,13 @@ if __name__ == '__main__':
 
 ## Guidelines for Project 2 - Part 2
 
-- Each group will give a **live demonstration** of their designed task. For part 1, you design the experiment with **no camera feedback**.
+- Each group will give a **live demonstration** of their designed task.
 - Be **prepared** for questions (both theoretical and implementation) during the presentation. 
-- Submit your code and a video of your experiment. 
+- Submit **your code** and a **video** of your designed experiment. 
 
-# References
+## Possible Challenges
+
+## References
 
 * Richard Szeliski, [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/2ndEdition.htm)
 * [Introduction to computer vision](https://www.williamhoff.tech/intro-to-computer-vision) by Prof. William Hoff
