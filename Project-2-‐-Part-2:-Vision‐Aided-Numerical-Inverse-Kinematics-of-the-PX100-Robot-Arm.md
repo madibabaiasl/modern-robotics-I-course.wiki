@@ -272,7 +272,7 @@ def main():
 
 **Guide 8**. Create **bounds for the RGB values of the clusters**. The camera would surely pick **unwanted objects** such as wires, stains, etc., as clusters (you can verify this by running your code in debug mode and seeing the variables for clusters on the left-hand side where you will see that there are other clusters than the object that you intend to pick up). Therefore, we need to consider only **some colors**. In this example, we use a blue cube and, therefore, pick **RGB thresholds** for different shades of blue. You repeat this for other colors of clusters in your scene.
 
-Note: The clusters have a color property; you can see those by putting a breakpoint after the above code and looking at the cluster variables on the left-hand side to see their RGB values. Those can also give you an idea of the color space that the camera is seeing. 
+**Note: The clusters have a color property; you can see those by putting a breakpoint after the above code and looking at the cluster variables on the left-hand side to see their RGB values. Those can also give you an idea of the color space that the camera is seeing.**
 
 ```python
 # Create a blue color bound
