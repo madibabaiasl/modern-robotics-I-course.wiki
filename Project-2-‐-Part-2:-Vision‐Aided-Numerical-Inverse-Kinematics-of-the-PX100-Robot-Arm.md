@@ -329,6 +329,49 @@ if __name__ == '__main__':
 ## Possible Challenges
 
 
+## More on Image Processing: Deep Learning
+So far, we have handled the Apriltag processing by using conventional approaches. These conventional approaches rely on some handcrafted features by experts. However, as will become apparent in your trials, handcrafted features often produce errors when the environment slightly changes. Slight changes in light intensity might affect the color thresholding, leading to identification of wrong cubes. The camera will not be able to perfectly capture the clusters if you're sitting in a dark room. Deep neural networks can automatically learn hierarchical representations and features from raw data. This allows them to adapt to the inherent complexity and variability in images, potentially uncovering intricate patterns that may be challenging for manual feature engineering. This is why modern literature relies heavily on deep learning techniques. The detection problem is basically treated as an optimization problem, where engineers feed huge amounts of examples (called training datasets) to a neural network. The neural network uses these training examples to learn new features that are hard to handcraft. One good example is the Yolo (You only look once) pipeline, which can be trained to detect virtually any object, including cars, pedestrians, animals and so on (https://github.com/ultralytics/ultralytics). In fact Yolo itself has so many versions, where each version surpasses its predecessor in accuracy and speed. Several other pipelines are used for different applications, such as:
+1. YOLO (You Only Look Once):
+        Task: Object Detection
+        Description: YOLO is known for its real-time object detection capabilities. It divides an image into a grid and predicts bounding boxes and class probabilities directly, making it efficient for real-time applications.
+
+2. Faster R-CNN (Region-based Convolutional Neural Network):
+        Task: Object Detection
+        Description: Faster R-CNN introduced region proposal networks to generate potential bounding box proposals. It is widely used for accurate object detection.
+
+3.    SSD (Single Shot Multibox Detector):
+        Task: Object Detection
+        Description: Similar to YOLO, SSD is designed for real-time object detection. It predicts bounding boxes and class probabilities at multiple scales, providing a good balance between speed and accuracy.
+
+4.   Mask R-CNN:
+        Task: Instance Segmentation
+        Description: An extension of Faster R-CNN, Mask R-CNN adds an additional branch for predicting segmentation masks alongside bounding boxes and class probabilities. It is widely used for detailed instance segmentation tasks.
+
+5.    U-Net:
+        Task: Image Segmentation
+        Description: U-Net is commonly used for biomedical image segmentation. Its architecture includes a contracting path, a bottleneck, and an expansive path, allowing it to capture fine details in segmented images.
+
+6.    DeepLab:
+        Task: Semantic Segmentation
+        Description: DeepLab employs atrous convolutions and dilated convolutions to capture multi-scale context information, making it effective for semantic segmentation tasks.
+
+7.    CycleGAN:
+        Task: Image-to-Image Translation
+        Description: CycleGAN is a type of Generative Adversarial Network (GAN) that can learn mappings between different image domains without paired data. It has been used for tasks like style transfer and domain adaptation.
+
+8.    StyleGAN:
+        Task: Image Generation
+        Description: StyleGAN is a GAN architecture designed for generating high-quality and diverse images. It has been notably used for generating realistic faces.
+
+9.    DeepDream:
+        Task: Image Synthesis
+        Description: While not a pipeline for a specific task, DeepDream is known for its ability to generate artistic and hallucinogenic images by enhancing patterns and features in existing images using neural networks.
+
+10.    RetinaNet:
+        Task: Object Detection
+        Description: RetinaNet addresses the problem of class imbalance in object detection by introducing a focal loss. It achieves high accuracy by focusing on hard-to-classify examples.
+
+These are just a few examples, and there are many more architectures and pipelines designed for various image processing tasks. The choice of a specific pipeline depends on the requirements of the task at hand, such as speed, accuracy, and the nature of the data.
 
 ## References
 
