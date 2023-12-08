@@ -13,7 +13,7 @@ In this project, we are going to merge the **numerical inverse kinematics** modu
 The camera that we will use is the **Intel D415 RealSense Depth Camera**, which features 1920x1080 resolution at 30fps with a 65° × 40° field of view and an ideal range of 0.5m to 3m. Using the stereo vision technology and the infrared sensor will help us to estimate the 3D structure of the scene. For more information you can see [Robot Sensors](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-1:-Introduction#robot-sensors) or the [Intel® RealSense™ website](https://www.intelrealsense.com/depth-camera-d415/).
 
 ### Digital Images
-A **digital image** is a visual representation of an object, scene, or subject that has been captured, created, or processed in a digital format. For representing an image in computer systems, digital images are stored as an **array of numbers** (discrete elements called **pixels**). These numbers stand as intensity (gray level, or each color band), range, X-ray absorption coefficient, and so on.
+A **digital image** is a visual representation of an object, scene, or subject that has been captured, created, or processed in a digital format. For representing an image in computer systems, digital images are stored as an **array of numbers** (discrete elements called **pixels**). These numbers stand as **intensity** (gray level, or each color band), range, X-ray absorption coefficient, and so on.
 
 <figure>
 <p align="center">
