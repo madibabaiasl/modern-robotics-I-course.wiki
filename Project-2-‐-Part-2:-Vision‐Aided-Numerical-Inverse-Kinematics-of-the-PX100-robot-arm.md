@@ -6,7 +6,7 @@ If you are curious about what my implementation looks like, here is my **not-so-
 
 https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/dbfa5d6d-3387-4738-ab39-dfd48a006c5d
 
-## Introduction
+## Introduction and Some Useful Theory
 
 In this project, we are going to merge the **numerical inverse kinematics** module that we developed before with the robot's perception package to create a **vision-aided inverse kinematics mission planner**. The **depth camera** will first capture the **Apriltag** attached to the robot's arm to help ROS figure out the homogeneous transformation of the robot's base frame relative to the camera and vice versa. This will help convert the camera's depth readings of scene objects to homogeneous transformations with respect to the robot's base. Later, the inverse kinematics module will map these transformations to **joint angle set-points** to make the robot catch and release these objects. You will be introduced to some image processing basics here to give you an intuition of what's going on behind the scenes (but we cannot go into a lot of details as machine vision needs a whole semester for its own).
 
