@@ -65,9 +65,9 @@ An image buffer is, in fact, a memory area or data structure used in computer gr
 
 AprilTags are a type of **fiducial marker system** designed for computer vision applications. They are often used for **pose estimation** and **camera calibration**. Here's a basic overview of how AprilTags work:
 
-1. **Design of Tags:** AprilTags consist of black squares on a white background, arranged in a specific pattern. The design is such that it allows for easy detection and identification by computer vision algorithms. Each tag has a **unique ID** encoded in the pattern.
+**Design of Tags:** AprilTags consist of black squares on a white background, arranged in a specific pattern. The design is such that it allows for easy detection and identification by computer vision algorithms. Each tag has a **unique ID** encoded in the pattern.
 
-2. **Detection:** The detection process involves capturing an image or video frame using a camera and then applying image processing techniques to identify and locate the AprilTags in the scene. The distinctive pattern of the tags makes them stand out, and the algorithm can identify the boundaries and corners of the tags.
+**Detection:** The detection process involves capturing an image or video frame using a camera and then applying image processing techniques to identify and locate the AprilTags in the scene. The distinctive pattern of the tags makes them stand out, and the algorithm can identify the boundaries and corners of the tags.
 
 <figure>
 <p align="center">
@@ -75,13 +75,13 @@ AprilTags are a type of **fiducial marker system** designed for computer vision 
 </p>
 </figure>
 
-3. **Pose Estimation:** Once a tag is detected, the next step is to **estimate its pose**, which includes its **position and orientation** in 3D space relative to the camera. This process is crucial for tasks such as augmented reality, robot navigation, and other applications where understanding the object's position is essential.
+**Pose Estimation:** Once a tag is detected, the next step is to **estimate its pose**, which includes its **position and orientation** in 3D space relative to the camera. This process is crucial for tasks such as augmented reality, robot navigation, and other applications where understanding the object's position is essential.
 
-4. **Decoding ID:** The unique ID encoded in the tag's pattern is then decoded. This ID helps to **distinguish between different tags**. Knowing the ID allows the system to associate specific information or actions with each detected tag.
+**Decoding ID:** The unique ID encoded in the tag's pattern is then decoded. This ID helps to **distinguish between different tags**. Knowing the ID allows the system to associate specific information or actions with each detected tag.
 
-5. **Calibration:** AprilTags are often used for camera calibration. By accurately determining the pose of the tags in the camera's field of view, the camera's intrinsic parameters (such as focal length, distortion coefficients, etc.) can be calibrated. This calibration is essential for accurate measurements and reconstructions.
+**Calibration:** AprilTags are often used for camera calibration. By accurately determining the pose of the tags in the camera's field of view, the camera's intrinsic parameters (such as focal length, distortion coefficients, etc.) can be calibrated. This calibration is essential for accurate measurements and reconstructions.
 
-6. **Applications:** AprilTags find applications in various fields, including robotics, augmented reality, camera calibration, and object tracking. They are lightweight, easy to detect, and computationally efficient, making them suitable for real-time applications.
+**Applications:** AprilTags find applications in various fields, including robotics, augmented reality, camera calibration, and object tracking. They are lightweight, easy to detect, and computationally efficient, making them suitable for real-time applications.
 
 #### AprilTag Image Processing Steps
 The image processing techniques associated with AprilTags are designed to detect, identify, and estimate the pose (position and orientation) of the tags within a camera's field of view. Here are the key steps involved in the image processing pipeline for AprilTag detection:
