@@ -319,7 +319,7 @@ if __name__ == '__main__':
 ## Guidelines for Project 2 - Part 2
 
 - Each group will give a **live demonstration** of their designed task.
-- Be **prepared** for questions (both theoretical and implementation) during the presentation. 
+- Be **prepared** for questions (both simulation and implementation) during the presentation. 
 - Submit **your code** and a **video** (both RViz and implementation) of your designed experiment. 
 
 ## Possible Challenges
