@@ -220,7 +220,7 @@ ARM_BASE_FRAME = f'{ROBOT_NAME}/base_link'
 Td_release = np.array([[],
                     [],
                     [],
-                    []]) # Basket (or the appropriate object in your design) end-effector transformation
+                    []]) # Basket (or the appropriate object in your design) end-effector transformation. I designed it to be constant, you can design it as an object. 
 ```
 
 **Guide 4**. We now have all the global variables and dependencies that we need to design our **mission planner**; it is time to create our main function and start to create a **robot object**, a **cloud interface object** (for 3D point cloud and depth data generation), an **arm tag interface object** (for AprilTag identification), and an **inverse kinematics object**:
