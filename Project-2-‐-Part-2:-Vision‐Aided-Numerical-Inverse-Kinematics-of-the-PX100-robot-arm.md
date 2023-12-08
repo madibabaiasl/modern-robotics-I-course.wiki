@@ -1,6 +1,16 @@
+## Objectives
+- Substituting the desired pose designed in part 1 with the **calculated cluster positions** from **camera feedback**
+- Designing an experiment where you will use the **camera feedback** and the **numerical inverse kinematics** from part 1 to do something  
+
+If you are curious about what my implementation looks like, here is my **not-so-creative-only-for-quick-testing** experiment (this is just for the blue cube):
+
+https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/dbfa5d6d-3387-4738-ab39-dfd48a006c5d
+
 ## Introduction
 
 In this project, we are going to merge the **numerical inverse kinematics** module that we developed before with the robot's perception package to create a **vision-aided inverse kinematics mission planner**. The **depth camera** will first capture the **Apriltag** attached to the robot's arm to help ROS figure out the homogeneous transformation of the robot's base frame relative to the camera and vice versa. This will help convert the camera's depth readings of scene objects to homogeneous transformations with respect to the robot's base. Later, the inverse kinematics module will map these transformations to **joint angle set-points** to make the robot catch and release these objects. You will be introduced to some image processing basics here to give you an intuition of what's going on behind the scenes (but we cannot go into a lot of details as machine vision needs a whole semester for its own).
+
+The camera that we will use is the Intel D415 RealSense Depth Camera, which features 1920x1080 resolution at 30fps with a 65° × 40° field of view and an ideal range of 0.5m to 3m. Using the stereo vision technology and the infrared sensor will help us to estimate the 3D structure of the scene. For more information you can see [Robot Sensors](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-1:-Introduction#robot-sensors) or the [Intel® RealSense™ website](https://www.intelrealsense.com/depth-camera-d415/).
 
 ### Sensors and Image Formation
 #### Digital Images
@@ -130,6 +140,30 @@ The image processing techniques associated with AprilTags are designed to detect
 10. **Calibration:** If camera calibration is part of the application, the detected AprilTag poses are used to calibrate the camera's intrinsic parameters.
 
 The combination of these image processing techniques allows for robust and real-time detection of AprilTags, making them suitable for various computer vision applications. The efficiency of the algorithms is one of the reasons AprilTags are popular in robotics, augmented reality, and other fields.
+
+## Physical Setup and Running the Perception Pipeline
+
+First, you need to make the **physical setup** ready. To begin, construct your stand and fasten the RealSense camera onto the 1/4-inch screw located at the top. Subsequently, position the stand in your designated workspace and manipulate the goose-neck or ball/socket joint to orient the camera towards your tabletop. Then, arrange your target objects in a way that they are clearly visible in the camera's view.
+
+**NOTE:** Choose objects that can fit into the robot's gripper and avoid reflective ones, as they may disrupt the depth camera's ability to detect them using infrared light. Also, the scene cannot have direct sunlight present for the same reason.
+
+For the robot to detect the position of each object and pick them, first, it is necessary for us to know the position of the camera relative to the arm. We can do this by manually measuring the offset between the camera's color optical frame and the robot's _'base_link'_. However, using this method is extremely **time-consuming** and prone to errors. Instead, we utilize the [apriltag_ros](https://github.com/Interbotix/apriltag_ros/tree/ros2-port) ROS 2 package to determine the transformation of the AprilTag visual fiducial marker on the arm's end-effector relative to the camera's color optical frame. Afterward, the transformation from the camera's color optical frame to the arm's _'base_link'_ frame is computed and then published as a static transform.
+
+To run the perception pipeline, run the following launch command in a terminal:
+
+```
+ros2 launch interbotix_xsarm_perception xsarm_perception.launch.py robot_model:=px100 use_armtag_tuner_gui:=true use_pointcloud_tuner_gui:=true 
+```
+
+Here, you can play around with the GUI a bit to get familiar with the perception pipeline (we will code everything and will not use the GUI, but it is good to get familiar with it). The first opened window is `use_armtag_tuner_gui:=true`, which will open up a Graphical User Interface (GUI) that will allow you to figure out where the position of the arm is with respect to the camera. In the Armtag tuner GUI, you can see a field named "num samples." This can vary from 1 to 10, with 10 indicating the highest level of accuracy. When you press the 'snap pose' button, the system will capture the specified quantity of images as defined in the **num samples** setting. The AprilTag algorithm will then run on each of the images, probably producing slightly different poses for the AprilTag's location relative to the camera. Finally, the program behind the GUI will average all those poses to hopefully obtain the most accurate position. As you can see in the GUI message the snapped pose represents the transform from the 'camera_optical_frame' frame to the 'px_100/base_link' frame. 
+
+**NOTE:** This pose will be saved to a YAML file in the perception directory named 'static_transform.yaml' after ROS is shut down. And if you do not change the setup configuration of the camera and the robot, you can always use this static transformation. 
+
+At this point, you should see a **pointcloud** version of your tabletop with the objects on it. The second GUI applies some filters on the image in a way that all the objects are clear in our image. This GUI obtains the raw point cloud from our depth camera and applies several filters to it in a manner that makes the objects (clusters) visible. This GUI contains several sections for **filtering** the point cloud. The description for each of these sections is provided in the GUI windows, and you can also see [this guide](https://github.com/Interbotix/interbotix_ros_toolboxes/tree/rolling/interbotix_perception_toolbox/interbotix_perception_modules#gui-options) for how to go about doing this. In general, this GUI will employ a mathematical model to identify the plane on which the objects are positioned. Then, it applies a Radius Outlier Removal filter to omit 'noisy' points in the point cloud.
+
+**NOTE:** If you save your configurations after tuning them, these settings will also be saved in a YAML file named 'filter_params.yaml' in the perception directory.
+
+Now, let's go ahead and **implement our own code** for cluster detection using the camera and picking and placing by solving the numerical inverse kinematics of the arm at the **desired poses detected by the camera**.  
 
 ## Vision-aided Inverse Kinematics Code Guides
 
@@ -277,3 +311,14 @@ if __name__ == '__main__':
     main()
 ```
 
+## Guidelines for Project 2 - Part 2
+
+- Each group will give a **live demonstration** of their designed task. For part 1, you design the experiment with **no camera feedback**.
+- Be **prepared** for questions (both theoretical and implementation) during the presentation. 
+- Submit your code and a video of your experiment. 
+
+# References
+
+* Richard Szeliski, [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/2ndEdition.htm)
+* [Introduction to computer vision](https://www.williamhoff.tech/intro-to-computer-vision) by Prof. William Hoff
+* [OpenCV documentation](https://docs.opencv.org/3.4/d6/d00/tutorial_py_root.html)
