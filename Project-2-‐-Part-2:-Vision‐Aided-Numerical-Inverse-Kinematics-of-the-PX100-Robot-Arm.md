@@ -353,37 +353,45 @@ boxes and class probabilities directly, making it efficient for real-time applic
 - Task: Object Detection
 - Description: Faster R-CNN introduced region proposal networks to generate potential bounding box proposals. It is widely used for accurate object detection.
 
-3.    SSD (Single Shot Multibox Detector):
-        Task: Object Detection
-        Description: Similar to YOLO, SSD is designed for real-time object detection. It predicts bounding boxes and class probabilities at multiple scales, providing a good balance between speed and accuracy.
+**SSD (Single Shot Multibox Detector):**
 
-4.   Mask R-CNN:
-        Task: Instance Segmentation
-        Description: An extension of Faster R-CNN, Mask R-CNN adds an additional branch for predicting segmentation masks alongside bounding boxes and class probabilities. It is widely used for detailed instance segmentation tasks.
+- Task: Object Detection
+- Description: Similar to YOLO, SSD is designed for real-time object detection. It predicts bounding boxes and class probabilities at multiple scales, providing a good balance between speed and accuracy.
 
-5.    U-Net:
-        Task: Image Segmentation
-        Description: U-Net is commonly used for biomedical image segmentation. Its architecture includes a contracting path, a bottleneck, and an expansive path, allowing it to capture fine details in segmented images.
+**Mask R-CNN:**
 
-6.    DeepLab:
-        Task: Semantic Segmentation
-        Description: DeepLab employs atrous convolutions and dilated convolutions to capture multi-scale context information, making it effective for semantic segmentation tasks.
+- Task: Instance Segmentation
+- Description: An extension of Faster R-CNN, Mask R-CNN adds an additional branch for predicting segmentation masks alongside bounding boxes and class probabilities. It is widely used for detailed instance segmentation tasks.
 
-7.    CycleGAN:
-        Task: Image-to-Image Translation
-        Description: CycleGAN is a type of Generative Adversarial Network (GAN) that can learn mappings between different image domains without paired data. It has been used for tasks like style transfer and domain adaptation.
+**U-Net:**
 
-8.    StyleGAN:
-        Task: Image Generation
-        Description: StyleGAN is a GAN architecture designed for generating high-quality and diverse images. It has been notably used for generating realistic faces.
+- Task: Image Segmentation
+- Description: U-Net is commonly used for biomedical image segmentation. Its architecture includes a contracting path, a bottleneck, and an expansive path, allowing it to capture fine details in segmented images.
 
-9.    DeepDream:
-        Task: Image Synthesis
-        Description: While not a pipeline for a specific task, DeepDream is known for its ability to generate artistic and hallucinogenic images by enhancing patterns and features in existing images using neural networks.
+**DeepLab:**
 
-10.    RetinaNet:
-        Task: Object Detection
-        Description: RetinaNet addresses the problem of class imbalance in object detection by introducing a focal loss. It achieves high accuracy by focusing on hard-to-classify examples.
+- Task: Semantic Segmentation
+- Description: DeepLab employs atrous convolutions and dilated convolutions to capture multi-scale context information, making it effective for semantic segmentation tasks.
+
+**CycleGAN**:
+
+- Task: Image-to-Image Translation
+- Description: CycleGAN is a type of Generative Adversarial Network (GAN) that can learn mappings between different image domains without paired data. It has been used for tasks like style transfer and domain adaptation.
+
+**StyleGAN:**
+
+- Task: Image Generation
+- Description: StyleGAN is a GAN architecture designed for generating high-quality and diverse images. It has been notably used for generating realistic faces.
+
+**DeepDream:**
+
+- Task: Image Synthesis
+- Description: While not a pipeline for a specific task, DeepDream is known for its ability to generate artistic and hallucinogenic images by enhancing patterns and features in existing images using neural networks.
+
+**RetinaNet:**
+
+- Task: Object Detection
+- Description: RetinaNet addresses the problem of class imbalance in object detection by introducing a focal loss. It achieves high accuracy by focusing on hard-to-classify examples.
 
 These are just a few examples, and there are many more architectures and pipelines designed for various image processing tasks. The choice of a specific pipeline depends on the requirements of the task at hand, such as speed, accuracy, and the nature of the data.
 
