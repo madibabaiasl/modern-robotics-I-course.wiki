@@ -329,3 +329,5 @@ if __name__ == '__main__':
 * Richard Szeliski, [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/2ndEdition.htm)
 * [Introduction to computer vision](https://www.williamhoff.tech/intro-to-computer-vision) by Prof. William Hoff
 * [OpenCV documentation](https://docs.opencv.org/3.4/d6/d00/tutorial_py_root.html)
+
+Good luck
