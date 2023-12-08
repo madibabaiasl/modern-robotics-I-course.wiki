@@ -8,7 +8,7 @@ https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/dbfa5d6d
 
 ## Introduction and Some Useful Theory
 
-In this project, we are going to merge the **numerical inverse kinematics** module that we developed before with the robot's perception package to create a **vision-aided inverse kinematics mission planner**. The **depth camera** will first capture the **Apriltag** attached to the robot's arm to help ROS figure out the homogeneous transformation of the robot's base frame relative to the camera and vice versa. This will help convert the camera's depth readings of scene objects to homogeneous transformations with respect to the robot's base. Later, the inverse kinematics module will map these transformations to **joint angle set-points** to make the robot catch and release these objects. You will be introduced to some image processing basics here to give you an intuition of what's going on behind the scenes (but we cannot go into a lot of details as machine vision needs a whole semester for its own).
+In this project, we are going to merge the **numerical inverse kinematics** module that we developed before with the robot's perception package to create a **vision-aided inverse kinematics mission planner**. The **depth camera** will first capture the **AprilTag** attached to the robot's arm to help ROS figure out the homogeneous transformation of the robot's base frame relative to the camera and vice versa. This will help convert the camera's depth readings of scene objects to homogeneous transformations with respect to the robot's base. Later, the inverse kinematics module will map these transformations to **joint angle set-points** to make the robot catch and release these objects. You will be introduced to some image processing basics here to give you an intuition of what's going on behind the scenes (but we cannot go into a lot of details as machine vision needs a whole semester for its own).
 
 The camera that we will use is the Intel D415 RealSense Depth Camera, which features 1920x1080 resolution at 30fps with a 65° × 40° field of view and an ideal range of 0.5m to 3m. Using the stereo vision technology and the infrared sensor will help us to estimate the 3D structure of the scene. For more information you can see [Robot Sensors](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-1:-Introduction#robot-sensors) or the [Intel® RealSense™ website](https://www.intelrealsense.com/depth-camera-d415/).
 
@@ -61,7 +61,7 @@ An image buffer is, in fact, a memory area or data structure used in computer gr
 * We can also use ($`x_{im}`$, $`y_{im}`$)
 * Origin in upper left
 
-### Apriltag technology
+### AprilTag technology
 
 AprilTags are a type of **fiducial marker system** designed for computer vision applications. They are often used for **pose estimation** and **camera calibration**. Here's a basic overview of how AprilTags work:
 
@@ -83,7 +83,7 @@ AprilTags are a type of **fiducial marker system** designed for computer vision 
 
 6. **Applications:** AprilTags find applications in various fields, including robotics, augmented reality, camera calibration, and object tracking. They are lightweight, easy to detect, and computationally efficient, making them suitable for real-time applications.
 
-### Apriltag image processing steps
+### AprilTag image processing steps
 The image processing techniques associated with AprilTags are designed to detect, identify, and estimate the pose (position and orientation) of the tags within a camera's field of view. Here are the key steps involved in the image processing pipeline for AprilTag detection:
 
 1. **Image Acquisition:** The process begins with capturing images or video frames using a camera. The images are then processed to identify AprilTags within the scene. 
