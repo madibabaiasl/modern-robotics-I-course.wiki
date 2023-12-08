@@ -320,7 +320,7 @@ if __name__ == '__main__':
 
 - Each group will give a **live demonstration** of their designed task.
 - Be **prepared** for questions (both theoretical and implementation) during the presentation. 
-- Submit **your code** and a **video** of your designed experiment. 
+- Submit **your code** and a **video** (both RViz and implementation) of your designed experiment. 
 
 ## Possible Challenges
 
