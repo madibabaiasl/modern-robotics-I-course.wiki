@@ -4,6 +4,7 @@
 - Being able to calculate the DOFs for different types of robots and mechanisms
 
 Here are some implementations of students in the previous semesters in case you are interested:
+
 https://youtu.be/RYROSBkbkp8
 
 ## PincherX 100 Robot Arm DOFs and Joint Types
