@@ -4,7 +4,7 @@
 
 **Important Note:** Take lots of screenshots, photos, and videos of your implementation. They will be handy when completing the lab report. 
 
-Here are some implementations of students in the previous semesters in case you are interested:
+Here are some implementations by students in the previous semesters in case you are interested:
 
 https://youtu.be/wGofLHCHWyw
 
