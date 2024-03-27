@@ -9,9 +9,13 @@ The guides below will help you implement this part of the project faster. Rememb
 And, here are some cool implementations by me and students in the previous semesters in case you are interested:
 
 https://youtube.com/shorts/J8nSxMFDyu0
+
 https://youtube.com/shorts/v8eUALYdJ18
+
 https://youtube.com/shorts/aYxGKKSEHH0
+
 https://youtu.be/-67sP6ab2h4
+
 https://youtu.be/xOmVYJphdRo
 
 ## Setup and helper functions
