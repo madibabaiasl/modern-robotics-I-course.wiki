@@ -2,6 +2,10 @@
 
 - To understand and calculate the forward kinematics of the PincherX 100 robot arm using the Product of Exponentials (PoE) formula based on screw theory and validating it using the physical robot arm. 
 
+Here are some implementations of students in the previous semesters in case you are interested:
+
+https://youtu.be/5JvvGXkB1fk
+
 ## Required hardware and software
 
 - PincherX 100 robot arm
