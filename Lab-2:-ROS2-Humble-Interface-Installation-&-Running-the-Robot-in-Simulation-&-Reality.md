@@ -6,7 +6,7 @@
 
 Here are some implementations of students in the previous semesters in case you are interest:
 
-https://youtu.be/wGofLHCHWyw?list=PLlqdnFs9xNwpIfDZzFI2GOnNLv_IZrrvw
+https://youtu.be/wGofLHCHWyw
 
 ## ROS2 Humble Interface Installation
 
