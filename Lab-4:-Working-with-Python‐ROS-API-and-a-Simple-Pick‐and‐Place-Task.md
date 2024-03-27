@@ -6,7 +6,7 @@ Now that we have successfully [installed the ROS interface](https://github.com/m
 
 **Important Note:** There will be a lot of terminology associated with this interface like base frame, space frame, transformation, pose, etc. in the codes. If you encounter these do not fret because in this lab we want to see the "end of the movie" first and we will go back and study all of these terminologies again. For now, do not worry about them, and follow the lab to get a peek at the end.
 
-Here are some implementations of students in the previous semesters in case you are interested:
+Here are some implementations by students in the previous semesters in case you are interested:
 
 https://youtu.be/s19rsuavsDo
 
