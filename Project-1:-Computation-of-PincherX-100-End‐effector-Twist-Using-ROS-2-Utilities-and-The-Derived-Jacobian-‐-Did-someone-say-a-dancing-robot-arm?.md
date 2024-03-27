@@ -13,6 +13,8 @@ And, here are some cool implementations of students in the previous semesters in
 
 https://youtu.be/9mVqpG6WoVQ
 
+https://www.linkedin.com/posts/mahdiehbabaiasl_modernrobotics-saintlouisuniversity-slu-activity-7132852019148591104-cXe_/
+
 ## Required hardware and software
 
 * Computer running Ubuntu 22.04
