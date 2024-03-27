@@ -6,6 +6,14 @@ For implementation of this part in ROS2, you will start with updating the config
 
 The guides below will help you implement this part of the project faster. Remember that this is just a guide for you, and at the end, you should be able to design **your own experiment**. 
 
+And, here are some cool implementations by me and students in the previous semesters in case you are interested:
+
+https://youtube.com/shorts/J8nSxMFDyu0
+https://youtube.com/shorts/v8eUALYdJ18
+https://youtube.com/shorts/aYxGKKSEHH0
+https://youtu.be/-67sP6ab2h4
+https://youtu.be/xOmVYJphdRo
+
 ## Setup and helper functions
 
 **Guide 1**. Change the yaml file content to 'position' mode.
