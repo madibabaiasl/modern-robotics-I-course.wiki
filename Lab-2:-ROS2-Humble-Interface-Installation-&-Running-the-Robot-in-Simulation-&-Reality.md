@@ -4,6 +4,10 @@
 
 **Important Note:** Take lots of screenshots, photos, and videos of your implementation. They will be handy when completing the lab report. 
 
+Here are some implementations of students in the previous semesters in case you are interest:
+
+https://youtu.be/wGofLHCHWyw?list=PLlqdnFs9xNwpIfDZzFI2GOnNLv_IZrrvw
+
 ## ROS2 Humble Interface Installation
 
 In this lab, our primary objective is to install both ROS and Python-ROS interfaces to be able to control our robot arm. As our intention is to utilize ROS2 humble, in the preceding lab session, we took the necessary steps to set up Ubuntu 22.04. It was essential to select this specific version of Ubuntu since ROS distributions are OS-specific, and ROS2 humble exclusively works with Ubuntu 22.04. Consequently, we will proceed with the installation of ROS2 Humble on our Ubuntu Linux 22.04 system.
