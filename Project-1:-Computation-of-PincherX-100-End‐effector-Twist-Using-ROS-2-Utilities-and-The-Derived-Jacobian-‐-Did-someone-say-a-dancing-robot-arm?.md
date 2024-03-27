@@ -9,6 +9,10 @@ The expected output will look something like this (you are supposed to **tweak t
 
 https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/7ec75926-2e53-45f4-b672-83ad0c72ab42
 
+And, here are some cool implementations of students in the previous semesters in case you are interested:
+
+https://youtu.be/9mVqpG6WoVQ
+
 ## Required hardware and software
 
 * Computer running Ubuntu 22.04
