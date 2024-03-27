@@ -3,7 +3,7 @@
 - Understanding the concept of DOFs and different joint types using the PincherX 100 Robot Arm
 - Being able to calculate the DOFs for different types of robots and mechanisms
 
-Here are some implementations of students in the previous semesters in case you are interested:
+Here are some implementations by students in the previous semesters in case you are interested:
 
 https://youtu.be/RYROSBkbkp8
 
