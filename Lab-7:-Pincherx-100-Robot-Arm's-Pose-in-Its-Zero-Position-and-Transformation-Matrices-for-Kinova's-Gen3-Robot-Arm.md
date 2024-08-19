@@ -1,4 +1,4 @@
-## Objectives of lab 8
+## Objectives of lab 7
 
 - Find the Pincherx 100 Robot Arm's Pose in Its Zero Position
 
@@ -64,10 +64,10 @@ Find the successive Transformation matrices ($`T_{s1}, T_{12}, ..., T_{7e}`$), w
 
 - What is the transformation matrix describing the pose of the end-effector frame in the base frame? What is the easiest way to calculate this? Is this matrix what you expected? 
 
-## Guidelines for Lab 8 report
+## Guidelines for Lab 7 report
 
 - Submit one report per group. Note that each member of the group should have an equal contribution to completing the lab and documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
 - Submit a lot of descriptive figures
 - Again, if you are short of time, it is OK to write math, etc. by hand. If you do so, make sure to take a photo and submit all of them in just one PDF.
 
-Pat yourself on the back for completing Lab 8! You've done a fantastic job.
+Pat yourself on the back for completing Lab 7! You've done a fantastic job.
