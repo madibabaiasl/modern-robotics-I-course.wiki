@@ -1,4 +1,4 @@
-## Objectives of lab 5
+## Objectives of lab 4
 
 - Understanding the concept of DOFs and different joint types using the PincherX 100 Robot Arm
 - Being able to calculate the DOFs for different types of robots and mechanisms
@@ -36,13 +36,13 @@ Find the number of degrees of freedom of this system using Grubler's formula. Ve
 
 2. Write a Python program that gets the number of degrees of freedom of a single body (m), number of bodies (N), number of joints (J), and number of joints with 1, 2, and 3 DOFs as inputs from the user and prints out the number of degrees of freedom of that mechanism. Numerically, verify that your program works using the above examples. **Useful hint:** If you needed to change a string to an integer, do so using the int() function. 
 
-## Guidelines for Lab 5 report
+## Guidelines for Lab 4 report
 
 - Submit one report per group. Note that each member of the group should have an equal contribution to completing the lab, documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
 - The reports should follow the same template as Lab 1.
-- The codes that you wrote should be uploaded to your GitHub repo for this course (you can make a folder and call it Lab 5). 
+- The codes that you wrote should be uploaded to your GitHub repo for this course (you can make a folder and call it Lab 4). 
 - Use a lot of descriptive figures when possible.
 - Submit one 1-3 minute video that shows that your robot is actually doing what it is supposed to do (steps above).
 - Reports are due one week after the class that they completed. You can submit the report one week later than the due date for half credit.
 
-Pat yourself on the back for completing Lab 5! You've done a fantastic job.
+Pat yourself on the back for completing Lab 4! You've done a fantastic job.
