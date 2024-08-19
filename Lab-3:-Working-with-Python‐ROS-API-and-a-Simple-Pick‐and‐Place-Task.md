@@ -1,4 +1,4 @@
-## Objectives of Lab 4:
+## Objectives of Lab 3:
 - Working with Python-ROS interface 
 - Doing a simple pick-and-place task
 
@@ -145,12 +145,12 @@ if __name__ == '__main__':
 - Using [gripper.py library](https://github.com/Interbotix/interbotix_ros_toolboxes/blob/rolling/interbotix_xs_toolbox/interbotix_xs_modules/interbotix_xs_modules/xs_robot/gripper.py) explain what grasp(), release(), and set_pressure() functions do? 
 
 
-## Guidelines for Lab 4 report
+## Guidelines for Lab 3 report
 - Submit one report per group. Note that each member of the group should have an equal contribution to completing the lab and documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
 - The reports should follow the same template as Lab 1.
-- The codes that you wrote should be uploaded to your GitHub repo for this course (you can make a folder and call it Lab 4). 
+- The codes that you wrote should be uploaded to your GitHub repo for this course (you can make a folder and call it Lab 3). 
 - Use a lot of descriptive figures when possible.
 - Submit one 1-3 minute video that shows that your robot is actually doing what it is supposed to do (steps above). 
 - Reports are due one week after the class that they completed. You can submit the report one week later than the due date for half credit.
 
-Pat yourself on the back for completing Lab 4! You've done a fantastic job.
+Pat yourself on the back for completing Lab 3! You've done a fantastic job.
