@@ -1,4 +1,4 @@
-## Objectives of lab 6
+## Objectives of lab 5
 
 - Calculate and visualize the orientation of the end effector of the PincherX100 robot arm with respect to its base frame using rotation matrices
 
@@ -100,12 +100,12 @@ plt.show()
 - Record the orientation of the pix100's tool frame w.r.t the world frame (this frame is stationary and on the robot's base in the simulation). 
 - Verify that the orientation achieved by physically rotating the joints to those angles is the same as the orientation you draw by hand, and visualized using the matplotlib. Show a side-by-side comparison. Note: If necessary, you can selectively hide frames in RViz from the left-hand side panel to focus on specific frames or components during visualization. 
 
-## Guidelines for Lab 6 report
+## Guidelines for Lab 5 report
 
 - Submit one report per group. Note that each member of the group should have an equal contribution to completing the lab and documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
-- The codes that you wrote should be uploaded to your GitHub repo for this course (you can make a folder and call it Lab 6). Include the link in the report. 
+- The codes that you wrote should be uploaded to your GitHub repo for this course (you can make a folder and call it Lab 5). Include the link in the report. 
 - Use a lot of descriptive figures when possible.
 - Reports are due one week after the class that they completed. You can submit the report one week later than the due date for half credit.
 - If you are short of time, it is OK to write math, etc. by hand. If you do so, make sure to take a photo and submit all of them in just one PDF.  
 
-Pat yourself on the back for completing Lab 6! You've done a fantastic job.
+Pat yourself on the back for completing Lab 5! You've done a fantastic job.
