@@ -1,4 +1,4 @@
-## Objective of lab 9
+## Objective of lab 8
 
 In this lab, we will develop functions in Python that can compute all the math that we learned from lesson 3 up to lesson 6. We will use these functions when studying the next parts of the course. 
 
@@ -49,4 +49,4 @@ Based on the lessons that we have learned starting from Lesson 3: Orientation in
 - All the developed functions should be uploaded to your repository for this course on GitHub and include the link in the written report. 
 
 
-Pat yourself on the back for completing Lab 9! You've done a fantastic job.
+Pat yourself on the back for completing Lab 8! You've done a fantastic job.
