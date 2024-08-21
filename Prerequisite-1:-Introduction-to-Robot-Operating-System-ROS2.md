@@ -10,7 +10,7 @@ The communication architecture of the ROS2 framework differs significantly from 
 
 https://www.youtube.com/watch?v=7TVWlADXwRw
 
-After watching this video, answer the following questions (we can discuss in class):
+After watching this video, answer the following questions to gauge your understanding:
 
 1. What is Data Distribution Service (DDS) in the context of ROS 2, and how does it facilitate efficient communication and data sharing among different nodes in a robotic system?
 2. How is communication achieved between nodes in ROS 2? Explain the fundamental methods nodes use to exchange information effectively within the ROS 2 framework.
