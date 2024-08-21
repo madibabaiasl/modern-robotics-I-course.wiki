@@ -4,7 +4,7 @@ Answer the following questions based on the concepts and information presented i
 
 https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Prerequisite-1:-Introduction-to-Robot-Operating-System-(ROS2)
 
-Provide detailed explanations with schematics and photos where necessary. This assignment will assess your understanding of ROS 2's communication mechanisms, tools, and concepts.
+Provide concise explanations with schematics and photos where necessary. This assignment will assess your understanding of ROS 2's communication mechanisms, tools, and concepts.
 
 **Part 1:** 
 
