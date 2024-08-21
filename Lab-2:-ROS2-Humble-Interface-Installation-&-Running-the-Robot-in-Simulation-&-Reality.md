@@ -152,8 +152,6 @@ ros2 service call /px100/torque_enable interbotix_xs_msgs/srv/TorqueEnable "{cmd
 
 By doing this, the motors are again **torqued on** and the robot can **hold that pose**. 
 
-**Note: Do not forget to take photos and videos of every step!**
-
 Step 4. Now that you feel comfortable working with the physical robot arm, hold onto the robot (**so that it does not fall**), and press `Ctrl + C` in the first terminal to shut down all nodes. You will see that the robot is **torqued off** and **manually** place back the robot in its sleep position. 
 
 So by the end of this part, you should know:
