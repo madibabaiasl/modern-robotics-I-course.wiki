@@ -7,7 +7,7 @@
 
 For most of the labs and projects in this class, we will use the serial robot arm, <a href="https://www.trossenrobotics.com/pincherx-100-robot-arm.aspx#overview">the PincherX 100</a> from Trossen Robotics with <a href="https://www.trossenrobotics.com/interbotix-arm-vision-kit.aspx">the vision kit</a> for vision-based control. This robot arm is controlled by Robot Operating System (ROS) and we will use <a href="https://docs.ros.org/en/humble/index.html">ROS2 Humble</a> which is the eighth release of ROS and it is a long-term support (LTS) release meaning that it will be updated and the bugs will be fixed until May 2027. We will use <a href="http://wiki.ros.org/rviz">RViz</a> as the visualization tool to visualize the state of the robot, including its position, orientation, and sensor data. Python is the preferred language and we will use the Python-ROS API which sits above the ROS so that even if you are not proficient with ROS, you can still control and program the robot arm. 
 
-In this class, each group is assigned a robot arm, a vision kit, and a computer. The robot should be fastened to an 18"x24" wooden board for stability during operation. Here are the steps to do:
+In this class, each group is assigned a robot arm, and a vision kit. The robot should be fastened to an 18"x24" wooden board for stability during operation. Here are the steps to do:
 - Unbox the robot arm and the vision kit
 - The robot arm comes pre-installed and all you have to do is to attach the gripper (note that you can always 3D print your own gripper for the specific needs of a task). Follow the instructions in the following video to do so:
 
