@@ -23,4 +23,4 @@ To efficiently answer (b):
 
 **Part 4:** Trossen Robotics used the DYNAMIXEL Workbench Toolbox from [ROBOTIS](https://github.com/ROBOTIS-GIT/dynamixel-workbench/tree/ros2) to develop their [interbotix_xs_driver](https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros_interface/ros2/overview/xs_driver.html) package. This shows how packages can contribute to the modular organization and reusability of code in robotics development. Provide another example of how package development enhances collaboration and simplifies the creation of complex robotic systems. 
 
-**Submission:** Submit your answers via Email/Canvas in a PDF format downloaded from the Latex file (you can use the lab report source with relevant titles to the homework). Good luck!
+**Submission:** Submit your answers via Canvas. Good luck!
