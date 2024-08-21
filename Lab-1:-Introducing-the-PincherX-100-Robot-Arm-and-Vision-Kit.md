@@ -119,7 +119,7 @@ https://youtu.be/oLksdgBj2fI
 
 - Submit one report per person (disclose all your collaborators including the AI ones). 
 - A good report for this lab that can get the whole points has these components: 1. A short summary of the activities done, 2. Answers to all questions within the lab manual, 3. Challenges faced and how you solved them. Include photos/diagrams when appropriate. 
-- Reports are due one week after the class that they completed. You can submit the report one week later than the due date for half credit.
+- Reports are due one week after the class that they are completed. You can submit the report one week later than the due date for half credit.
 
 ## Possible Challenges 
 
