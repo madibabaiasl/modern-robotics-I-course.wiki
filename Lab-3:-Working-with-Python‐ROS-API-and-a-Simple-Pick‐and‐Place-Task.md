@@ -4,7 +4,7 @@
 
 Now that we have successfully [installed the ROS interface](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lab-2:-ROS2-Humble-Interface-Installation-&-Running-the-Robot-in-Simulation-&-Reality) and have interacted with the robot in simulation and reality, it is time to work with the [Python-ROS interface](https://docs.trossenrobotics.com/interbotix_xsarms_docs/python_ros_interface.html) (note that this requires that you have already installed the ROS interface) that sits on top of the ROS interface and you can easily control the robot using a bunch of Python code even if you do not know how to work with ROS.
 
-**Important Note:** There will be a lot of terminology associated with this interface like base frame, space frame, transformation, pose, etc. in the codes. If you encounter these do not fret because in this lab we want to see the "end of the movie" first and we will go back and study all of these terminologies again. For now, do not worry about them, and follow the lab to get a peek at the end.
+**Important Note:** There will be a lot of terminology associated with this interface like base frame, space frame, transformation, pose, etc. in the codes. If you encounter these do not fret because in this lab we want to see the "end of the movie" first and we will go back and study all of these terminologies again. For now, do not worry about them, and follow the lab to get a peek at how the robot works. 
 
 Here are some implementations by students in the previous semesters in case you are interested:
 
@@ -146,9 +146,13 @@ if __name__ == '__main__':
 
 
 ## Guidelines for Lab 3 report
-- Submit one report per group. Note that each member of the group should have an equal contribution to completing the lab and documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
-- The reports should follow the same template as Lab 1.
-- The codes that you wrote should be uploaded to your GitHub repo for this course (you can make a folder and call it Lab 3). 
+
+- Submit one report per person (disclose all your collaborators including the AI ones) through Canvas. 
+- The codes can be submitted through a GitHub repo (with link provided) or alternatively be uploaded to the submission. 
+- A good report for this lab that can get the whole points has these components: 1. A short summary of the activities done (90 points), 2. Challenges faced and how you solved them (10 points). Include photos/diagrams in the summary. Alternatively you can submit a short video that includes the short summary of activities done and explanation of the challenges faced and how you solved them.  
+- Reports are due **one week after the class** that they completed. You can submit the report one week later than the due date for half credit.
+
+
 - Use a lot of descriptive figures when possible.
 - Submit one 1-3 minute video that shows that your robot is actually doing what it is supposed to do (steps above). 
 - Reports are due one week after the class that they completed. You can submit the report one week later than the due date for half credit.
