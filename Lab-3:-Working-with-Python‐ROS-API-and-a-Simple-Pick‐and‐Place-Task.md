@@ -149,12 +149,7 @@ if __name__ == '__main__':
 
 - Submit one report per person (disclose all your collaborators including the AI ones) through Canvas. 
 - The codes can be submitted through a GitHub repo (with link provided) or alternatively be uploaded to the submission. 
-- A good report for this lab that can get the whole points has these components: 1. A short summary of the activities done (90 points), 2. Challenges faced and how you solved them (10 points). Include photos/diagrams in the summary. Alternatively you can submit a short video that includes the short summary of activities done and explanation of the challenges faced and how you solved them.  
+- A good report for this lab that can get the whole points has these components: 1. A short summary of the activities done (40 points), 2. Answers to all questions within the lab manual (20 points), 3. The video demos of the implementations (30) 4. Challenges faced and how you solved them (10 points). Include photos/diagrams when appropriate. 
 - Reports are due **one week after the class** that they completed. You can submit the report one week later than the due date for half credit.
-
-
-- Use a lot of descriptive figures when possible.
-- Submit one 1-3 minute video that shows that your robot is actually doing what it is supposed to do (steps above). 
-- Reports are due one week after the class that they completed. You can submit the report one week later than the due date for half credit.
 
 Pat yourself on the back for completing Lab 3! You've done a fantastic job.
