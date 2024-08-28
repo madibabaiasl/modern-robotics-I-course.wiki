@@ -163,6 +163,6 @@ So by the end of this part, you should know:
 
 - Submit one report per person (disclose all your collaborators including the AI ones) through Canvas. 
 - A good report for this lab that can get the whole points has these components: 1. A short summary of the activities done (90 points), 2. Challenges faced and how you solved them (10 points). Include photos/diagrams in the summary. Alternatively you can submit a short video that includes the short summary of activities done and explanation of the challenges faced and how you solved them.  
-- Reports are due **one week after the class** that they completed. You can submit the report one week later than the due date for half credit.
+- Reports are due **one week after the class** that they are completed. You can submit the report one week later than the due date for half credit.
 
 Pat yourself on the back for completing Lab 2! You've done a fantastic job.   
