@@ -9,7 +9,9 @@ Provide **concise and to the point** explanations with schematics and photos whe
 **Part 1 (40 points):** 
 
 (a) Explain what the Data Distribution Service (DDS) is in the context of ROS 2 (10 points). 
-(b) How does DDS facilitate efficient communication and data sharing among different nodes in a robotic system (15 points)? Answer this based on the PincherX 100 robot arm's [ROS 2 interface](https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros_interface/ros2/overview.html) and illustrate how the nodes in [different packages](https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros2_packages.html) communicate with each other (10 points).
+
+(b) How does DDS facilitate efficient communication and data sharing among different nodes in a robotic system (15 points)? Answer this based on the PincherX 100 robot arm's [ROS 2 interface](https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros_interface/ros2/overview.html) and illustrate how the nodes in [different packages](https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros2_packages.html) communicate with each other (10 points). Note: draw schematics for each communication method. 
+
 (c) What is the advantage of using services in some of the packages for communication between nodes? Think about the synchronous communication nature (5 points). 
 
 **Part 2 (20 points):** Discuss how the publisher-subscriber communication model, along with its use of topics, contributes to enhancing the scalability of robotic systems in ROS 2. Give an example of a robotics application where multiple nodes communicate through topics to achieve a scalable system. Draw a schematic if you can.
