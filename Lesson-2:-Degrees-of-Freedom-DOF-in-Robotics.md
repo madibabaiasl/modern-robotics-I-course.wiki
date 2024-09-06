@@ -95,6 +95,7 @@ Next is the universal (U) joint, which is two revolute joints with joint axes or
 </figure>
 
 See a video of how this joint rotates at the link below:
+
 https://youtu.be/Tjn5BAqSb2Q
 
 ### Spherical Joints (S) Provide Three Degrees of Freedom Between the Connecting Links
