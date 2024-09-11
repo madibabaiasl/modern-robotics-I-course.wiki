@@ -3,7 +3,7 @@ As we talked in the previous lesson, the configuration of the robot answers the 
 <figure>
 <p align="center">
 <img width="514" alt="pose-in-space" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/071bc984-0549-487e-bf38-0e88eff3b12d">
-<figcaption> <p align="center">The position and orientation of a robot in space can be represented by the position of the origin of the body frame expressed in the space frame coordinates and the directions of the coordinate axes of the body frame expressed in the space frame coordinates.</figcaption> </p>
+<figcaption> <p align="center">The position and orientation of the robot in space can be represented by the position of the origin of the body frame expressed in the space frame coordinates and the directions of the coordinate axes of the body frame expressed in the space frame coordinates.</figcaption> </p>
 </p>
 </figure>
 
