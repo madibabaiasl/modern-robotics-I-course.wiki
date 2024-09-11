@@ -407,7 +407,7 @@ Note that to rotate a vector $`v`$, there is only one frame involved and that is
 
 A rotation matrix can also be used to rotate a frame. Suppose that we have the rotation operator R that can rotate a frame by 90 degrees about the z-axis: $`R = Rot(\hat{z},90^{o})`$. 
 
-Now let’s see what happens to a frame if we pre-multiply or post-multiply it by this rotation operator. Note that the choice of the z-axis to be from which frame depends on the pre-multiplication or post-multiplication of the rotation matrix. Now suppose the {s} and {c} coordinate frames that we had before:
+Now let’s see what happens to a frame if we **pre-multiply or post-multiply** it by this rotation operator. Note that the choice of the z-axis to be from which frame depends on the pre-multiplication or post-multiplication of the rotation matrix. Now suppose the {s} and {c} coordinate frames that we had before:
 
 <figure>
 <p align="center">
