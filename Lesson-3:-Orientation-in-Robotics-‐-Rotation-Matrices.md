@@ -512,7 +512,7 @@ Visualize this rotation as the following figure:
 </p>
 </figure>
 
-Note that any $`R \in SO(3)`$ can be obtained by rotating from the identity matrix by some $`\theta`$ about some $`\hat{\omega}`$. Also, note that: $`Rot(\hat{\omega},\theta) = Rot(-\hat{\omega},\theta)`$. In other words, rotation about $`-\hat{\omega}`$ by $`-\theta`$ is the same as the rotation about $`\hat{\omega}`$ by $`\theta`$. 
+Note that any $`R \in SO(3)`$ can be obtained by rotating from the identity matrix by some $`\theta`$ about some $`\hat{\omega}`$. Also, note that: $`Rot(\hat{\omega},\theta) = Rot(-\hat{\omega},-\theta)`$. In other words, rotation about $`-\hat{\omega}`$ by $`-\theta`$ is the same as the rotation about $`\hat{\omega}`$ by $`\theta`$. 
 
 Now, let's finish up this lesson with an example. 
 
