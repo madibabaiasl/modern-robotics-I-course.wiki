@@ -396,7 +396,7 @@ Another application (and the final one) of a rotation matrix is to rotate a vect
 
 Consider the three coordinate axes {s}, {b}, and {c} described as in the above figure. As we saw before, {b} is achieved by rotating the {s} frame by 90 degrees about the z-axis of the {s} frame. $`R_{sb}`$ here can also serve as an operator that can rotate a vector or a frame by 90 degrees about the z-axis: $`R_{sb} = R = Rot (\hat{z}, 90^{o})`$.
 
-Pre-multiplying $`p_s$` by $`R_{sb}`$ does **not follow** the **subscript cancellation rule** and thus the rotation matrix **does not** serve as the operator to **change the reference frame** but rather it acts as an operator to **rotate the vector** $`p_s`$ by 90 degrees about the z-axis of the {s} frame: $`p'_s = Rp_s`$. 
+Pre-multiplying $`p_s`$ by $`R_{sb}`$ does **not follow** the **subscript cancellation rule** and thus the rotation matrix **does not** serve as the operator to **change the reference frame** but rather it acts as an operator to **rotate the vector** $`p_s`$ by 90 degrees about the z-axis of the {s} frame: $`p'_s = Rp_s`$. 
 
 This vector represents the rotated $`p_s`$ vector by 90 degrees about the z-axis of the {s} frame. The vector is rotated but it is still represented in the original frame {s}:
 
