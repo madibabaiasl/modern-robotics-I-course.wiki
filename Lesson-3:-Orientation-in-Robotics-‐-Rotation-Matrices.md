@@ -398,7 +398,7 @@ Consider the three coordinate axes {s}, {b}, and {c} described as in the above f
 
 Pre-multiplying $`p_s`$ by $`R_{sb}`$ does **not follow** the **subscript cancellation rule** and thus the rotation matrix **does not** serve as the operator to **change the reference frame** but rather it acts as an operator to **rotate the vector** $`p_s`$ by 90 degrees about the z-axis of the {s} frame: $`p'_s = Rp_s`$. 
 
-This vector represents the rotated $`p_s`$ vector by 90 degrees about the z-axis of the {s} frame. The vector is rotated but it is still represented in the original frame {s}:
+This vector represents the rotated $`p_s`$ vector by 90 degrees about the z-axis of the {s} frame. **The vector is rotated but it is still represented in the original frame {s}**:
 
 ![rotation-matrix-vector-rotation-same-frame](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/cfdebfc2-b0eb-4140-bdf9-8681552b379c)
 <figcaption> <p align="center">A rotation matrix can act as an operator to rotate a vector. For example, in this simulation, you can see that by multiplying a vector by a rotation operator that can rotate 90 degrees about the z-axis, the vector is rotated in the same coordinate frame by 90 degrees.</figcaption> </p>
