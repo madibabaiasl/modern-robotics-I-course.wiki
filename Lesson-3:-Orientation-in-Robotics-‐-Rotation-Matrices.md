@@ -162,7 +162,7 @@ By definition, the **group of rotation matrices** is called the **special orthog
 
 $`SO(n) = \{R \in R^{n \times n}: RR^T = I, det R = 1\}`$
 
-A **subgroup** of SO(3) is the set of **2×2** rotation matrices called the special orthogonal group SO(2) that consists of all 2×2 real matrices R satisfying $`R^T R = I`$, and det $`det R = 1`$. Based on what we have learned in the beginning of this lesson on how to calculate the rotation matrix, let's find the rotation matrix representing the planar orientations which is an element of SO(2). Let's do this with an example.
+A **subgroup** of SO(3) is the set of **2×2** rotation matrices called the special orthogonal group SO(2) that consists of all 2×2 real matrices R satisfying $`R^T R = I`$, and $`det R = 1`$. Based on what we have learned in the beginning of this lesson on how to calculate the rotation matrix, let's find the rotation matrix representing the planar orientations which is an element of SO(2). Let's do this with an example.
 
 Suppose a toy car with its motion confined to the plane and two coordinate frames {s}, and {b} with their corresponding unit axes (a hat notation shows a unit vector):
 
