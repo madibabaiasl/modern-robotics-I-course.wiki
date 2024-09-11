@@ -32,7 +32,7 @@ https://youtu.be/RYROSBkbkp8
 </figure>
 
 
-Find the number of degrees of freedom of this system using Grubler's formula. Verify that it actually has that many DOFs (20 points). 
+Find the number of degrees of freedom of this system using Grubler's formula. Verify that (just for yourself) it actually has that many DOFs (20 points). 
 
 2. Write a Python program that gets the number of degrees of freedom of a single body (m), number of bodies (N), number of joints (J), and number of joints with 1, 2, and 3 DOFs as inputs from the user and prints out the number of degrees of freedom of that mechanism. Numerically, verify that your program works using the above examples. **Useful hint:** If you needed to change a string to an integer, do so using the int() function (20 points). 
 
