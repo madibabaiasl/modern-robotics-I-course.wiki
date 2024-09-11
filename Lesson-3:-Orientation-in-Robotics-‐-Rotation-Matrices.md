@@ -91,7 +91,7 @@ The dot represents the **dot product** between the two vectors, and since the co
 
 **Beginning of the Math Note:**
 
-Recall that if a and b are two vectors with known length and angle between them:
+Recall that if a and b are two vectors with known lengths and angle between them:
 
 <figure>
 <p align="center">
