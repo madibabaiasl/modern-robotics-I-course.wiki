@@ -1,5 +1,7 @@
 **IMPORTANT: All the materials including lessons, labs, and projects are proprietary to Dr. Madi Babaiasl and Saint Louis University. You can use them for educational purposes with proper attribution to the main source.**
 
+**If you implemented any of the projects, send your implementation to mecharithminfo@gmail.com and we can share it to the Mecharithm's social media with your name.**
+
 Welcome to the Modern Robotics course wiki. Click on the lesson from the menu to start learning! The Table of Contents below presents a chronological arrangement of lessons and labs covered throughout this course.
 
 <!-- ### <a href="https://github.com/madibabaiasl/modern-robotics-course/wiki/Modern-Robotics-Quizes">Modern Robotics Quizes</a> -->
