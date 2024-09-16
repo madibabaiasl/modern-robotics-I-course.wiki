@@ -45,6 +45,6 @@ Write a function in Python that checks to see if a given $`3\times 3`$ matrix is
 **Submission:**
 
 - Submit your answers via Canvas in a PDF format. It is OK to write the math and draw the drawings by hand if you are short of time. 
-- For the coding section, give a link to your GitHub page so that I can check the code. 
+- For the coding section, give a link to your GitHub page or submit the code directly through the canvas. 
 
 Good luck!
