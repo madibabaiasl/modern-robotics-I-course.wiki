@@ -639,7 +639,7 @@ Statistics is very important if you want to do a lot of Machine Learning:
 
 - https://www.udacity.com/course/statistics--st095?irclickid=VqE0xSSAAxyNTz%3ARtMS-yR5NUkAX-SzFrRySUQ0&irgwc
 
-Learn physics from the **legendary** professor, Walter Lewin (every engineer should understand physics at this level):
+Learn physics from the lectures below:
 
 - https://www.youtube.com/@lecturesbywalterlewin.they9259
 
