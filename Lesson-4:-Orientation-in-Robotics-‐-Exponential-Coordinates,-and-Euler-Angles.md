@@ -223,7 +223,7 @@ There are also other ways to represent orientation like **unit quaternions** and
 
 ## References
 
-**Important Note:** If you read 100 robotics books/articles, you will encounter 99 different notations. I read at least 5 different robotics books (Craig, Siciliano, Asada, Peter Corke, and our main textbook), and the Modern Robotics book by Kevin Lynch offers a better notation. I found it easier for learning and research. 
+**Important Note:** If you read 100 robotics books/articles, you will encounter 99 different notations. I read at least 5 different robotics books (Craig, Siciliano, Asada, Peter Corke, and our main textbooks (Lynch and MLS)), and the Modern Robotics book by Kevin Lynch offers a better notation. I found it easier for learning and research. 
 
 - Kevin, M.L. and Frank, C.P., 2017. Modern robotics: mechanics, planning, and control
 - Murray, R.M., Li, Z. and Sastry, S.S., 2017. A mathematical introduction to robotic manipulation. CRC press.
