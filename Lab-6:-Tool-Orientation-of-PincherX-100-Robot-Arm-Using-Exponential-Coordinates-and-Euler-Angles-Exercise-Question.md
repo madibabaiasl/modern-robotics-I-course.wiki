@@ -120,13 +120,12 @@ $`\begin{pmatrix}
 
 - Draw the coordinate frame representing this orientation using the code that you wrote in the previous lab. 
 - Determine the ZYX Euler angles $`(\alpha,\beta,\gamma)`$ that represent this orientation of the robotic wrist. 
-- Download and install [RoboDK](https://robodk.com/), add a coordinate frame, then choose ABB/KUKA/Nachi from the drop-down menu and apply these set of angles. Do you get the same orientation as your drawn coordinate frame? Do the two sets of Euler angles that you computed give the same orientation?
+- Download and install [RoboDK](https://robodk.com/), add a coordinate frame, then choose ABB/KUKA/Nachi from the drop-down menu and apply these sets of angles. Do you get the same orientation as your drawn coordinate frame? Do the two sets of Euler angles that you computed give the same orientation?
 
 ## Guidelines for Lab 6 report
 
-- Submit one report per group. Note that each member of the group should have an equal contribution to completing the lab and documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
-- The codes that you wrote should be uploaded to your GitHub repo for this course (you can make a folder and call it Lab 6). Include the link in the report.
-- Use a lot of descriptive figures when possible.
-- Again, if you are short of time, it is OK to write math, etc. by hand. If you do so, make sure to take a photo and submit all of them in just one PDF.
+- Submit one report per person (disclose all your collaborators including the AI ones) through Canvas. It will be graded based on the above rubric. Please see above for points for each part. 
+- The codes can be submitted through a GitHub repo (with a link provided) or alternatively be uploaded to the submission.  
+- Reports are due **one week after the class** that they completed. You can submit the report one week later than the due date for half credit.
 
 Pat yourself on the back for completing Lab 6! You've done a fantastic job.
