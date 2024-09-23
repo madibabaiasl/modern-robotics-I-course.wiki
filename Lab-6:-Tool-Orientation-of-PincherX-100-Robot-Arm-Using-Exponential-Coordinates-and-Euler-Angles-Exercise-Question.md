@@ -12,7 +12,7 @@
 
 ## Part 1: Tool Orientation of the Pincherx 100 Robot Arm Using Exponential Coordinates
 
-Similar to what we did in lab 6, we want to find the orientation of the tool frame w.r.t the base frame but this time using exponential coordinates of rotation. 
+Similar to what we did in lab 5, we want to find the orientation of the tool frame w.r.t the base frame but this time using exponential coordinates of rotation. 
 
 **Step 1.** Using the diagram that you drew in lab 6, find the orientation of the tool frame w.r.t the base frame for the set of joint angles $`\theta_1 = 90^{0}, \theta_2 = -45^{o}, \theta_3 = 0, \theta_4 = 45^{o}`$ using exponential coordinates. Complete the following equation:
 
