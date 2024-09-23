@@ -1,6 +1,6 @@
 ## Objectives of lab 6
 
-- This lab will reiterate the concepts learned in Lab 6 regarding the orientation of the robot arm and will show you alternative methods for calculating the orientation of the PincherX100 robot arm's end effector.
+- This lab will reiterate the concepts learned in Lab 5 regarding the orientation of the robot arm and will show you alternative methods for calculating the orientation of the PincherX100 robot arm's end effector.
 - You will also solve a problem to find the Euler angles that represent a robotic wrist's desired orientation
 
 ## Required hardware and software
