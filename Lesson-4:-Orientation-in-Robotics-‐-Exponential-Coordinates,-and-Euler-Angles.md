@@ -113,7 +113,7 @@ $`R = Rot(\hat{x}, 90^\circ) Rot(\hat{z}, 180^\circ) =
 0 & -1 & 0 \\
 \end{pmatrix}`$
 
-The rotation operators about the x and z axes used in this calculation can be in the rotation matrices lesson. If you like to visualize this rotation, you can watch the following demonstration and verify that the orientation of the final frame with respect to the base frame is indeed the rotation matrix above:
+The rotation operators about the x and z axes used in this calculation can be found in the rotation matrices lesson. If you like to visualize this rotation, you can watch the following demonstration and verify that the orientation of the final frame with respect to the base frame is indeed the rotation matrix above:
 
 https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/d577edf1-e3cd-4647-afd2-d1b0ce82e1d8
 
