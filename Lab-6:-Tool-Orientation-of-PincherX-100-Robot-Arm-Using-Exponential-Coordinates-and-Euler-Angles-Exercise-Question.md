@@ -18,7 +18,7 @@ Similar to what we did in lab 5, we want to find the orientation of the tool fra
 
 $`R = Ie^{[\hat{z}]\theta_1}e^{[\hat{y}]\theta_2}--`$.
 
-Note here that since all rotations starting from the first joint happen w.r.t the current (body) frame (you can verify this with your joint control code of the robot), we **post-multiply** all the rotations. The last I is the orientation of the end-effector frame w.r.t the base frame in the robot's zero position. 
+Note here that since all rotations starting from the first joint happen w.r.t the current (body) frame (you can verify this with your joint control code of the robot), we **post-multiply** all the rotations. 
 
 Now write a Python program that can calculate the rotation matrix R. Follow these steps: 
 
