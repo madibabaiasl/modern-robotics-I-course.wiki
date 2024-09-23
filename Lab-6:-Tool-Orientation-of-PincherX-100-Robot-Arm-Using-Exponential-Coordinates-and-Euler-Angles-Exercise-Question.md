@@ -16,7 +16,7 @@ Similar to what we did in lab 5, we want to find the orientation of the tool fra
 
 **Step 1.** Using the diagram that you drew in lab 5, find the orientation of the tool frame w.r.t the base frame for the set of joint angles $`\theta_1 = 90^{0}, \theta_2 = -45^{o}, \theta_3 = 0, \theta_4 = 45^{o}`$ using exponential coordinates. Complete the following equation:
 
-$`R = Ie^{[\hat{z}]\theta_1}e^{[\hat{y}]\theta_2}--I`$.
+$`R = Ie^{[\hat{z}]\theta_1}e^{[\hat{y}]\theta_2}--`$.
 
 Note here that since all rotations starting from the first joint happen w.r.t the current (body) frame (you can verify this with your joint control code of the robot), we **post-multiply** all the rotations. The last I is the orientation of the end-effector frame w.r.t the base frame in the robot's zero position. 
 
