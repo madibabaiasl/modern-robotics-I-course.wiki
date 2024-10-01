@@ -36,7 +36,7 @@ Let p be a point whose coordinates are $`p = (\frac{1}{\sqrt{3}}, -\frac{1}{\sqr
 
 What is the final orientation $`R_{04}`$ (just write in terms of the matrices in and no need for matrix expansion or multiplication)?
 
-(b) Suppose that the third step above is replaced by the following: “Rotate {3} about the $`\hat{z}`$-axis of frame {3} by $`\gamma`$; call this new frame {4}.” What is the final orientation $`R_{04}`$? (9 points)
+(b) Suppose that the third step above is replaced by the following: “Rotate {3} about the $`\hat{z}`$-axis of frame {3} by $`\gamma`$; call this new frame {4}.” What is the final orientation $`R_{04}`$ (same here)? (9 points)
 
 **Question 4 (Programming):** (10 points)
 
