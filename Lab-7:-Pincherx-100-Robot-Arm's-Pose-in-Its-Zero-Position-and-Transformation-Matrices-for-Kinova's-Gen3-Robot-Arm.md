@@ -66,8 +66,7 @@ Find the successive Transformation matrices ($`T_{s1}, T_{12}, ..., T_{7e}`$), w
 
 ## Guidelines for Lab 7 report
 
-- Submit one report per group. Note that each member of the group should have an equal contribution to completing the lab and documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
-- Submit a lot of descriptive figures
-- Again, if you are short of time, it is OK to write math, etc. by hand. If you do so, make sure to take a photo and submit all of them in just one PDF.
+- Submit one report per person (disclose all your collaborators, including the AI ones) through Canvas. **It will be graded based on the above rubric. Please see above for points for each part.** 
+- Reports are due **one week after the class** that they completed. You can submit the report one week later than the due date for half credit.
 
 Pat yourself on the back for completing Lab 7! You've done a fantastic job.
