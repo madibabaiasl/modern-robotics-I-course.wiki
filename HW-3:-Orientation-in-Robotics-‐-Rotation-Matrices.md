@@ -40,7 +40,7 @@ What is the final orientation $`R_{04}`$ (just write in terms of the matrices in
 
 **Question 4 (Programming):** (10 points)
 
-Write a function in Python that checks to see if a given $`3\times 3`$ matrix is a rotation matrix. This matrix should be close enough to be a member of SO(3). You can assign a tolerance (1e-5) so that for example 0.999999 is considered to be 1 or 0.000001 is considered to be 0. 
+Write a function in Python that checks to see if a given $`3\times 3`$ matrix is a rotation matrix. This matrix should be close enough to be a member of SO(3). You can assign a tolerance (1e-5) so that for example 0.999999 is considered to be 1 or 0.000001 is considered to be 0. Show some output example as well.  
 
 **Submission:**
 
