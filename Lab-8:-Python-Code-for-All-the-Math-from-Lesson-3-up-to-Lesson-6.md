@@ -42,11 +42,8 @@ Based on the lessons that we have learned starting from Lesson 3: Orientation in
 
 ## Guidelines for Lab 8 report
 
-- Submit one report per group. Note that each member of the group should have an equal contribution to completing the lab and documenting and writing the report (as always be an ethical engineer and disclose all your collaborators including the AI ones).
-
+- Submit one report per person (disclose all your collaborators, including the AI ones) through Canvas. **It will be graded based on the above rubric. Please see above for points for each part.** 
 - The report should include an example for each function that receives pertinent input and produces accurate output. Provide this in written format. 
-
-- All the developed functions should be uploaded to your repository for this course on GitHub and include the link in the written report. 
-
+- Reports are due **one week after the class** that they completed. You can submit the report one week later than the due date for half credit.
 
 Pat yourself on the back for completing Lab 8! You've done a fantastic job.
