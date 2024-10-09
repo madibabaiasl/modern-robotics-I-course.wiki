@@ -159,12 +159,6 @@ And this means that exponentiation takes the initial configuration of the frame 
 </p>
 </figure>
 
-And the **matrix logarithm** is the **invert** of the **matrix exponential** and finds the matrix representation of the exponential coordinates 𝘚q:
-
-$`\text{log: }T \in SE(3) \rightarrow [\mathcal{S}]q \in se(3)`$. 
-
-And this means that if we have a **given configuration**, we want to find the **screw axis** and q such that if followed about and along this screw axis by that amount gives the same configuration. The unit screw axis for full spatial motions is similar to the unit rotation axis for pure rotations that we saw in the orientation lesson.
-
 As we found a **closed-form** solution for the matrix exponential $`e^{[\hat{\omega}]\theta}`$ for orientations before using the Rodrigues formula, let’s examine if we can do the same for the matrix exponential $`e^{[\mathcal{S}]q}`$ for robot motions. Let the screw axis be $`\mathcal{S} = (\mathcal{S}_{\omega}, \mathcal{S}_v)`$ then we will have two cases:
 
 - If we have **rotational motion**, then for any distance $`\theta \in \mathbb{R}`$ traveled about the axis, the matrix exponential for rigid body motions can be written as:
@@ -185,7 +179,13 @@ Here, d is the **linear distance traveled**. The **matrix I** in the upper left 
 
 The proof is similar to the approach to the exponential coordinates of rotation for the matrix exponential and is left for your own practice.
 
-**Inverse problem.** The inverse problem says that given an **arbitrary configuration** $`(R,p) \in SE(3)`$, we can always find a screw axis $`\mathcal{S} = (\mathcal{S}_{\omega},\mathcal{S}_v)`$ and a scalar q such that:
+**Inverse problem.** And the **matrix logarithm** is the **invert** of the **matrix exponential** and finds the matrix representation of the exponential coordinates 𝘚q:
+
+$`\text{log: }T \in SE(3) \rightarrow [\mathcal{S}]q \in se(3)`$. 
+
+And this means that if we have a **given configuration**, we want to find the **screw axis** and q such that if followed about and along this screw axis by that amount gives the same configuration. The unit screw axis for full spatial motions is similar to the unit rotation axis for pure rotations that we saw in the orientation lesson.
+
+The inverse problem says that given an **arbitrary configuration** $`(R,p) \in SE(3)`$, we can always find a screw axis $`\mathcal{S} = (\mathcal{S}_{\omega},\mathcal{S}_v)`$ and a scalar q such that:
 
 $`e^{[\mathcal{S}]q} = \begin{pmatrix}
 R & p\\
