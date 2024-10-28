@@ -20,9 +20,9 @@ In this homework, you will calculate the forward kinematics of Kinova's Gen 3, 6
 </p>
 </figure>
 
-**Step 4.** Follow the steps in the lesson to find the forward kinematics of this robot using screw theory. 
+**Step 4.** Follow the steps in the lesson to find the forward kinematics of this robot using screw theory (40 points). 
 
-**Step 5.** Choose a set of joint angles, calculate the transformation matrix representing the pose of the end-effector w.r.t the base frame for those angles (you can use the Python code from the lab or MATLAB code from the lesson), then set these joint angles in the RoboDK and verify that your calculation is the same as what RoboDK is showing you. 
+**Step 5.** Choose a set of joint angles, calculate the transformation matrix representing the pose of the end-effector w.r.t the base frame for those angles (you can use the Python code from the lab or MATLAB code from the lesson), then set these joint angles in the RoboDK and verify that your calculation is the same as what RoboDK is showing you (30 points). 
 
 **Notes:** 
 
@@ -33,12 +33,11 @@ https://www.kinovarobotics.com/product/gen3-robots
 
 ## Part 2 (required for only graduate students). Screw Theory in Robotics in the Literature 
 
-Go to Google Scholar and search for robotics problems that are solved using screw theory. List some of those for this part. Do the calculations make sense to you now (for now, you are only interested in the forward kinematics part)? 
+Go to Google Scholar and search for robotics problems that are solved using screw theory. List some of those for this part. Do the calculations make sense to you now? Explain (for now, you are only interested in the forward kinematics part) (30 points). 
 
 ## Submission
 
-- Submit your answers via Canvas in a PDF and video format. It is OK to write the math by hand if you are short of time. If the video is large you can include a link to a Drive and I can download it from there.
-- The PDF should contain the math, descriptive photos, and explanations.
-- The video should show that your calculation is the same as what RoboDK shows after entering the set of joint values. 
+- Submit your answers via Canvas in a PDF format. 
+- The PDF should contain the math, descriptive photos, and explanations and will be graded based on the above rubric.
 
 Good luck
