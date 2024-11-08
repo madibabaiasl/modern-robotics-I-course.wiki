@@ -315,7 +315,7 @@ def on_timer(self):
     homogeneous_matrix_deriv = (                          ) / 0.1 # Transformation derivative
     self.homogeneous_matrix_old = homogeneous_matrix # Update your old records
     homogeneous_matrix_inv = 
-    # Compute the matrix form of the twist
+    # Compute the matrix form of the twist (write the math equations that you used to complete this in your report)
     vel_brack = 
     ang_vel =  # Angular velocity vector of gripper w.r.t world frame
     trans_vel =  # Translational velocity vector of a point on the origin of the {s} frame expressed w.r.t world frame
