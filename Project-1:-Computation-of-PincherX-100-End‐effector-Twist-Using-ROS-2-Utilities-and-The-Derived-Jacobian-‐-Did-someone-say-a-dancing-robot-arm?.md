@@ -408,7 +408,7 @@ def __init__(self):
       1)
     self.subscription # prevent unused variable warning
 
-    # Create joint position variable
+    # Create joint position variable (initialization)
     self.angles = [0.0, 0.0, 0.0, 0.0]
 ```
 
