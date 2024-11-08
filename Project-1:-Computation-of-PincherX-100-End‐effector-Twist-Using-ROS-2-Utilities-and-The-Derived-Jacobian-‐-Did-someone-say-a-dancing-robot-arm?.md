@@ -182,7 +182,7 @@ class FrameListener(Node):
     timer_period = 
     self.timer = self.create_timer(timer_period, self.on_timer)
      
-    # Past variables' initialization
+    # Past variables' initialization (explain in your report why these are required)
     self.homogeneous_matrix_old = np.zeros((4, 4)); self.homogeneous_matrix_old[3, 3] = 1.0 # Past homogeneous matrix
     self.ti = self.get_clock().now().nanoseconds / 1e9 # Initial time
 ```
@@ -306,7 +306,7 @@ def on_timer(self):
         f'Could not transform {to_frame_rel} to {from_frame_rel}: {ex}')
       return
        
-    # Get the homogeneous matrix
+    # Get the homogeneous matrix (explain these in your report)
     homogeneous_matrix = self.[your function name](trans.transform.rotation.x,               ,                   ,         )   
     homogeneous_matrix[0,3] = trans.transform.translation.x; homogeneous_matrix[1,3] = 
     homogeneous_matrix[2,3] = 
