@@ -311,7 +311,7 @@ def on_timer(self):
     homogeneous_matrix[0,3] = trans.transform.translation.x; homogeneous_matrix[1,3] = 
     homogeneous_matrix[2,3] = 
 
-    # Compute the time derivative of T using numerical differentiation
+    # Compute the time derivative of T using numerical differentiation (explain this in your report)
     homogeneous_matrix_deriv = (                          ) / 0.1 # Transformation derivative
     self.homogeneous_matrix_old = homogeneous_matrix # Update your old records
     homogeneous_matrix_inv = 
@@ -443,7 +443,7 @@ def on_timer(self):
     homogeneous_matrix[0,3] = trans.transform.translation.x; homogeneous_matrix[1,3] = 
     homogeneous_matrix[2,3] = 
 
-    # Compute the time derivative of T using numerical differentiation (explain this in your report)
+    # Compute the time derivative of T using numerical differentiation
     homogeneous_matrix_deriv = (                         ) / 0.1 # Transformation derivative
     self.homogeneous_matrix_old = homogeneous_matrix # Update your old records
     homogeneous_matrix_inv = 
