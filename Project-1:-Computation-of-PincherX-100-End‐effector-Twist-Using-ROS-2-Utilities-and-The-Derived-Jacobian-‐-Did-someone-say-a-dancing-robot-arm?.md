@@ -63,7 +63,7 @@ description='Examples of minimal publisher/subscriber using rclpy',
 license='Apache License 2.0',
 ```
 
-Add the following line within the console_scripts brackets of the entry_points field:
+Add the following line within the console_scripts brackets of the entry_points field (in your report explain what this line does):
 
 ```xml
 entry_points={
