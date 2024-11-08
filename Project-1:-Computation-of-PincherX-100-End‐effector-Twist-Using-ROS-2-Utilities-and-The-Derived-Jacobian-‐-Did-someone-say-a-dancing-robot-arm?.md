@@ -238,7 +238,7 @@ def [give it a name](self, q0, q1, q2, q3):
 
     rotation_matrix = 
 
-    # Create a 4x4 homogeneous transformation matrix with zero translational elements
+    # Create a 4x4 homogeneous transformation matrix with zero translational elements (explain in the report why we should do this?)
     homogeneous_matrix = np.eye(4)
     homogeneous_matrix[:3, :3] = rotation_matrix
 
