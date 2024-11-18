@@ -335,9 +335,9 @@ if __name__ == '__main__':
 
 ## Guidelines for Project 2 - Part 2
 
-- Each group will give a **live demonstration** of their designed task.
+- Each group will give a **live demonstration** of their designed task (I will also specify which colors the robot should pick up and you should be able to tweak the code fast).
 - Be **prepared** for questions (both simulation and implementation) during the presentation. 
-- Submit **your code** and a **video** (both RViz and implementation) of your designed experiment. 
+- Submit one report, code, and video per group. Make sure to include your math calculations in the report. Also, explain the parts of the code that I asked to explain within the code guides.
 
 ## Possible Challenges
 
