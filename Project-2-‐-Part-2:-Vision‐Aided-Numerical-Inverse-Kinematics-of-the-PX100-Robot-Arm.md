@@ -14,6 +14,14 @@ https://youtu.be/M6aTDgBaiRg
 
 https://youtu.be/SzFe-4Qi_HM
 
+This lesson is also featured in the prestigious Computer Vision Magazine by [RSIP Vision](https://www.rsipvision.com/):
+
+**Part 1:** https://rsipvision.com/ComputerVisionNews-2024March/6/
+
+**Part 2:** https://www.rsipvision.com/ComputerVisionNews-2024April/6/
+
+**Part 3:** https://rsipvision.com/ComputerVisionNews-2024May/6/
+
 ## Introduction and Some Useful Theory
 
 In this project, we are going to merge the **numerical inverse kinematics** module that we developed before with the robot's perception package to create a **vision-aided inverse kinematics mission planner**. The **depth camera** will first capture the **AprilTag** attached to the robot's arm to help ROS figure out the homogeneous transformation of the robot's base frame relative to the camera and vice versa. This will help convert the camera's depth readings of scene objects to homogeneous transformations with respect to the robot's base. Later, the inverse kinematics module will map these transformations to **joint angle set-points** to make the robot catch and release these objects. You will be introduced to some image processing basics here to give you an intuition of what's going on **behind the scenes** (but we cannot go into a lot of details as machine vision needs a whole semester for its own).
