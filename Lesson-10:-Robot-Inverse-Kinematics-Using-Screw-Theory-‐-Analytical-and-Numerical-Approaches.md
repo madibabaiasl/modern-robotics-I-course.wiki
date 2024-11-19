@@ -161,7 +161,7 @@ As a very simple example, consider $`f(x) = x^2 - 2`$ that we want to use the Ne
 
 https://github.com/madibabaiasl/modern-robotics-course/assets/118206851/5e0e551c-94dd-4553-b6c7-7b51cc301379
 
-The above algorithm was for when f is a function that maps real numbers to real numbers (1D case): $`f: \mathbb{R} \rightarrow \mathbb{R}`$. The same formula applies when f is **multi-dimensional**, that is: $`f: \mathbb{R}^n \rightarrow \mathbb{R}^n`$. Here, f is a vector function; therefore, we should extend the concept from scalar to vector functions. What do we do for the vector functions? You guessed it right. We should **replace** the **derivative** with the **Jacobian matrix**. So, the update formula in the multidimensional case can be written as:
+The above algorithm was for when f is a function that maps real numbers to real numbers (1D case): $`f: \mathbb{R} \rightarrow \mathbb{R}`$. The same formula applies when f is **multi-dimensional**, that is: $`f: \mathbb{R}^n \rightarrow \mathbb{R}^n`$. Here, f is a vector function; therefore, we should extend the concept from scalar to vector functions. What do we do for the vector functions? You guessed it right. We should **replace** the **derivative** with the **Jacobian matrix**. So, the updated formula in the multidimensional case can be written as:
 
 $`x_{k+1} = x_k - {J^{-1}(x_k)} f(x_k)`$
 
