@@ -411,7 +411,7 @@ boxes and class probabilities directly, making it efficient for real-time applic
 
 These are just a few examples, and there are many more architectures and pipelines designed for various image processing tasks. The choice of a specific pipeline depends on the requirements of the task at hand, such as speed, accuracy, and the nature of the data.
 
-## References
+## References for the Theoretical Parts
 
 * Richard Szeliski, [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/2ndEdition.htm)
 * [Introduction to computer vision](https://www.williamhoff.tech/intro-to-computer-vision) by Prof. William Hoff
