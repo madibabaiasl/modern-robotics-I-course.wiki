@@ -14,7 +14,7 @@ https://youtu.be/M6aTDgBaiRg
 
 https://youtu.be/SzFe-4Qi_HM
 
-**This lesson is also featured in the prestigious Computer Vision Magazine by [RSIP Vision](https://www.rsipvision.com/):**
+**This project is also featured in the prestigious Computer Vision Magazine by [RSIP Vision](https://www.rsipvision.com/):**
 
 **Part 1:** https://rsipvision.com/ComputerVisionNews-2024March/6/
 
