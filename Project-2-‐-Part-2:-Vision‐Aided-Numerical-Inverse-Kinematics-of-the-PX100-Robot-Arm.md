@@ -132,7 +132,7 @@ The image processing techniques associated with AprilTags are designed to detect
 </p>
 </figure>
 
-6. **Binary Thresholding.** AprilTags have a clear black-and-white pattern. Binary thresholding is often applied to convert the image into a binary (black and white) format, simplifying the subsequent analysis. Pixels above a certain intensity threshold are set to white, while those below are set to black.
+6. **Binary Thresholding.** AprilTags have a clear black-and-white pattern. Binary thresholding is often applied to convert the image into a binary (black and white) format to simplify the subsequent analysis. Pixels above a certain intensity threshold are set to white, while those below are set to black.
 
 <figure>
 <p align="center">
