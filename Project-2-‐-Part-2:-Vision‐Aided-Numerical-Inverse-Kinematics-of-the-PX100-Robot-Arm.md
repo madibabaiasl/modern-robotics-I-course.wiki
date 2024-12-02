@@ -345,7 +345,7 @@ if __name__ == '__main__':
 
 - Each group will give a **live demonstration** of their designed task (I will also specify which colors the robot should pick up, and you should be able to tweak the code fast).
 - Be **prepared** for questions (both simulation and implementation) during the presentation. 
-- Submit one report, code, and video per group. Make sure to include your math calculations in the report whenever is needed.
+- Submit one code and video per group.
 
 ## Possible Challenges
 
