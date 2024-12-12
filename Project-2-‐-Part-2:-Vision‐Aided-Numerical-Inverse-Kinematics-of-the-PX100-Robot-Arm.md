@@ -349,7 +349,7 @@ if __name__ == '__main__':
 
 ## Possible Challenges
 
-- Recently (12/24), the RealSense camera topics had changed and caused a mismatch between the topics published by the camera and the topics expected by the robot. To resolve the issue, we map the camera's topics to the robot's required topic. See the instructions here:
+- Recently (12/24), the RealSense camera topics had changed and caused a mismatch between the topics published by the camera and the topics expected by the robot. To resolve the issue, we mapped the camera's topics to the robot's required topic. See the instructions here (the code is written by Guangping Liu and Jake Little, two students in Fall 2024 class):
 
 [Bug_fixes.pdf](https://github.com/user-attachments/files/18114846/Bug_fixes.pdf)
 
