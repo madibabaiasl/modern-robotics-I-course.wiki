@@ -353,6 +353,10 @@ if __name__ == '__main__':
 
 [Bug_fixes.pdf](https://github.com/user-attachments/files/18114846/Bug_fixes.pdf)
 
+Note: in order to download a folder from Github, paste the folder path to the link below:
+
+https://download-directory.github.io/
+
 - **Object detection relies on color.** Changes in lighting can affect color perception, which may require adjusting the defined color ranges. You can run your code in the debug mode and put a breakpoint right after getting the clusters, and in the variables, see the clusters and their color property. 
 
 - **Visibility of AprilTag and object.** Both must be clearly visible to the camera for accurate detection and positioning.
