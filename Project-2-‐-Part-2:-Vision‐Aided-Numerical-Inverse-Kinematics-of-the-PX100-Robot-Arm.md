@@ -251,7 +251,7 @@ def main():
         group_name='arm',
         gripper_name='gripper'
     )
-    pcl = InterbotixPointCloudInterface(node_inf=bot.core)
+    pcl = InterbotixPointCloudInterface(node_inf=bot.core.robot_node)
     armtag = InterbotixArmTagInterface(
         ref_frame=REF_FRAME,
         arm_tag_frame=ARM_TAG_FRAME,
