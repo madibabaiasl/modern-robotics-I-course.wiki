@@ -349,6 +349,10 @@ if __name__ == '__main__':
 
 ## Possible Challenges
 
+- Recently (12/24), the RealSense camera topics had changed and caused a mismatch between the topics published by the camera and the topics expected by the robot. To resolve the issue, we map the camera's topics to the robot's required topic. See the instructions here:
+
+[Bug_fixes.pdf](https://github.com/user-attachments/files/18114846/Bug_fixes.pdf)
+
 - **Object detection relies on color.** Changes in lighting can affect color perception, which may require adjusting the defined color ranges. You can run your code in the debug mode and put a breakpoint right after getting the clusters, and in the variables, see the clusters and their color property. 
 
 - **Visibility of AprilTag and object.** Both must be clearly visible to the camera for accurate detection and positioning.
