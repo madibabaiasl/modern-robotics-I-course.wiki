@@ -123,7 +123,7 @@ https://youtu.be/oLksdgBj2fI
 
 ## Possible Challenges 
 
-**Challenge:** Secure Boot issue in some laptops/desktops. For Dell laptops/desktops and some other brands we encountered an issue of difficulty installing Ubuntu and in some cases difficulty in restarting and shutting down the system.
+**Challenge:** Secure Boot issue in some laptops/desktops. For Dell laptops/desktops and some other brands, we encountered an issue of difficulty installing Ubuntu, and in some cases, difficulty in restarting and shutting down the system.
 
 **Solution:** For the problem of difficulty in restarting and shutting down, we noticed that these laptops have Secure Boot setup enabled in their BIOS, and that prevents the Ubuntu from booting properly. We disabled this option and some other boot options in the system BIOS. For example, for some Dell computers, the following article can be helpful:
 
